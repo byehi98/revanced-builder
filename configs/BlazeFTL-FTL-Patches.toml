@@ -1,6 +1,6 @@
 # BlazeFTL/FTL-Patches
 #
-# Patches bundle: https://github.com/BlazeFTL/FTL-Patches
+# Patches bundle: https://codeberg.org/BlazeFTL/FTL-Patches
 # CLI:            https://github.com/MorpheApp/morphe-cli
 
 # every <source>-dlurl below is tried in DL_SRCS order
@@ -8,7 +8,7 @@
 # is used when the current one cannot serve the required version.
 
 [All-Video-Downloader-and-Ace-Player-FTL]
-patches-source  = "BlazeFTL/FTL-Patches"
+patches-source  = "Codeberg:BlazeFTL/FTL-Patches"
 cli-source      = "MorpheApp/morphe-cli"
 rv-brand        = "FTL"
 morphe-dlurl    = "videoplayer.videodownloader.downloader"
@@ -19,7 +19,7 @@ apkpure-dlurl   = "https://apkpure.net/video-downloader-and-ace-player/videoplay
 uptodown-dlurl  = "https://video-downloader-and-ace-player.en.uptodown.com/android"
 
 [RS-File-Manager-BlazeFTL]
-patches-source  = "BlazeFTL/FTL-Patches"
+patches-source  = "Codeberg:BlazeFTL/FTL-Patches"
 cli-source      = "MorpheApp/morphe-cli"
 rv-brand        = "FTL"
 morphe-dlurl    = "com.rs.explorer.filemanager"
@@ -31,7 +31,7 @@ apkpure-dlurl   = "https://apkpure.net/rs-file-manager/com.rs.explorer.filemanag
 uptodown-dlurl  = "https://rs-file-manager.en.uptodown.com/android"
 
 [WIFI-WPS-WPA-TESTER-FTL]
-patches-source  = "BlazeFTL/FTL-Patches"
+patches-source  = "Codeberg:BlazeFTL/FTL-Patches"
 cli-source      = "MorpheApp/morphe-cli"
 rv-brand        = "FTL"
 morphe-dlurl    = "com.tester.wpswpatester"

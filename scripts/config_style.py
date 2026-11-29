@@ -26,6 +26,15 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from sources import (
+    BARE_SOURCE_RE,
+    HOST_CAPTURE_RE,
+    HOST_RE,
+    source_host,
+    source_repo,
+    with_prefix,
+)
+
 KEY_WIDTH = 16
 
 TABLE_RE = re.compile(r"^\[([^\[\]]+)\]\s*$")
@@ -71,10 +80,10 @@ DL_COMMENT_LINES = [
 ]
 
 STD_HEADER_PATTERNS = (
-    re.compile(r"^#\s+[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+\s*$"),
+    re.compile(rf"^#\s+{BARE_SOURCE_RE}\s*$"),
     re.compile(r"^#\s*$"),
-    re.compile(r"^#\s*Patches bundle:\s*https://github\.com/\S+\s*$"),
-    re.compile(r"^#\s*CLI:\s*https://github\.com/\S+\s*$"),
+    re.compile(rf"^#\s*Patches bundle:\s*https://{HOST_RE}/\S+\s*$"),
+    re.compile(rf"^#\s*CLI:\s*https://{HOST_RE}/\S+\s*$"),
     re.compile(r"^#\s*every <source>-dlurl below is tried in DL_SRCS order\s*$"),
     re.compile(r"^#\s*\(morphe,.*\) and the next one\s*$"),
     re.compile(r"^#\s*is used when the current one cannot serve the required version\.\s*$"),
@@ -177,21 +186,21 @@ def header_source_and_cli(header: list[str]) -> tuple[str | None, str | None]:
     source: str | None = None
     cli: str | None = None
     for line in header:
-        match = re.match(
-            r"^#\s+([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)\s*$", line
-        )
+        match = re.match(rf"^#\s+({BARE_SOURCE_RE})\s*$", line)
         if match and source is None:
             source = match.group(1)
             continue
         match = re.match(
-            r"^#\s*Patches bundle:\s*https://github\.com/(\S+)\s*$", line
+            rf"^#\s*Patches bundle:\s*https://{HOST_CAPTURE_RE}/(\S+)\s*$", line
         )
         if match:
-            source = match.group(1)
+            source = with_prefix(match.group(1), match.group(2))
             continue
-        match = re.match(r"^#\s*CLI:\s*https://github\.com/(\S+)\s*$", line)
+        match = re.match(
+            rf"^#\s*CLI:\s*https://{HOST_CAPTURE_RE}/(\S+)\s*$", line
+        )
         if match:
-            cli = match.group(1)
+            cli = with_prefix(match.group(1), match.group(2))
     return source, cli
 
 
@@ -209,11 +218,13 @@ def header_extras(header: list[str]) -> list[str]:
 
 
 def render_header(source: str, cli: str, extras: list[str]) -> list[str]:
+    source_path = source_repo(source)
+    cli_path = source_repo(cli)
     lines = [
-        f"# {source}",
+        f"# {source_path}",
         "#",
-        f"# Patches bundle: https://github.com/{source}",
-        f"# CLI:            https://github.com/{cli}",
+        f"# Patches bundle: https://{source_host(source)}/{source_path}",
+        f"# CLI:            https://{source_host(cli)}/{cli_path}",
         "",
         *DL_COMMENT_LINES,
     ]

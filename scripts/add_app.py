@@ -51,6 +51,7 @@ from config_style import (
     render_table,
     sort_table,
 )
+from sources import releases_api_url, source_repo, source_url
 
 DEFAULT_CLI = "MorpheApp/morphe-cli"
 ARCHIVE_URL = (
@@ -66,6 +67,7 @@ BRAND_ALIASES = {
     "Alastor-Kaneki/Morphe-Patches": "Kaneki",
     "BholeyKaBhakt/android-patches-xtra": "xtra",
     "BlazeFTL/FTL-Patches": "FTL",
+    "Codeberg:BlazeFTL/FTL-Patches": "FTL",
     "MorpheApp/morphe-patches": "morphe",
     "SysAdminDoc/HushTelegram": "hush",
     "arandomhooman/hoomans-morphe-patches": "hoomans",
@@ -135,15 +137,23 @@ def validate_package(package: str) -> str:
 
 
 def validate_source(source: str) -> tuple[str, str]:
+    """Return ``(provider_prefix, owner/repo)`` after validating *source*."""
     source = source.strip()
     if source.endswith(".git"):
         source = source[:-4]
+    prefix = ""
+    for candidate in ("GitLab:", "Codeberg:"):
+        if source.startswith(candidate):
+            prefix = candidate
+            source = source[len(candidate) :]
+            break
     parts = source.split("/")
     if len(parts) != 2 or not all(SOURCE_PART_RE.fullmatch(part) for part in parts):
         raise Failure(
-            f"patch source must be in 'owner/repo' form (got '{source}')"
+            "patch source must be 'owner/repo', 'GitLab:owner/repo' or "
+            f"'Codeberg:owner/repo' (got '{source}')"
         )
-    return parts[0], parts[1]
+    return prefix, f"{parts[0]}/{parts[1]}"
 
 
 def validate_table_name(name: str) -> str:
@@ -612,9 +622,9 @@ def parse_morphe_link(url: str) -> MorpheLink:
     if not package:
         raise Failure("morphe link is missing the 'app' parameter")
 
-    owner, repo = validate_source(github)
+    _, repo = validate_source(github)
     return MorpheLink(
-        source=f"{owner}/{repo}",
+        source=repo,
         package=validate_package(package),
         app_name=validate_app_name(app_name) if app_name else None,
     )
@@ -656,8 +666,29 @@ class BundleIndex:
 
 def load_bundle_index(source: str) -> BundleIndex:
     index = BundleIndex()
-    url = f"https://github.com/{source}/releases/latest/download/patches-list.json"
+    url = f"{source_url(source)}/releases/latest/download/patches-list.json"
     try:
+        if source.startswith("Codeberg:"):
+            # Forgejo does not implement GitHub's /releases/latest/download/
+            # alias, so resolve the asset through the API instead.
+            url = f"{releases_api_url(source)}/latest"
+            release = fetch_json(url)
+            asset = next(
+                (
+                    item
+                    for item in release.get("assets") or []
+                    if isinstance(item, dict)
+                    and item.get("name") == "patches-list.json"
+                ),
+                None,
+            )
+            if asset is None:
+                index.error = "latest release has no patches-list.json asset"
+                return index
+            url = str(asset.get("browser_download_url") or "")
+            if not url:
+                index.error = "latest release patches-list.json has no download URL"
+                return index
         data = fetch_json(url)
     except urllib.error.HTTPError as error:
         index.error = f"HTTP {error.code} from {url}"
@@ -714,7 +745,7 @@ def load_site_index(source: str) -> BundleIndex:
             item
             for item in bundles
             if isinstance(item, dict)
-            and str(item.get("repo") or "").lower() == source.lower()
+            and str(item.get("repo") or "").lower() == source_repo(source).lower()
         ),
         None,
     )
@@ -1275,8 +1306,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if link:
         if source_input:
-            owner, repo = validate_source(source_input)
-            source = f"{owner}/{repo}"
+            _, source = validate_source(source_input)
             if source.lower() != link.source.lower():
                 raise Failure(
                     f"patch source '{source}' conflicts with the morphe link "
@@ -1302,8 +1332,7 @@ def main(argv: list[str] | None = None) -> int:
             raise Failure(
                 "missing patch source (pass it positionally, with --source, or use --link)"
             )
-        owner, repo = validate_source(source_input)
-        source = f"{owner}/{repo}"
+        _, source = validate_source(source_input)
         explicit_package = validate_package(package_input) if package_input else None
 
     if not app_input:
@@ -1359,8 +1388,8 @@ def main(argv: list[str] | None = None) -> int:
         args.brand or existing_brand or old_brand or BRAND_ALIASES.get(source, owner)
     )
     cli = args.cli_source or existing_cli or old_cli or CLI_ALIASES.get(source, DEFAULT_CLI)
-    cli_owner, cli_repo = validate_source(cli)
-    cli = f"{cli_owner}/{cli_repo}"
+    cli_prefix, cli = validate_source(cli)
+    cli = cli_prefix + cli
 
     managed_plain = {
         "patches-source": source,

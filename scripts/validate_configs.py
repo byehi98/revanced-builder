@@ -26,10 +26,8 @@ from typing import Any
 
 from config_style import DL_KEYS, is_valid_table_name
 from generate_site import load_config
+from sources import SOURCE_RE, source_repo
 
-SOURCE_RE = re.compile(
-    r"^(?:GitLab:)?[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*$"
-)
 PACKAGE_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+$")
 VERSION_RE = re.compile(r"^(?:auto|latest|beta|experiment(?:al)?|[0-9][0-9A-Za-z._+-]*)$")
 
@@ -121,7 +119,11 @@ def _is_toggle(value: Any) -> bool:
 
 def _check_source(where: str, key: str, value: Any, problems: Problems) -> None:
     if not isinstance(value, str) or not SOURCE_RE.fullmatch(value):
-        problems.add(where, f"{key} must be 'owner/repo' or 'GitLab:owner/repo', got {value!r}")
+        problems.add(
+            where,
+            f"{key} must be 'owner/repo', 'GitLab:owner/repo' or "
+            f"'Codeberg:owner/repo', got {value!r}",
+        )
 
 
 def _check_nonempty_string(where: str, key: str, value: Any, problems: Problems) -> bool:
@@ -186,7 +188,7 @@ def _table_name_tokens(data: dict[str, Any], default_brand: str, default_source:
     is shorter or differs (e.g. ``RS-File-Manager-BlazeFTL``, ``Brave-Beta-dh6k``).
     """
     source = data.get("patches-source") or data.get("patches-sources") or default_source
-    owner = str(source).split("/", 1)[0] if source else ""
+    owner = source_repo(str(source)).split("/", 1)[0] if source else ""
     tokens: set[str] = set()
     for value in (data.get("rv-brand") or default_brand, owner):
         if isinstance(value, str) and value.strip():

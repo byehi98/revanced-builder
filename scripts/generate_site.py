@@ -40,6 +40,8 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
+from sources import source_author, source_url
+
 ROOT = Path(__file__).resolve().parent.parent
 BUILD_STATUS_START = "<!-- BUILD_STATUS_START -->"
 BUILD_STATUS_END = "<!-- BUILD_STATUS_END -->"
@@ -140,18 +142,6 @@ def derive_package_id(data: dict[str, Any]) -> str:
             return match.group(1)
 
     return ""
-
-
-def source_url(source: str) -> str:
-    if source.startswith("GitLab:"):
-        return "https://gitlab.com/" + source[len("GitLab:") :]
-    return "https://github.com/" + source
-
-
-def source_author(source: str) -> str:
-    if source.startswith("GitLab:"):
-        source = source[len("GitLab:") :]
-    return source.split("/", 1)[0].lower()
 
 
 def version_from_bundle(bundle: str | None) -> str | None:

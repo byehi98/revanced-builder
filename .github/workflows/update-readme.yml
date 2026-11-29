@@ -241,8 +241,8 @@ jobs:
               success = len(matching_files) > 0
               patches_source = data.get("patches-source") or data.get("patches-sources") or def_patch_src
               
-              if patches_source.startswith("GitLab:"):
-                  src_author = patches_source.split(":")[1].split("/")[0].lower()
+              if patches_source.startswith(("GitLab:", "Codeberg:")):
+                  src_author = patches_source.split(":", 1)[1].split("/")[0].lower()
               else:
                   src_author = patches_source.split("/")[0].lower()
               patch_ver = patch_versions.get(src_author) or old_src_ver.get(patches_source)

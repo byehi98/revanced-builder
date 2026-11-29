@@ -39,7 +39,7 @@ Paths are resolved relative to the directory of the file that names them, and ea
 ### Build Process
 1. **Environment Setup:** `build.sh` sources `utils.sh` and checks for required tools (`jq`, `java`, `zip`).
 2. **Configuration Parsing:** The script parses the root config, merging in every file under `app-configs`/`imports`, to determine build parameters (compression, parallel jobs, etc.).
-3. **Prebuilt Acquisition:** Fetches the latest (or specified) ReVanced CLI and patches JARs from GitHub or GitLab.
+3. **Prebuilt Acquisition:** Fetches the latest (or specified) ReVanced CLI and patches JARs from GitHub, GitLab or Codeberg.
 4. **App Processing:** For each enabled app in `config.toml`:
     - Finds the correct APK version (from Morphe, Aptoide, APKeep, APKCombo, APKMirror, APKPure, archive, direct, gplaydl, or Uptodown — see `DL_SRCS` in `utils.sh`).
     - Downloads the APK, walking only the sources the table explicitly configures in `DL_SRCS` order (nothing is added implicitly; `aptoide` is never derived from `pkg-name`/`apkeep`/`gplaydl`) and falling through to the next configured source whenever the current one cannot serve the required version. `apkeep` and `apkpure` also utilize 1-hop signed direct CDN downloads (`d.apkpure.com`) to bypass scraping blocks and Cloudflare issues.

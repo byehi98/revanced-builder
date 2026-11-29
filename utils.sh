@@ -23,6 +23,7 @@ REQUIRE_STOCK_SIGNATURE=false
 
 if [ "${GITHUB_TOKEN-}" ]; then GH_HEADER="Authorization: token ${GITHUB_TOKEN}"; else GH_HEADER=; fi
 if [ "${GL_TOKEN-}" ]; then GL_HEADER="PRIVATE-TOKEN: ${GL_TOKEN}"; else GL_HEADER=; fi
+if [ "${CODEBERG_TOKEN-}" ]; then CB_HEADER="Authorization: token ${CODEBERG_TOKEN}"; else CB_HEADER=; fi
 NEXT_VER_CODE=${NEXT_VER_CODE:-$(date +'%Y%m%d')}
 OS=$(uname -o)
 
@@ -156,7 +157,8 @@ java() { env -i PATH="$PATH" HOME="$HOME" java --enable-native-access=ALL-UNNAME
 
 get_prebuilts() {
 	local cli_src=$1 cli_ver=$2 patches_src=$3 patches_ver=$4
-	local patches_src_name=${patches_src#GitLab:}
+	local patches_src_name
+	patches_src_name=$(src_repo "$patches_src")
 	pr "Getting prebuilts ($patches_src_name)" >&2
 	local cl_dir=${patches_src_name%/*}
 	cl_dir=${TEMP_DIR}/${cl_dir,,}-rv
@@ -177,21 +179,11 @@ get_prebuilts() {
 		[ -d "$dir" ] || mkdir "$dir"
 
 		local rv_rel name_ver
-		if [[ $src == GitLab:* ]]; then
-			local gl_src=${src#GitLab:}
-			local gl_src_enc=${gl_src//\//%2F}
-			rv_rel="https://gitlab.com/api/v4/projects/${gl_src_enc}/releases"
-		else
-			rv_rel="https://api.github.com/repos/${src}/releases"
-		fi
+		rv_rel=$(src_api "$src")
 
 		if [ "$ver" = "dev" ]; then
 			local resp
-			if [[ $src == GitLab:* ]]; then
-				resp=$(gl_req "$rv_rel" -) || return 1
-			else
-				resp=$(gh_req "$rv_rel" -) || return 1
-			fi
+			resp=$(src_req "$src" "$rv_rel" -) || return 1
 			ver=$(jq -e -r '.[] | .tag_name' <<<"$resp" | get_highest_ver) || return 1
 		fi
 
@@ -218,14 +210,14 @@ get_prebuilts() {
 			local resp asset name
 			if [[ $src == GitLab:* ]]; then
 				if [ "$ver" = "latest" ]; then
-					resp=$(gl_req "$rv_rel" - | jq -e '.[0]') || return 1
+					resp=$(src_req "$src" "$rv_rel" - | jq -e '.[0]') || return 1
 				else
-					resp=$(gl_req "$rv_rel" -) || return 1
+					resp=$(src_req "$src" "$rv_rel" -) || return 1
 				fi
 				tag_name=$(jq -r '.tag_name' <<<"$resp") || return 1
 				matches=$(jq -e '.assets.links | map(select(.name | (endswith("asc") or endswith("json")) | not))' <<<"$resp") || return 1
 			else
-				resp=$(gh_req "$rv_rel" -) || return 1
+				resp=$(src_req "$src" "$rv_rel" -) || return 1
 				tag_name=$(jq -r '.tag_name' <<<"$resp") || return 1
 				matches=$(jq -e '.assets | map(select(.name | (endswith("asc") or endswith("json")) | not))' <<<"$resp") || return 1
 			fi
@@ -243,15 +235,17 @@ get_prebuilts() {
 				wpr "More than 1 asset was found for this release. Falling back to the first one found..."
 			fi
 			asset=$(jq -r ".[0]" <<<"$matches")
-			url=$(jq -r .url <<<"$asset")
+			if [[ $src == Codeberg:* ]]; then
+				# Forgejo assets expose browser_download_url; the GitHub-style
+				# `url` field is not part of the asset object.
+				url=$(jq -r .browser_download_url <<<"$asset")
+			else
+				url=$(jq -r .url <<<"$asset")
+			fi
 			name=$(jq -r .name <<<"$asset")
 			file="${dir}/${name}"
-			if [[ $src == GitLab:* ]]; then
-				gl_dl "$file" "$url" >&2 || return 1
-			else
-				gh_dl "$file" "$url" >&2 || return 1
-			fi
-			echo "$tag: $(cut -d/ -f1 <<<"${src#GitLab:}")/${name}  " >>"${cl_dir}/changelog.md"
+			src_dl "$src" "$file" "$url" >&2 || return 1
+			echo "$tag: $(cut -d/ -f1 <<<"$(src_repo "$src")")/${name}  " >>"${cl_dir}/changelog.md"
 		else
 			grab_cl=false
 			name=$(basename "$file")
@@ -261,11 +255,7 @@ get_prebuilts() {
 
 		if [ "$tag" = "Patches" ]; then
 			if [ "$grab_cl" = true ]; then
-				if [[ $src == GitLab:* ]]; then
-					echo -e "[Changelog](https://gitlab.com/${src#GitLab:}/-/releases/${tag_name})\n" >>"${cl_dir}/changelog.md"
-				else
-					echo -e "[Changelog](https://github.com/${src}/releases/tag/${tag_name})\n" >>"${cl_dir}/changelog.md"
-				fi
+				echo -e "[Changelog]($(src_release_url "$src" "$tag_name"))\n" >>"${cl_dir}/changelog.md"
 			fi
 			if [ "$REMOVE_RV_INTEGRATIONS_CHECKS" = true ]; then
 				local extensions_ext
@@ -340,31 +330,21 @@ config_update() {
 		else
 			sources["$PATCHES_SRC/$PATCHES_VER"]=0
 			local rv_rel
-			if [[ $PATCHES_SRC == GitLab:* ]]; then
-				local gl_src=${PATCHES_SRC#GitLab:}
-				local gl_src_enc=${gl_src//\//%2F}
-				rv_rel="https://gitlab.com/api/v4/projects/${gl_src_enc}/releases"
-			else
-				rv_rel="https://api.github.com/repos/${PATCHES_SRC}/releases"
-			fi
+			rv_rel=$(src_api "$PATCHES_SRC")
 
 			if [ "$PATCHES_VER" = "dev" ]; then
-				if [[ $PATCHES_SRC == GitLab:* ]]; then
-					last_patches=$(gl_req "$rv_rel" - | jq -e -r '.[0]') || continue
-				else
-					last_patches=$(gh_req "$rv_rel" - | jq -e -r '.[0]') || continue
-				fi
+				last_patches=$(src_req "$PATCHES_SRC" "$rv_rel" - | jq -e -r '.[0]') || continue
 			elif [ "$PATCHES_VER" = "latest" ]; then
 				if [[ $PATCHES_SRC == GitLab:* ]]; then
-					last_patches=$(gl_req "$rv_rel" - | jq -e '.[0]') || continue
+					last_patches=$(src_req "$PATCHES_SRC" "$rv_rel" - | jq -e '.[0]') || continue
 				else
-					last_patches=$(gh_req "$rv_rel/latest" -) || continue
+					last_patches=$(src_req "$PATCHES_SRC" "$rv_rel/latest" -) || continue
 				fi
 			else
 				if [[ $PATCHES_SRC == GitLab:* ]]; then
-					last_patches=$(gl_req "${rv_rel}/${PATCHES_VER}" -) || continue
+					last_patches=$(src_req "$PATCHES_SRC" "${rv_rel}/${PATCHES_VER}" -) || continue
 				else
-					last_patches=$(gh_req "$rv_rel/tags/${PATCHES_VER}" -) || continue
+					last_patches=$(src_req "$PATCHES_SRC" "$rv_rel/tags/${PATCHES_VER}" -) || continue
 				fi
 			fi
 
@@ -380,11 +360,7 @@ config_update() {
 
 			if [ "$last_patches" ]; then
 				local src_user
-				if [[ $PATCHES_SRC == GitLab:* ]]; then
-					src_user=$(cut -d/ -f1 <<<"${PATCHES_SRC#GitLab:}")
-				else
-					src_user=${PATCHES_SRC%%/*}
-				fi
+				src_user=$(cut -d/ -f1 <<<"$(src_repo "$PATCHES_SRC")")
 				if ! OP=$(grep "^Patches: ${src_user}/" build.md | grep -m1 "$last_patches"); then
 					sources["$PATCHES_SRC/$PATCHES_VER"]=1
 					prcfg=true
@@ -725,6 +701,79 @@ gl_dl() {
 			_req "$2" "$1"
 		fi
 	fi
+}
+cb_req() {
+	if [ "${CB_HEADER-}" ]; then
+		_req "$1" "$2" -H "$CB_HEADER"
+	else
+		_req "$1" "$2"
+	fi
+}
+cb_dl() {
+	if [ ! -f "$1" ]; then
+		pr "Getting '$1' from '$2'"
+		if [ "${CB_HEADER-}" ]; then
+			_req "$2" "$1" -H "$CB_HEADER"
+		else
+			_req "$2" "$1"
+		fi
+	fi
+}
+
+# Patch/CLI sources are 'owner/repo' (GitHub) by default.  Prefix them with
+# 'GitLab:' or 'Codeberg:' to use another forge.  These helpers keep the
+# provider prefix and the repository path separate so the release and download
+# URLs stay correct without repeating the same case statement everywhere.
+src_repo() {
+	case $1 in
+		GitLab:* | Codeberg:*) printf '%s\n' "${1#*:}" ;;
+		*) printf '%s\n' "$1" ;;
+	esac
+}
+src_host() {
+	case $1 in
+		GitLab:*) printf 'gitlab.com\n' ;;
+		Codeberg:*) printf 'codeberg.org\n' ;;
+		*) printf 'github.com\n' ;;
+	esac
+}
+src_api() {
+	case $1 in
+		GitLab:*)
+			local repo=${1#GitLab:}
+			printf 'https://gitlab.com/api/v4/projects/%s/releases\n' "${repo//\//%2F}"
+			;;
+		Codeberg:*)
+			printf 'https://codeberg.org/api/v1/repos/%s/releases\n' "${1#Codeberg:}"
+			;;
+		*) printf 'https://api.github.com/repos/%s/releases\n' "$1" ;;
+	esac
+}
+src_req() {
+	local src=$1
+	shift
+	case $src in
+		GitLab:*) gl_req "$@" ;;
+		Codeberg:*) cb_req "$@" ;;
+		*) gh_req "$@" ;;
+	esac
+}
+src_dl() {
+	local src=$1
+	shift
+	case $src in
+		GitLab:*) gl_dl "$@" ;;
+		Codeberg:*) cb_dl "$@" ;;
+		*) gh_dl "$@" ;;
+	esac
+}
+src_release_url() {
+	local repo
+	repo=$(src_repo "$1")
+	case $1 in
+		GitLab:*) printf 'https://gitlab.com/%s/-/releases/%s\n' "$repo" "$2" ;;
+		*) printf 'https://%s/%s/releases/tag/%s\n' "$(src_host "$1")" "$repo" "$2" ;;
+	esac
 }
 
 log() { echo -e "$1  " >>"build.md"; }
