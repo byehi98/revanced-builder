@@ -1,34 +1,32 @@
 
-**13 apps built.**
+**12 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
-[Changelog](https://codeberg.org/BlazeFTL/FTL-Patches/releases/tag/v1.43.7.6)
+Patches: Akash-Sriram/patches-1.18.0.mpp  
+[Changelog](https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.18.0)
+
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+Patches: hxreborn/patches-1.91.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.91.0)
 
 CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-Patches: JoFSlash/patches-1.13.0.mpp  
-[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.13.0)
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+Patches: hyzor/patches-1.12.0.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.12.0)
 
 CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
 Patches: legendsciber/patches-1.59.0.mpp  
-[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.59.1)
-
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-Patches: RookieEnough/patches-1.6.6.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
-
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar    
+[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.59.1)  
 
 Skipped:  
 Opera-GX-Kaneki: 3.3.18
@@ -40,6 +38,10 @@ Patches: BholeyKaBhakt/patches-2.16.4.mpp
 Backdrops-xtra: 6.6
 Patches: BholeyKaBhakt/patches-2.16.4.mpp  
 Speedtest-xtra: 7.1.4  
+All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
+Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
+RS-File-Manager-BlazeFTL: 2.3.2
+WIFI-WPS-WPA-TESTER-FTL: rc-5.164  
 Arm-Workout-Entree3k: 2.4.3
 Patches: Entree3k/patches-1.22.0.mpp  
 Does-Not-Commute-Entree3k: 1.5.5
@@ -52,6 +54,8 @@ Send-Files-To-TV-Entree3k: 1.4.22
 Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
+Quora-JoFSlash: 3.2.47
+Patches: JoFSlash/patches-1.13.0.mpp  
 Anger-of-Stick-5-MiguelNinja19: 1.1.94
 Patches: MiguelNinja19/patches-1.13.6.mpp  
 Climb-MiguelNinja19: latest
@@ -69,6 +73,16 @@ YouTube-Morphe: 21.30.216
 YouTube-Morphe-Dev: 21.47.483
 YouTube-Music-Morphe: 9.30.53  
 YouTube-Music-Morphe-Dev: 9.47.52
+Adobe-Photoshop-Mix-RookieEnough: 2.6.3
+Patches: RookieEnough/patches-1.6.6.mpp  
+Cricbuzz-RookieEnough: 6.24.01
+Google-News-RookieEnough: 172.0.1024046478
+Google-Photos-RookieEnough: 7.92.0.977185651
+Icon-Pack-Studio-RookieEnough: 2.2
+Irplus-RookieEnough: 1.9.13
+Letterboxd-RookieEnough: 3.6.12
+Photomath-RookieEnough: 8.48.0
+SoundCloud-RookieEnough: 2026.11.20.release
 Pinterest-SysAdminDoc: 14.45.0
 Patches: SysAdminDoc/patches-0.0.15.mpp  
 Telegram-Hush: 13.3.1
@@ -163,19 +177,6 @@ Showly-hoo-dles: 3.70.0
 Solid-Explorer-hoo-dles: 3.6.1
 WPS-Office-hoo-dles: 18.24
 Wallcraft-hoo-dles: 3.61.01
-Candy-Crush-Saga-hxreborn: 1.340.0.1
-Patches: hxreborn/patches-1.90.0.mpp  
-Candy-Crush-Soda-Saga-hxreborn: 1.331.3
-Cx-File-Explorer-hxreborn: 2.8.1
-MovieBox-hxreborn: 4.0.03.1020.03
-ProtonVPN-hxreborn: 5.21.57.0
-Protonmail-hxreborn: 7.12.1
-Symfonium-hxreborn: 15.1.0
-TradingView-hxreborn: 1.20.86.0.1002565  
-Walpy-Wallpapers-hxreborn: 3.1.7
-ZArchiver-hxreborn: 1.0.10  
-nzb360-hyzor: 25.3  
-Patches: hyzor/patches-1.10.2.mpp  
 Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -229,19 +230,18 @@ qBitConnect-rushiranpise: 2.0.6
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                              
+Patches: sushruth/patches-1.0.0.mpp                                                                
 
 ### Built versions  
-Adobe-Photoshop-Mix-RookieEnough: 2.6.3
-All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
-Cricbuzz-RookieEnough: 6.24.01
-Google-News-RookieEnough: 172.0.1024046478
-Google-Photos-RookieEnough: 7.92.0.977185651
-Icon-Pack-Studio-RookieEnough: 2.2
-Irplus-RookieEnough: 1.9.13
-Letterboxd-RookieEnough: 3.6.12
-Photomath-RookieEnough: 8.48.0
-Quora-JoFSlash: 3.2.47
-RS-File-Manager-BlazeFTL: 2.3.2
-SoundCloud-RookieEnough: 2026.11.20.release
-WIFI-WPS-WPA-TESTER-FTL: rc-5.164  
+Candy-Crush-Saga-hxreborn: 1.340.0.1
+Candy-Crush-Soda-Saga-hxreborn: 1.331.3
+Cx-File-Explorer-hxreborn: 2.8.3
+Google-Photos-Akash-Sriram: 7.99.0.1007655401
+MovieBox-hxreborn: 4.0.03.1020.03
+ProtonVPN-hxreborn: 5.21.57.0
+Protonmail-hxreborn: 7.12.11
+Symfonium-hxreborn: 15.1.0
+TradingView-hxreborn: 1.20.86.0.1002565
+Walpy-Wallpapers-hxreborn: 3.1.7
+ZArchiver-hxreborn: 1.0.10
+nzb360-hyzor: 25.3  
