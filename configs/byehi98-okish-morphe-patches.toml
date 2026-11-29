@@ -631,3 +631,22 @@ patches-version = "dev"
 morphe-dlurl    = "com.sadpuppy.lemmings"
 aptoide-dlurl   = "com.sadpuppy.lemmings"
 apkeep-dlurl    = "com.sadpuppy.lemmings"
+
+[Ninja-Arashi-2-okish]
+patches-source  = "byehi98/okish-morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "okish"
+morphe-dlurl    = "com.blackpanther.ninjaarashi2"
+apkeep-dlurl    = "com.blackpanther.ninjaarashi2"
+apkpure-dlurl   = "https://apkpure.net/ninja-arashi-2/com.blackpanther.ninjaarashi2"
+gplaydl-dlurl   = "com.blackpanther.ninjaarashi2"
+
+[Ninja-Arashi-okish]
+patches-source  = "byehi98/okish-morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "okish"
+morphe-dlurl    = "com.blackpanther.ninjaarashi"
+aptoide-dlurl   = "com.blackpanther.ninjaarashi"
+apkeep-dlurl    = "com.blackpanther.ninjaarashi"
+apkpure-dlurl   = "https://apkpure.net/ninja-arashi/com.blackpanther.ninjaarashi"
+gplaydl-dlurl   = "com.blackpanther.ninjaarashi"

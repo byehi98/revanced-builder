@@ -90,3 +90,23 @@ apkeep-dlurl    = "com.king.candycrushsaga"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/king/candy-crush-saga/"
 apkpure-dlurl   = "https://apkpure.net/candy-crush-saga/com.king.candycrushsaga"
 gplaydl-dlurl   = "com.king.candycrushsaga"
+
+[Walpy-Wallpapers-hxreborn]
+patches-source  = "hxreborn/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "hxreborn"
+morphe-dlurl    = "com.feresr.walpy"
+apkeep-dlurl    = "com.feresr.walpy"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/raviola/walpy-wallpapers/"
+apkpure-dlurl   = "https://apkpure.net/walpy-wallpapers/com.feresr.walpy"
+gplaydl-dlurl   = "com.feresr.walpy"
+
+[ZArchiver-hxreborn]
+patches-source  = "hxreborn/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "hxreborn"
+morphe-dlurl    = "ru.zdevs.zarchiver"
+aptoide-dlurl   = "ru.zdevs.zarchiver"
+apkeep-dlurl    = "ru.zdevs.zarchiver"
+apkpure-dlurl   = "https://apkpure.net/zarchiver/ru.zdevs.zarchiver"
+gplaydl-dlurl   = "ru.zdevs.zarchiver"
