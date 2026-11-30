@@ -1,11 +1,21 @@
 
-**1 apps built.**
+**10 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-Patches: hyzor/patches-1.12.1.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.12.1)  
+Patches: hxreborn/patches-1.92.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.92.0)
+
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.4.0-all.jar    
 
 Skipped:  
 Google-Photos-Akash-Sriram: 7.99.0.1007655401
@@ -158,17 +168,8 @@ Showly-hoo-dles: 3.70.0
 Solid-Explorer-hoo-dles: 3.6.1
 WPS-Office-hoo-dles: 18.24
 Wallcraft-hoo-dles: 3.61.01
-Candy-Crush-Saga-hxreborn: 1.340.0.1
-Patches: hxreborn/patches-1.91.0.mpp  
-Candy-Crush-Soda-Saga-hxreborn: 1.331.3
-Cx-File-Explorer-hxreborn: 2.8.3
-MovieBox-hxreborn: 4.0.03.1020.03
-ProtonVPN-hxreborn: 5.21.57.0
-Protonmail-hxreborn: 7.12.11
-Symfonium-hxreborn: 15.1.0
-TradingView-hxreborn: 1.20.86.0.1002565
-Walpy-Wallpapers-hxreborn: 3.1.7
-ZArchiver-hxreborn: 1.0.10
+nzb360-hyzor: 25.3  
+Patches: hyzor/patches-1.12.1.mpp  
 Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -222,7 +223,16 @@ qBitConnect-rushiranpise: 2.0.6
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                    
+Patches: sushruth/patches-1.0.0.mpp                                                                      
 
 ### Built versions  
-nzb360-hyzor: 25.3  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
+Cx-File-Explorer-hxreborn: 2.8.3
+MovieBox-hxreborn: 4.0.03.1020.03
+ProtonVPN-hxreborn: 5.22.3.0
+Protonmail-hxreborn: 7.12.11
+Symfonium-hxreborn: 15.1.0
+TradingView-hxreborn: 1.20.86.0.1002565
+Walpy-Wallpapers-hxreborn: 3.1.7
+ZArchiver-hxreborn: 1.0.10  
