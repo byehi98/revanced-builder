@@ -15,7 +15,7 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 ## Build Status
 <!-- BUILD_STATUS_START -->
 <details>
-<summary><b>174 of 175 apps built</b> — click to expand the full list</summary>
+<summary><b>174 of 174 apps built</b> — click to expand the full list</summary>
 
 #### `Akash-Sriram/morphe-google-photos` · `patches-1.18.0.mpp`
 
@@ -202,11 +202,11 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | `Walpy-Wallpapers-hxreborn` ([APK](https://github.com/byehi98/revanced-builder/releases/download/478/walpy-wallpapers-hxreborn-hxreborn-v3.1.7-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.feresr.walpy%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Walpy-Wallpapers-hxreborn%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22walpy-wallpapers-hxreborn-hxreborn%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 | `ZArchiver-hxreborn` ([APK](https://github.com/byehi98/revanced-builder/releases/download/478/zarchiver-hxreborn-hxreborn-v1.0.10-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22ru.zdevs.zarchiver%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22ZArchiver-hxreborn%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22zarchiver-hxreborn-hxreborn%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `hyzor/hyzor-morphe-patches` · `patches-1.12.0.mpp`
+#### `hyzor/hyzor-morphe-patches` · `patches-1.12.1.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `nzb360-hyzor` ([APK](https://github.com/byehi98/revanced-builder/releases/download/478/nzb360-hyzor-hyzor-v25.3-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.kevinforeman.nzb360%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22nzb360-hyzor%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22nzb360-hyzor-hyzor%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `nzb360-hyzor` ([APK](https://github.com/byehi98/revanced-builder/releases/download/480/nzb360-hyzor-hyzor-v25.3-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.kevinforeman.nzb360%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22nzb360-hyzor%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22nzb360-hyzor-hyzor%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `IMXEren/mix-patches` · `patches-1.4.1.mpp`
 
@@ -239,7 +239,6 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `Soccer-Star-legendsciber` | ❌ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.soccer.score.star%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Soccer-Star-legendsciber%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22soccer-star-legendsciber-legendsciber%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 | `Subway-Surfers-legendsciber` ([APK](https://github.com/byehi98/revanced-builder/releases/download/469/subway-surfers-legendsciber-legendsciber-v3.72.0-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.kiloo.subwaysurf%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Subway-Surfers-legendsciber%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22subway-surfers-legendsciber-legendsciber%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `MiguelNinja19/miguel-morphe-patches` · `patches-1.13.6.mpp`
