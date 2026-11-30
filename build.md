@@ -1,17 +1,11 @@
 
-**3 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-Patches: BholeyKaBhakt/patches-2.16.5.mpp  
-[Changelog](https://github.com/BholeyKaBhakt/android-patches-xtra/releases/tag/v2.16.5)
-
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.4.0-all.jar  
-Patches: legendsciber/patches-1.59.0.mpp  
-[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.59.1)  
+Patches: hyzor/patches-1.12.1.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.12.1)  
 
 Skipped:  
 Google-Photos-Akash-Sriram: 7.99.0.1007655401
@@ -20,6 +14,11 @@ Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.2.2
 Patches: Aunali321/patches-2.0.0.rvp  
+Automate-xtra: 1.54.0-play
+Patches: BholeyKaBhakt/patches-2.16.5.mpp  
+Backdrops-xtra: 6.6
+Patches: BholeyKaBhakt/patches-2.16.5.mpp  
+Speedtest-xtra: 7.1.4  
 All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
 Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
 RS-File-Manager-BlazeFTL: 2.3.2
@@ -170,8 +169,6 @@ Symfonium-hxreborn: 15.1.0
 TradingView-hxreborn: 1.20.86.0.1002565
 Walpy-Wallpapers-hxreborn: 3.1.7
 ZArchiver-hxreborn: 1.0.10
-nzb360-hyzor: 25.3  
-Patches: hyzor/patches-1.12.0.mpp  
 Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -179,8 +176,8 @@ Patches: kiraio-moe/patches-1.3.0.mpp
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
-Patches: legendsciber/patches-1.59.0.mpp  
 Subway-Surfers-legendsciber: 3.72.0  
+Patches: legendsciber/patches-1.59.0.mpp  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
 Chess-com-Prathxm: 4.10.0
@@ -225,9 +222,7 @@ qBitConnect-rushiranpise: 2.0.6
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                  
+Patches: sushruth/patches-1.0.0.mpp                                                                    
 
 ### Built versions  
-Automate-xtra: 1.54.0-play
-Backdrops-xtra: 6.6
-Speedtest-xtra: 7.1.4  
+nzb360-hyzor: 25.3  
