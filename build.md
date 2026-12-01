@@ -1,11 +1,42 @@
 
-**1 apps built.**
+**11 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
-Patches: bearinmindcat/patches-2.10.4.mpp  
-[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4)  
+Patches: Akash-Sriram/patches-1.18.0.mpp  
+[Changelog](https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.18.0)
+
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+Patches: Alastor-Kaneki/patches-1.15.3.mpp  
+[Changelog](https://github.com/Alastor-Kaneki/Morphe-Patches/releases/tag/v1.16.0)
+
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+Patches: hyzor/patches-1.12.1.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.12.1)
+
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+Patches: jkennethcarino/patches-2.0.1.mpp  
+[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.0.1)
+
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+Patches: kiraio-moe/patches-1.3.0.mpp  
+[Changelog](https://github.com/kiraio-moe/Lain-Patches/releases/tag/v1.3.0)
+
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+Patches: legendsciber/patches-1.59.0.mpp  
+[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.59.1)
+
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+Patches: spicetify/patches-1.3.0.mpp  
+[Changelog](https://github.com/spicetify/morphe-patches/releases/tag/v1.3.0)
+
+CLI: MorpheApp/morphe-desktop-2.5.0-all.jar  
+Patches: sushruth/patches-1.0.0.mpp  
+[Changelog](https://github.com/sushruth/imgur-patches/releases/tag/v1.0.0)  
 
 Skipped:  
 Telegram-Aunali321: 13.2.2
@@ -69,6 +100,8 @@ Patches: arandomhooman/patches-1.53.0.mpp
 FolderSync-hoomans: 4.12.0
 Microsoft-SwiftKey-hoomans: 9.13.13.5
 Poweramp-hoomans: build-1025-bundle-play  
+Google-Maps-bearinmindcat: 26.44.06.1006895251  
+Patches: bearinmindcat/patches-2.10.4.mpp  
 Brave-Bufferk: 1.92.140
 Patches: bufferk/patches-1.8.1.mpp  
 Medium-bufferk: 4.5.1784910928
@@ -163,9 +196,6 @@ Symfonium-hxreborn: 15.1.0
 TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 ZArchiver-hxreborn: 1.0.10  
-Camera-lain: 5.4.0
-Hidden-Settings-lain: 7.34
-iLovePDF-lain: 4.0.1
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
 Chess-com-Prathxm: 4.10.0
@@ -206,7 +236,17 @@ TeraBox-rushiranpise: 4.28.5
 Torrent-Search-rushiranpise: 2.3.3
 Unimote-rushiranpise: 1.8.1
 Yatri-rushiranpise: 5.0.6
-qBitConnect-rushiranpise: 2.0.6    
+qBitConnect-rushiranpise: 2.0.6      
 
 ### Built versions  
-Google-Maps-bearinmindcat: 26.44.06.1006895251  
+AudioRelay-lain: 0.26.1
+Camera-lain: 5.4.0
+Google-Photos-Akash-Sriram: 7.99.0.1007655401
+Hidden-Settings-lain: 7.34
+Imgur-sushruth: 7.34.0.0
+Opera-GX-Kaneki: 3.3.18
+Reddit-Adobo: 2026.47.0
+Spotify-spicetify: 9.2.4.2644
+Subway-Surfers-legendsciber: 3.72.0
+iLovePDF-lain: 4.0.1
+nzb360-hyzor: 25.3  
