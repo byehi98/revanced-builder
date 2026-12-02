@@ -87,4 +87,5 @@ jobs:
     if: ${{ needs.check.outputs.SHOULD_BUILD == 1 }}
     with:
       app: ${{ inputs.app }}
+      force: ${{ inputs.force_build }}
     secrets: inherit

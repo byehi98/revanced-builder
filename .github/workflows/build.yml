@@ -10,6 +10,12 @@ on:
         type: string
         required: false
         default: ""
+      # set by the CI `force_build` input: a forced build with no app may
+      # intentionally rebuild the whole config when there are no updates
+      force:
+        type: boolean
+        required: false
+        default: false
 
   workflow_dispatch:
     inputs:
@@ -74,6 +80,14 @@ jobs:
         if: ${{ inputs.from_ci || inputs.app != '' }}
         env:
           APP: ${{ inputs.app }}
+          FORCE: ${{ inputs.force }}
+          # config_update talks to the GitHub API for every patch source. Without
+          # a token those calls are unauthenticated, hit the 60/hour limit and
+          # fail with 403; config_update then finds no updates and no
+          # config.json is written, so the build falls back to the whole
+          # config.toml and rebuilds every app. The check job always had the
+          # token, which is why it still triggered the build.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -n "$APP" ]; then
             # A forced build after adding an app builds just that table. This
@@ -105,6 +119,16 @@ jobs:
             UPDATE_CFG=$(./build.sh config.toml --config-update)
             if [ -n "$UPDATE_CFG" ]; then
               echo "$UPDATE_CFG" > config.json
+            elif [ "$FORCE" = "true" ]; then
+              # Explicitly forced full build with no detected updates.
+              echo "Forced build: config update found nothing, using the full config."
+            else
+              # The check job only starts this workflow when it saw updates.
+              # An empty result here means the lookups failed (usually an API
+              # 403), not that every app is up to date. Never turn that into a
+              # full catalog rebuild.
+              echo "::error::config update produced no config; refusing to rebuild the whole catalog"
+              exit 1
             fi
           fi
 

@@ -36,11 +36,20 @@ jobs:
 
       - name: Update config
         if: ${{ inputs.from_ci }}
+        env:
+          # config_update calls the GitHub API once per patch source; without a
+          # token those calls are rate limited and silently find no updates.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if git checkout origin/update build.md; then
             UPDATE_CFG=$(./build.sh config.toml --config-update)
             if [ -n "$UPDATE_CFG" ]; then
               echo "$UPDATE_CFG" > config.json
+            else
+              # Empty output here means either "nothing changed" or "the API
+              # lookups failed". Either way the matrix must stay empty instead
+              # of falling back to config.toml and rebuilding every app.
+              echo '{}' > config.json
             fi
           fi
       - name: Extract Matrix

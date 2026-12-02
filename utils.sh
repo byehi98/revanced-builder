@@ -302,6 +302,12 @@ config_update() {
 	: >"$TEMP_DIR"/skipped
 	local upped=()
 	local prcfg=false
+	# A failed source lookup must not erase the app from build.md: keep its
+	# last known entry so the next run does not mistake it for a new app and
+	# rebuild it.
+	keep_previous() {
+		grep -m1 "^$1:" build.md >>"$TEMP_DIR"/skipped 2>/dev/null || true
+	}
 	for table_name in $(toml_get_table_names); do
 		if [ -z "$table_name" ]; then continue; fi
 		# `--app` narrows config_update to the selected app(s), like the build
@@ -333,18 +339,33 @@ config_update() {
 			rv_rel=$(src_api "$PATCHES_SRC")
 
 			if [ "$PATCHES_VER" = "dev" ]; then
-				last_patches=$(src_req "$PATCHES_SRC" "$rv_rel" - | jq -e -r '.[0]') || continue
+				if ! last_patches=$(src_req "$PATCHES_SRC" "$rv_rel" - | jq -e -r '.[0]'); then
+					keep_previous "$table_name"
+					continue
+				fi
 			elif [ "$PATCHES_VER" = "latest" ]; then
 				if [[ $PATCHES_SRC == GitLab:* ]]; then
-					last_patches=$(src_req "$PATCHES_SRC" "$rv_rel" - | jq -e '.[0]') || continue
+					if ! last_patches=$(src_req "$PATCHES_SRC" "$rv_rel" - | jq -e '.[0]'); then
+						keep_previous "$table_name"
+						continue
+					fi
 				else
-					last_patches=$(src_req "$PATCHES_SRC" "$rv_rel/latest" -) || continue
+					if ! last_patches=$(src_req "$PATCHES_SRC" "$rv_rel/latest" -); then
+						keep_previous "$table_name"
+						continue
+					fi
 				fi
 			else
 				if [[ $PATCHES_SRC == GitLab:* ]]; then
-					last_patches=$(src_req "$PATCHES_SRC" "${rv_rel}/${PATCHES_VER}" -) || continue
+					if ! last_patches=$(src_req "$PATCHES_SRC" "${rv_rel}/${PATCHES_VER}" -); then
+						keep_previous "$table_name"
+						continue
+					fi
 				else
-					last_patches=$(src_req "$PATCHES_SRC" "$rv_rel/tags/${PATCHES_VER}" -) || continue
+					if ! last_patches=$(src_req "$PATCHES_SRC" "$rv_rel/tags/${PATCHES_VER}" -); then
+						keep_previous "$table_name"
+						continue
+					fi
 				fi
 			fi
 
