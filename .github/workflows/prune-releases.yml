@@ -1,0 +1,69 @@
+name: Prune Unreferenced Releases
+
+# Keeps the release list limited to what the README, the Obtainium catalogue and
+# the module update files actually point at.  Runs after the README/site are
+# refreshed, plus a daily schedule as a safety net.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/prune_releases.py'
+      - '.github/workflows/prune-releases.yml'
+  workflow_run:
+    workflows: ["Update README Build Status"]
+    types: [completed]
+  schedule:
+    - cron: "43 6 * * *"
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Delete the releases (uncheck for a dry run)"
+        required: false
+        type: boolean
+        default: true
+
+concurrency:
+  group: prune-releases
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  prune:
+    # workflow_run also fires for failed README updates; pruning against stale
+    # references is still safe, but there is no need to do it twice.
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Generate current catalogue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >-
+          python3 scripts/generate_site.py
+          --repo "${{ github.repository }}"
+          --output /tmp/rvb-site/data.json
+
+      - name: Prune unreferenced releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          apply=--apply
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.apply }}" != "true" ]; then
+            apply=""
+          fi
+          python3 scripts/prune_releases.py \
+            --repo "${{ github.repository }}" \
+            --site-data /tmp/rvb-site/data.json \
+            $apply

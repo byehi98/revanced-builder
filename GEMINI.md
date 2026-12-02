@@ -85,6 +85,7 @@ fork can sign with its own certificate without editing tracked files.
 - `./build.sh <config.toml> --config-update`: Update the configuration file.
 - `./add-app.sh <app-name> <patch-source> [package-name]`: Add or update an app table in `configs/<owner>-<repo>.toml` using the canonical config style (standard header, key order, aligned `=`) and an `<app>-<rv-brand>` table name like `[TradingView-hxreborn]`. Supports `--link <morphe-add-source-url>` (GitHub, GitLab and Codeberg links), `--json`, `--dry-run`, `--table`, `--brand`, `--cli-source` and preserves existing comments/unmanaged keys. Name/package resolution checks the site catalog (`morphe-patches.software/data/catalog.json`) first, using exact normalized matches and failing with a candidate list when ambiguous, then falls back to existing configs, the GitHub release index and the Morphe archive. New tables get `aptoide-dlurl` and `apkeep-dlurl`; `morphe-dlurl` is only added with `--morphe`.
 - `bash build-termux.sh`: Specialized build script for Termux environments.
+- `python3 scripts/prune_releases.py [--apply]`: Delete GitHub releases that are no longer referenced by the README build-status links, `site/data.json` or the module update files on the `update` branch. Runs as a dry run unless `--apply` is passed; the newest release is always kept.
 - `make site`: Generate `site/data.json` and `site/apps/*.html`.
 - `make preview`: Generate the site and serve it on `http://localhost:8000`.
 - `make check`: Run the full local validation gate.
