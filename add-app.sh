@@ -12,7 +12,8 @@ Usage:
   ./add-app.sh --app <name> --source <owner/repo> [options]
 
 Options:
-  --link <url>         Morphe add-source URL (fills app, source and package)
+  --link <url>         Morphe add-source URL, GitHub/GitLab/Codeberg
+                       (fills app, source and package)
   --package <pkg>      Android package name (otherwise resolved)
   --table <name>       exact config table name (default: <app>-<rv-brand>)
   --brand <name>       rv-brand override (default: file brand, then owner)

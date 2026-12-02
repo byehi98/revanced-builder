@@ -80,12 +80,18 @@ BRAND_ALIASES = {
 CLI_ALIASES = {
     "Aunali321/ReVancedExperiments": "ReVanced/revanced-cli",
 }
-# Links produced by the Morphe website's "add source" button.
+# Links produced by the Morphe website's "add source" button.  The provider is
+# encoded in one query parameter per forge, in the same order the site uses.
 MORPHE_LINK_HOSTS = {
     "morphe.software",
     "www.morphe.software",
     "morphe-patches.software",
     "www.morphe-patches.software",
+}
+MORPHE_PROVIDER_PARAMS = {
+    "github": "",
+    "gitlab": "GitLab:",
+    "codeberg": "Codeberg:",
 }
 
 EXIT_ERROR = 1
@@ -613,18 +619,29 @@ def parse_morphe_link(url: str) -> MorpheLink:
         )
 
     query = urllib.parse.parse_qs(parsed.query)
-    github = (query.get("github") or [""])[0].strip()
     package = (query.get("app") or [""])[0].strip()
     app_name = (query.get("appName") or [""])[0].strip() or None
 
-    if not github:
-        raise Failure("morphe link is missing the 'github' parameter")
+    # The site uses one parameter per forge (github=, gitlab=, codeberg=) and
+    # only ever sets one of them.
+    providers = [
+        (prefix, value)
+        for param, prefix in MORPHE_PROVIDER_PARAMS.items()
+        if (value := (query.get(param) or [""])[0].strip())
+    ]
+    if not providers:
+        raise Failure(
+            "morphe link is missing the 'github', 'gitlab' or 'codeberg' parameter"
+        )
+    if len(providers) > 1:
+        names = ", ".join(param for param in MORPHE_PROVIDER_PARAMS if query.get(param))
+        raise Failure(f"morphe link specifies more than one patch source: {names}")
     if not package:
         raise Failure("morphe link is missing the 'app' parameter")
 
-    _, repo = validate_source(github)
+    prefix, repo = validate_source(providers[0][0] + providers[0][1])
     return MorpheLink(
-        source=repo,
+        source=prefix + repo,
         package=validate_package(package),
         app_name=validate_app_name(app_name) if app_name else None,
     )
@@ -1250,7 +1267,10 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--package", dest="package_flag", help="Android package")
     parser.add_argument(
         "--link",
-        help="Morphe add-source URL (fills app name, patch source and package)",
+        help=(
+            "Morphe add-source URL for a GitHub, GitLab or Codeberg source "
+            "(fills app name, patch source and package)"
+        ),
     )
     parser.add_argument(
         "--table",
@@ -1306,7 +1326,8 @@ def main(argv: list[str] | None = None) -> int:
 
     if link:
         if source_input:
-            _, source = validate_source(source_input)
+            prefix, source_repo_name = validate_source(source_input)
+            source = prefix + source_repo_name
             if source.lower() != link.source.lower():
                 raise Failure(
                     f"patch source '{source}' conflicts with the morphe link "
@@ -1332,7 +1353,8 @@ def main(argv: list[str] | None = None) -> int:
             raise Failure(
                 "missing patch source (pass it positionally, with --source, or use --link)"
             )
-        _, source = validate_source(source_input)
+        prefix, source_repo_name = validate_source(source_input)
+        source = prefix + source_repo_name
         explicit_package = validate_package(package_input) if package_input else None
 
     if not app_input:
@@ -1341,7 +1363,7 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     app_input = validate_app_name(app_input)
-    owner, repo = source.split("/", 1)
+    owner, repo = source_repo(source).split("/", 1)
 
     records, by_table = load_index()
     if link:
