@@ -116,7 +116,9 @@ patches-source  = "hxreborn/morphe-patches"
 cli-source      = "MorpheApp/morphe-cli"
 rv-brand        = "hxreborn"
 morphe-dlurl    = "org.kustom.widget"
-aptoide-dlurl   = "org.kustom.widget"
+# No aptoide: its "universal" APK is a re-signed repack with PairIP stripped,
+# and the KWGT patches need the virtualized stubs from the Play split bundle.
+# APKPure serves that bundle (XAPK), so let apkeep/apkpure handle it instead.
 apkeep-dlurl    = "org.kustom.widget"
 apkpure-dlurl   = "https://apkpure.net/kwgt/org.kustom.widget"
 gplaydl-dlurl   = "org.kustom.widget"
