@@ -55,6 +55,11 @@ jobs:
           --repo "${{ github.repository }}"
           --output site/data.json
 
+      - name: Install ImageMagick
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends imagemagick librsvg2-bin
+
       - name: Fetch missing launcher icons
         continue-on-error: true
         run: python3 scripts/fetch_icons.py

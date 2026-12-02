@@ -82,6 +82,7 @@
             util-linux # flock, used by _with_lock() in utils.sh
             pipx
             python3
+            imagemagick # rasterises APK launcher icons in scripts/fetch_icons.py
             shellcheck
             nodejs
           ] ++ [ apkeep ];
