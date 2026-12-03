@@ -1,27 +1,18 @@
 
-**11 apps built.**
+**7 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: byehi98/patches-1.53.2-dev.6.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.53.2-dev.6)
+Patches: byehi98/patches-1.53.2-dev.7.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.53.2-dev.7)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: MorpheApp/patches-2.5.0-dev.11.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.5.0-dev.11)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: prathxmOp/patches-1.21.0.mpp  
-[Changelog](https://github.com/prathxmOp/prathxm-patches/releases/tag/v1.21.0)  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar    
 
 Skipped:  
 Google-Photos-Akash-Sriram: 8.0.0.1011730683
@@ -65,8 +56,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.4.0.mpp  
+Reddit-Morphe-Dev: 2026.48.0
+Patches: MorpheApp/patches-2.5.0-dev.11.mpp  
 YouTube-Morphe: 21.30.216
+YouTube-Morphe-Dev: 21.47.483
 YouTube-Music-Morphe: 9.30.53  
+YouTube-Music-Morphe-Dev: 9.47.52  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-1.6.6.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -183,6 +178,8 @@ Subway-Surfers-legendsciber: 3.72.0
 Patches: legendsciber/patches-1.59.0.mpp  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
+Chess-com-Prathxm: 4.10.29-googleplay
+Patches: prathxmOp/patches-1.21.0.mpp  
 AccuBattery-rushiranpise: 2.1.8
 Patches: rushiranpise/patches-1.23.1.mpp  
 Accuweather-rushiranpise: 21.1.15-3-rc
@@ -225,17 +222,13 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp          
+Patches: sushruth/patches-1.0.0.mpp            
 
 ### Built versions  
-Chess-com-Prathxm: 4.10.29-googleplay
 Dead-Target-okish: 4.186.0
 Freejobalert-okish: 1.0.0
 Lemmings-Puzzle-Survival-okish: 9.5.1
 Plants-vs-Zombies-Free-okish: 3.19.0
-Reddit-Morphe-Dev: 2026.48.0
 Smashit-okish: 1.5.14
 Vector-okish: 2.10.2
-Vita-Mahjong-okish: 3.49.0
-YouTube-Morphe-Dev: 21.47.483
-YouTube-Music-Morphe-Dev: 9.47.52  
+Vita-Mahjong-okish: 3.49.0  
