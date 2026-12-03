@@ -1,15 +1,25 @@
 
-**2 apps built.**
+**12 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
-CLI: MorpheApp/morphe-desktop-2.6.2-all.jar  
-Patches: hyzor/patches-1.16.0.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.16.0)
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+Patches: hxreborn/patches-1.96.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.96.0)
 
-CLI: MorpheApp/morphe-desktop-2.6.2-all.jar  
-Patches: prathxmOp/patches-1.20.0.mpp  
-[Changelog](https://github.com/prathxmOp/prathxm-patches/releases/tag/v1.20.0)  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+Patches: prathxmOp/patches-1.20.1.mpp  
+[Changelog](https://github.com/prathxmOp/prathxm-patches/releases/tag/v1.20.1)  
 
 Skipped:  
 Google-Photos-Akash-Sriram: 8.0.0.1011730683
@@ -158,18 +168,8 @@ AquaMail-heval99: 2.8.1
 CamScanner-heval99: 30.5.2611270000
 Firefox-heval99: 160.0.1  
 Truecaller-heval99: 26.45.5
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Patches: hxreborn/patches-1.95.0.mpp  
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-KWGT-hxreborn: 3.82b621115  
-MovieBox-hxreborn: 4.0.04.1127.03
-ProtonVPN-hxreborn: 5.22.3.0
-Protonmail-hxreborn: 7.12.11
-Symfonium-hxreborn: 15.1.0
-TradingView-hxreborn: 1.20.87.2.1002610
-Walpy-Wallpapers-hxreborn: 3.1.7
-ZArchiver-hxreborn: 1.0.10
+nzb360-hyzor: 25.4  
+Patches: hyzor/patches-1.16.0.mpp  
 Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -223,8 +223,18 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp      
+Patches: sushruth/patches-1.0.0.mpp        
 
 ### Built versions  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Chess-com-Prathxm: 4.10.29-googleplay
-nzb360-hyzor: 25.4  
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+ProtonVPN-hxreborn: 5.22.3.0
+Protonmail-hxreborn: 7.12.11
+Symfonium-hxreborn: 15.1.0
+TradingView-hxreborn: 1.20.87.2.1002610
+Walpy-Wallpapers-hxreborn: 3.1.7
+ZArchiver-hxreborn: 1.0.10  
