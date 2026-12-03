@@ -206,11 +206,11 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | `Walpy-Wallpapers-hxreborn` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/walpy-wallpapers-hxreborn-hxreborn-v3.1.7-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.feresr.walpy%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Walpy-Wallpapers-hxreborn%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22walpy-wallpapers-hxreborn-hxreborn%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 | `ZArchiver-hxreborn` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/zarchiver-hxreborn-hxreborn-v1.0.10-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22ru.zdevs.zarchiver%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22ZArchiver-hxreborn%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22zarchiver-hxreborn-hxreborn%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `hyzor/hyzor-morphe-patches` · `patches-1.15.0.mpp`
+#### `hyzor/hyzor-morphe-patches` · `patches-1.16.0.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `nzb360-hyzor` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/nzb360-hyzor-hyzor-v25.4-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.kevinforeman.nzb360%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22nzb360-hyzor%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22nzb360-hyzor-hyzor%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `nzb360-hyzor` ([APK](https://github.com/byehi98/revanced-builder/releases/download/491/nzb360-hyzor-hyzor-v25.4-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.kevinforeman.nzb360%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22nzb360-hyzor%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22nzb360-hyzor-hyzor%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `IMXEren/mix-patches` · `patches-1.4.1.mpp`
 
@@ -275,11 +275,11 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `Letterboxd-mvaishak` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/letterboxd-mvaishak-mvaishak-v3.6.9-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.letterboxd.letterboxd%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Letterboxd-mvaishak%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22letterboxd-mvaishak-mvaishak%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `prathxmOp/prathxm-patches` · `patches-1.19.1.mpp`
+#### `prathxmOp/prathxm-patches` · `patches-1.20.0.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `Chess-com-Prathxm` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/chess-com-prathxm-prathxm-v4.10.29-googleplay-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.chess%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Chess-com-Prathxm%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22chess-com-prathxm-prathxm%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `Chess-com-Prathxm` ([APK](https://github.com/byehi98/revanced-builder/releases/download/491/chess-com-prathxm-prathxm-v4.10.29-googleplay-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.chess%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Chess-com-Prathxm%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22chess-com-prathxm-prathxm%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `RookieEnough/De-Vanced` · `patches-1.6.6.mpp`
 
@@ -354,13 +354,13 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `Imgur-sushruth` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/imgur-sushruth-imgur-v7.34.0.0-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.imgur.mobile%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Imgur-sushruth%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22imgur-sushruth-imgur%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `SysAdminDoc/HushPinterest` · `patches-0.0.15.mpp`
+#### `SysAdminDoc/HushPinterest` · `patches-0.0.27.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
 | `Pinterest-SysAdminDoc` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/pinterest-sysadmindoc-sysadmindoc-v14.45.0-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.pinterest%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Pinterest-SysAdminDoc%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22pinterest-sysadmindoc-sysadmindoc%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `SysAdminDoc/HushTelegram` · `patches-0.0.15.mpp`
+#### `SysAdminDoc/HushTelegram` · `patches-0.0.27.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
