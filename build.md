@@ -1,16 +1,22 @@
 
-**7 apps built.**
+**10 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: byehi98/patches-1.54.0-dev.2.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.54.0-dev.2)
+Patches: byehi98/patches-1.54.0-dev.3.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.54.0-dev.3)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+Patches: MorpheApp/patches-2.6.0-dev.1.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.1)
+
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar    
 
@@ -56,12 +62,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.5.0.mpp  
-Reddit-Morphe-Dev: 2026.49.0
-Patches: MorpheApp/patches-2.5.0.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.47.483
 YouTube-Music-Morphe: 9.35.54
-YouTube-Music-Morphe-Dev: 9.47.52
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-1.6.6.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -222,13 +224,16 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                  
+Patches: sushruth/patches-1.0.0.mpp                    
 
 ### Built versions  
 Dead-Target-okish: 4.186.0
 Freejobalert-okish: 1.0.0
 Lemmings-Puzzle-Survival-okish: 9.5.1
 Plants-vs-Zombies-Free-okish: 3.19.0
+Reddit-Morphe-Dev: 2026.49.0
 Smashit-okish: 1.5.15
-Vector-okish: 2.10.2
-Vita-Mahjong-okish: 3.49.0  
+Vector-okish: 3.1.0
+Vita-Mahjong-okish: 3.49.0
+YouTube-Morphe-Dev: 21.47.483
+YouTube-Music-Morphe-Dev: 9.47.52  
