@@ -1,15 +1,11 @@
 
-**2 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: hyzor/patches-1.17.0.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.17.0)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: SysAdminDoc/patches-0.0.16.mpp  
-[Changelog](https://github.com/SysAdminDoc/HushPinterest/releases/tag/v0.0.16)  
+Patches: hyzor/patches-1.19.0.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.19.0)  
 
 Skipped:  
 Google-Photos-Akash-Sriram: 8.0.0.1011730683
@@ -69,6 +65,8 @@ Irplus-RookieEnough: 1.9.13
 Letterboxd-RookieEnough: 3.6.12
 Photomath-RookieEnough: 8.48.0
 SoundCloud-RookieEnough: 2026.11.20.release
+Pinterest-SysAdminDoc: 14.46.0
+Patches: SysAdminDoc/patches-0.0.16.mpp  
 Telegram-Hush: 13.4.4
 Patches: SysAdminDoc/patches-0.0.28.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
@@ -223,8 +221,7 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                            
+Patches: sushruth/patches-1.0.0.mpp                              
 
 ### Built versions  
-Pinterest-SysAdminDoc: 14.46.0
 nzb360-hyzor: 25.4  
