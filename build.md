@@ -1,24 +1,15 @@
 
-**5 apps built.**
+**2 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: byehi98/patches-1.54.0.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.54.0)
+Patches: hyzor/patches-1.17.0.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.17.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: byehi98/patches-1.55.0-dev.1.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.55.0-dev.1)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: crimera/patches-3.12.0.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.12.0)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: hyzor/patches-1.16.1.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.16.1)  
+Patches: SysAdminDoc/patches-0.0.16.mpp  
+[Changelog](https://github.com/SysAdminDoc/HushPinterest/releases/tag/v0.0.16)  
 
 Skipped:  
 Google-Photos-Akash-Sriram: 8.0.0.1011730683
@@ -78,8 +69,6 @@ Irplus-RookieEnough: 1.9.13
 Letterboxd-RookieEnough: 3.6.12
 Photomath-RookieEnough: 8.48.0
 SoundCloud-RookieEnough: 2026.11.20.release
-Pinterest-SysAdminDoc: 14.45.0
-Patches: SysAdminDoc/patches-0.0.15.mpp  
 Telegram-Hush: 13.4.4
 Patches: SysAdminDoc/patches-0.0.28.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
@@ -114,6 +103,7 @@ Earn-to-Die-2-okish: 1.5.6
 Fancy-Pants-okish: 1.0.52
 Freejobalert-okish: 1.0.0
 Fruit-Ninja-okish: 3.98.4
+Grimvalor-okish: 1.2.13
 HAAK-okish: 1.4.3
 Head-Basketball-okish: 4.6.4
 Head-Soccer-okish: 7.1.12
@@ -135,6 +125,7 @@ Progressbar95-okish: 1.1111
 Rodeo-Stampede-okish: 4.27.0
 Shooty-Skies-okish: 3.441.100105
 Smashit-okish: 1.5.15
+Swamp-Attack-2-okish: 1.5.2
 Swamp-Attack-okish: 4.9.1.0
 Swift-Backup-okish: 5.1.1
 Swordigo-okish: 1.4.13
@@ -143,9 +134,12 @@ Traffic-Racer-okish: 4.0
 Traffic-Rider-okish: 2.21
 Truecloud-okish: 4.6.5.13
 Vector-okish: 3.1.0
+Vita-Mahjong-okish: 3.50.1
 Minesweeper-cesbar: 1.21.3
 Patches: cesbar/patches-1.14.0.mpp  
 Solitaire-cesbar: 1.20.3
+Twitter-crimera: 12.19.1-release.0
+Patches: crimera/patches-3.12.0.mpp  
 Brave-Beta-dh6k: 1.101.57
 Patches: dh6k/patches-1.9.0.mpp  
 Brave-Nightly-dh6k: 1.102.43
@@ -229,11 +223,8 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                          
+Patches: sushruth/patches-1.0.0.mpp                            
 
 ### Built versions  
-Grimvalor-okish: 1.2.13
-Swamp-Attack-2-okish: 1.5.2
-Twitter-crimera: 12.19.1-release.0
-Vita-Mahjong-okish: 3.50.1
+Pinterest-SysAdminDoc: 14.46.0
 nzb360-hyzor: 25.4  
