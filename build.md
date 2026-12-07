@@ -4,8 +4,8 @@
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: hyzor/patches-1.19.0.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.19.0)  
+Patches: hyzor/patches-1.19.1.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.19.1)  
 
 Skipped:  
 Google-Photos-Akash-Sriram: 8.0.0.1011730683
@@ -221,7 +221,7 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.3.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                              
+Patches: sushruth/patches-1.0.0.mpp                                
 
 ### Built versions  
 nzb360-hyzor: 25.4  
