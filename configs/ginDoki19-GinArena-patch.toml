@@ -1,0 +1,19 @@
+# ginDoki19/GinArena-patch
+#
+# Patches bundle: https://github.com/ginDoki19/GinArena-patch
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[WPS-Office-ginDoki19]
+patches-source  = "ginDoki19/GinArena-patch"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "ginDoki19"
+morphe-dlurl    = "cn.wps.moffice_eng"
+aptoide-dlurl   = "cn.wps.moffice_eng"
+apkeep-dlurl    = "cn.wps.moffice_eng"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/wps-software-pte-ltd/wps-office-pdf/"
+apkpure-dlurl   = "https://apkpure.net/wps-office/cn.wps.moffice_eng"
+gplaydl-dlurl   = "cn.wps.moffice_eng"

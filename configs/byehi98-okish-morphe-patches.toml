@@ -650,3 +650,21 @@ aptoide-dlurl   = "com.blackpanther.ninjaarashi"
 apkeep-dlurl    = "com.blackpanther.ninjaarashi"
 apkpure-dlurl   = "https://apkpure.net/ninja-arashi/com.blackpanther.ninjaarashi"
 gplaydl-dlurl   = "com.blackpanther.ninjaarashi"
+
+[Shadow-Fight-2-okish]
+patches-source  = "byehi98/okish-morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "okish"
+morphe-dlurl    = "com.nekki.shadowfight"
+apkeep-dlurl    = "com.nekki.shadowfight"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/nekki/shadow-fight-2/"
+apkpure-dlurl   = "https://apkpure.net/shadow-fight-2/com.nekki.shadowfight"
+gplaydl-dlurl   = "com.nekki.shadowfight"
+
+[Magic-Sort-okish]
+patches-source  = "byehi98/okish-morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "okish"
+apkeep-dlurl    = "com.grandgames.magicsort"
+apkpure-dlurl   = "https://apkpure.net/magic-sort/com.grandgames.magicsort"
+gplaydl-dlurl   = "com.grandgames.magicsort"

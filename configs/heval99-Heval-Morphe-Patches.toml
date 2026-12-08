@@ -93,3 +93,19 @@ apkeep-dlurl    = "com.eyecon.global"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/eyecon-phone-dialer-contacts/eyecon-caller-id-spam-block/"
 apkpure-dlurl   = "https://apkpure.net/eyecon/com.eyecon.global"
 gplaydl-dlurl   = "com.eyecon.global"
+
+[GPS-Map-Camera-Editor-heval99]
+patches-source  = "heval99/Heval-Morphe-Patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "heval99"
+apkeep-dlurl    = "com.gkfriend.gpsmapcameraeditor"
+apkpure-dlurl   = "https://apkpure.net/gps-map-camera-editor/com.gkfriend.gpsmapcameraeditor"
+gplaydl-dlurl   = "com.gkfriend.gpsmapcameraeditor"
+
+[CREX-heval99]
+patches-source  = "heval99/Heval-Morphe-Patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "heval99"
+apkeep-dlurl    = "in.cricketexchange.app.cricketexchange"
+apkpure-dlurl   = "https://apkpure.net/crex/in.cricketexchange.app.cricketexchange"
+gplaydl-dlurl   = "in.cricketexchange.app.cricketexchange"

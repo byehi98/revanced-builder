@@ -17,3 +17,23 @@ apkeep-dlurl    = "com.kevinforeman.nzb360"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/kevin-foreman/nzb360/"
 apkpure-dlurl   = "https://apkpure.net/nzb360/com.kevinforeman.nzb360"
 gplaydl-dlurl   = "com.kevinforeman.nzb360"
+
+[NYT-Games-hyzor]
+patches-source  = "hyzor/hyzor-morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "hyzor"
+morphe-dlurl    = "com.nytimes.crossword"
+apkeep-dlurl    = "com.nytimes.crossword"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/the-new-york-times-company/nytimes-crossword/"
+apkpure-dlurl   = "https://apkpure.net/nyt-games/com.nytimes.crossword"
+gplaydl-dlurl   = "com.nytimes.crossword"
+
+[Trakt-hyzor]
+patches-source  = "hyzor/hyzor-morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "hyzor"
+morphe-dlurl    = "tv.trakt.trakt"
+apkeep-dlurl    = "tv.trakt.trakt"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/trakt/trakt/"
+apkpure-dlurl   = "https://apkpure.net/trakt/tv.trakt.trakt"
+gplaydl-dlurl   = "tv.trakt.trakt"

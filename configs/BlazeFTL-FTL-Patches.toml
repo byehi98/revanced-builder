@@ -41,3 +41,11 @@ apkcombo-dlurl  = "https://apkcombo.com/wifi-wps-wpa-tester/com.tester.wpswpates
 apkmirror-dlurl = "https://www.apkmirror.com/apk/sangiorgi-srl/wifi-wps-wpa-tester/"
 apkpure-dlurl   = "https://apkpure.net/wifi-wps-wpa-tester/com.tester.wpswpatester"
 gplaydl-dlurl   = "com.tester.wpswpatester"
+
+[File-Manager-XFolder-FTL]
+patches-source  = "Codeberg:BlazeFTL/FTL-Patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "FTL"
+apkeep-dlurl    = "files.fileexplorer.filemanager"
+apkpure-dlurl   = "https://apkpure.net/file-manager-xfolder/files.fileexplorer.filemanager"
+gplaydl-dlurl   = "files.fileexplorer.filemanager"

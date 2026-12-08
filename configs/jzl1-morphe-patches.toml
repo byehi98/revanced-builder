@@ -1,0 +1,17 @@
+# jzl1/morphe-patches
+#
+# Patches bundle: https://github.com/jzl1/morphe-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[analiti-jzl1]
+patches-source  = "jzl1/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "jzl1"
+aptoide-dlurl   = "com.analiti.fastest.android"
+apkeep-dlurl    = "com.analiti.fastest.android"
+apkpure-dlurl   = "https://apkpure.net/analiti/com.analiti.fastest.android"
+gplaydl-dlurl   = "com.analiti.fastest.android"

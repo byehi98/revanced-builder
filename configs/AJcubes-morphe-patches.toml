@@ -1,0 +1,19 @@
+# AJcubes/morphe-patches
+#
+# Patches bundle: https://github.com/AJcubes/morphe-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[MacroDroid-AJcubes]
+patches-source  = "AJcubes/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "AJcubes"
+morphe-dlurl    = "com.arlosoft.macrodroid"
+aptoide-dlurl   = "com.arlosoft.macrodroid"
+apkeep-dlurl    = "com.arlosoft.macrodroid"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/arlosoft/macrodroid-device-automation-2/"
+apkpure-dlurl   = "https://apkpure.net/macrodroid/com.arlosoft.macrodroid"
+gplaydl-dlurl   = "com.arlosoft.macrodroid"

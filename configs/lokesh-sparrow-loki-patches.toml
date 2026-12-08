@@ -37,3 +37,12 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/lufick/document-scanner-pdf-cre
 apkpure-dlurl   = "https://apkpure.net/document-scanner/com.cv.docscanner"
 gplaydl-dlurl   = "com.cv.docscanner"
 uptodown-dlurl  = "https://doc-scanner.en.uptodown.com/android"
+
+[Advanced-Download-Manager-lokesh-sparrow]
+patches-source  = "lokesh-sparrow/loki-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "lokesh-sparrow"
+aptoide-dlurl   = "com.dv.adm"
+apkeep-dlurl    = "com.dv.adm"
+apkpure-dlurl   = "https://apkpure.net/advanced-download-manager/com.dv.adm"
+gplaydl-dlurl   = "com.dv.adm"
