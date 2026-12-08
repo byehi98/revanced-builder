@@ -1,19 +1,28 @@
 
-**19 apps built.**
+**29 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: amfakh/patches-2.26.0.mpp  
-[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.26.0)
+Patches: AJcubes/patches-1.25.0.mpp  
+[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.25.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: bearinmindcat/patches-2.10.4.mpp  
-[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.4)
+Patches: amfakh/patches-2.27.0.mpp  
+[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.27.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: bin0culars/patches-1.23.0.mpp  
-[Changelog](https://github.com/bin0culars/bin0culars-patches/releases/tag/v1.23.0)
+Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
+[Changelog](https://codeberg.org/BlazeFTL/FTL-Patches/releases/tag/v1.43.7.6)
+
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+Patches: byehi98/patches-1.54.0.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.54.0)
+
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+Patches: ginDoki19/patches-2.19.0.mpp  
+[Changelog](https://github.com/ginDoki19/GinArena-patch/releases/tag/v2.19.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 Patches: heval99/patches-3.3.0.mpp  
@@ -21,45 +30,51 @@ Patches: heval99/patches-3.3.0.mpp
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: hxreborn/patches-1.99.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.99.0)
+Patches: hxreborn/patches-1.100.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.100.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: ihatenodejs/patches-1.10.0.mpp  
-[Changelog](https://github.com/ihatenodejs/aidans-patches/releases/tag/v1.10.0)
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+Patches: hyzor/patches-1.22.0.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: jasonwu1994/patches-4.7.0.mpp  
-[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.7.0)
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+Patches: jzl1/patches-1.6.0.mpp  
+[Changelog](https://github.com/jzl1/morphe-patches/releases/tag/v1.6.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: JoFSlash/patches-1.13.0.mpp  
-[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.13.0)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: k4z3x0r/patches-1.66.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.66.0)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: legendsciber/patches-1.59.0.mpp  
-[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.59.1)
+Patches: k4z3x0r/patches-1.67.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.67.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 Patches: lokesh-sparrow/patches-3.8.1.mpp  
 [Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.8.1)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: MorpheApp/patches-2.6.0-dev.5.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.5)
+Patches: MorpheApp/patches-2.6.0-dev.6.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.6)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: rimixyz/patches-1.13.0.mpp  
-[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.13.0)
+Patches: NotknownnA/patches-1.4.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.4.0)
+
+CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
+Patches: pigfoot/patches-0.9.0.mpp  
+[Changelog](https://github.com/pigfoot/morphe-patches/releases/tag/v0.9.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 Patches: rudrakshrajpurohit417/patches-1.2.0.mpp  
@@ -96,6 +111,7 @@ Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
 Quora-JoFSlash: 3.2.47
 Patches: JoFSlash/patches-1.13.0.mpp  
+Wikipedia-JoFSlash: 50619-r-2026-11-18
 Anger-of-Stick-5-MiguelNinja19: 1.1.94
 Patches: MiguelNinja19/patches-1.13.6.mpp  
 Climb-MiguelNinja19: latest
@@ -130,6 +146,9 @@ Microsoft-SwiftKey-hoomans: 9.13.13.5
 Poweramp-hoomans: build-1025-bundle-play
 Google-Maps-bearinmindcat: 26.44.06.1006895251
 Patches: bearinmindcat/patches-2.10.4.mpp  
+Samsung-Keyboard-bearinmindcat: 5.9.40.75
+Reddit-bin0culars: 2026.47.0
+Patches: bin0culars/patches-1.23.0.mpp  
 Brave-Bufferk: 1.92.140
 Patches: bufferk/patches-1.8.1.mpp  
 Medium-bufferk: 4.5.1784910928
@@ -205,23 +224,17 @@ AdGuard-heval99: 4.16.1
 Patches: heval99/patches-3.3.0.mpp  
 AnyDesk-heval99: 9.1.0
 AquaMail-heval99: 2.8.2
+Brave-Browser-heval99: 1.100.59
 CamScanner-heval99: 7.29.6.2611250000
+Eyecon-heval99: 4.2026.11.30.1453
 Firefox-heval99: 161.0.1
 Truecaller-heval99: 26.46.7
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Patches: hxreborn/patches-1.99.0.mpp  
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-KWGT-hxreborn: 3.82b621115
-MovieBox-hxreborn: 4.0.03.1020.03
-ProtonVPN-hxreborn: 5.22.3.0
-Protonmail-hxreborn: 7.12.11
-Symfonium-hxreborn: 15.1.0
-TradingView-hxreborn: 1.20.87.2.1002610
-Walpy-Wallpapers-hxreborn: 3.1.7
-ZArchiver-hxreborn: 1.0.10  
-nzb360-hyzor: 25.4  
 Patches: hyzor/patches-1.22.0.mpp  
+nzb360-hyzor: 25.4  
+Flow-Free-ihatenodejs: latest
+Patches: ihatenodejs/patches-1.10.0.mpp  
+Gboard-jasonwu1994: 18.5.4.993608717-release-arm64-v8a
+Patches: jasonwu1994/patches-4.7.0.mpp  
 Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -231,10 +244,18 @@ Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
 Subway-Surfers-legendsciber: 3.72.0
 Patches: legendsciber/patches-1.59.0.mpp  
+Temple-Run-2-legendsciber: 1.136.0
+Patches: lokesh-sparrow/patches-3.8.1.mpp  
+Document-Scanner-lokesh-sparrow: 6.9.16
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+Truecaller-lokesh-sparrow: 26.47.6
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
 Patches: prathxmOp/patches-1.22.0.mpp  
+New-Star-Soccer-rimixyz: 4.35
+Patches: rimixyz/patches-1.13.0.mpp  
+Patches: rudrakshrajpurohit417/patches-1.2.0.mpp  
 AccuBattery-rushiranpise: 2.1.8
 Patches: rushiranpise/patches-1.23.1.mpp  
 Accuweather-rushiranpise: 21.1.15-3-rc
@@ -277,25 +298,35 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                          
+Patches: sushruth/patches-1.0.0.mpp                                            
 
 ### Built versions  
-Brave-Browser-heval99: 1.100.59
-Document-Scanner-lokesh-sparrow: 6.9.16
-Eyecon-heval99: 4.2026.11.30.1453
-Flow-Free-ihatenodejs: latest
-Gboard-jasonwu1994: 18.5.4.993608717-release-arm64-v8a
-GitHub-amfakh: 1.286.0
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-New-Star-Soccer-rimixyz: 4.35
-Outlook-hxreborn: 5.2645.1
+Advanced-Download-Manager-lokesh-sparrow: 14.0.43
+CREX-heval99: 26.11.08
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
+Cx-File-Explorer-hxreborn: 2.8.3
+File-Manager-XFolder-FTL: 1.5.5.7
+Fing-NotknownnA: 12.13.6
+Fing-pigfoot: 12.13.5
+GitHub-amfakh: 1.287.0
+KWGT-hxreborn: 3.82b621115
+MacroDroid-AJcubes: 6.3.3
+Magic-Sort-okish: 0.0.3580
+MovieBox-hxreborn: 4.0.03.1020.03
+NYT-Games-hyzor: 6.51.0
+ProtonVPN-hxreborn: 5.22.3.0
+Protonmail-hxreborn: 7.12.11
 Reddit-Morphe-Dev: 2026.49.0
-Reddit-bin0culars: 2026.47.0
-Samsung-Keyboard-bearinmindcat: 5.9.40.75
+Shadow-Fight-2-okish: 2.46.0
 Spotify-k4z3x0r: 9.2.6.2785
-Temple-Run-2-legendsciber: 1.136.0
+Symfonium-hxreborn: 15.1.0
 TeraBox-hxreborn: 4.30.0
-Truecaller-lokesh-sparrow: 26.47.6
-Wikipedia-JoFSlash: 50619-r-2026-11-18
+TradingView-hxreborn: 1.20.87.2.1002610
+Trakt-hyzor: 3.31.0
+WPS-Office-ginDoki19: 26.11.1
+Walpy-Wallpapers-hxreborn: 3.1.7
 YouTube-Morphe-Dev: 21.49.124
-YouTube-Music-Morphe-Dev: 9.49.51  
+YouTube-Music-Morphe-Dev: 9.49.51
+ZArchiver-hxreborn: 1.0.10
+analiti-jzl1: 2026.10.99133  
