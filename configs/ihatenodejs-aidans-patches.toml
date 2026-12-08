@@ -1,0 +1,17 @@
+# ihatenodejs/aidans-patches
+#
+# Patches bundle: https://github.com/ihatenodejs/aidans-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[Flow-Free-ihatenodejs]
+patches-source  = "ihatenodejs/aidans-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "ihatenodejs"
+morphe-dlurl    = "com.bigduckgames.flow"
+apkeep-dlurl    = "com.bigduckgames.flow"
+apkpure-dlurl   = "https://apkpure.net/flow-free/com.bigduckgames.flow"
+gplaydl-dlurl   = "com.bigduckgames.flow"

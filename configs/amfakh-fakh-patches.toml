@@ -1,0 +1,18 @@
+# amfakh/fakh-patches
+#
+# Patches bundle: https://github.com/amfakh/fakh-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[GitHub-amfakh]
+patches-source  = "amfakh/fakh-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "amfakh"
+morphe-dlurl    = "com.github.android"
+apkeep-dlurl    = "com.github.android"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/github/github-2/"
+apkpure-dlurl   = "https://apkpure.net/github/com.github.android"
+gplaydl-dlurl   = "com.github.android"

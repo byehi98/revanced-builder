@@ -17,3 +17,13 @@ apkeep-dlurl    = "com.quora.android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/quora-inc/quora/"
 apkpure-dlurl   = "https://apkpure.net/quora/com.quora.android"
 gplaydl-dlurl   = "com.quora.android"
+
+[Wikipedia-JoFSlash]
+patches-source  = "JoFSlash/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "JoFSlash"
+# morphe-dlurl    = "org.wikipedia"
+apkeep-dlurl    = "org.wikipedia"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/wikimedia-foundation/wikipedia-fdroid-version/"
+apkpure-dlurl   = "https://apkpure.net/wikipedia/org.wikipedia"
+gplaydl-dlurl   = "org.wikipedia"

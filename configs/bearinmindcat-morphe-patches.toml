@@ -14,3 +14,12 @@ rv-brand        = "bearinmindcat"
 # morphe-dlurl    = "com.google.android.apps.maps"
 aptoide-dlurl   = "com.google.android.apps.maps"
 apkeep-dlurl    = "com.google.android.apps.maps"
+
+[Samsung-Keyboard-bearinmindcat]
+patches-source  = "bearinmindcat/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "bearinmindcat"
+morphe-dlurl    = "com.samsung.android.honeyboard"
+aptoide-dlurl   = "com.samsung.android.honeyboard"
+apkeep-dlurl    = "com.samsung.android.honeyboard"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/samsung-electronics-co-ltd/samsung-honey-board/"

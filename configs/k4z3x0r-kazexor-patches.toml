@@ -1,0 +1,19 @@
+# k4z3x0r/kazexor-patches
+#
+# Patches bundle: https://github.com/k4z3x0r/kazexor-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[Spotify-k4z3x0r]
+patches-source  = "k4z3x0r/kazexor-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "k4z3x0r"
+morphe-dlurl    = "com.spotify.music"
+aptoide-dlurl   = "com.spotify.music"
+apkeep-dlurl    = "com.spotify.music"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/"
+apkpure-dlurl   = "https://apkpure.net/spotify/com.spotify.music"
+gplaydl-dlurl   = "com.spotify.music"

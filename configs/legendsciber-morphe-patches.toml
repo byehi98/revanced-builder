@@ -18,3 +18,13 @@ apkcombo-dlurl  = "https://apkcombo.com/subway-surfers/com.kiloo.subwaysurf/"
 apkpure-dlurl   = "https://apkpure.net/subway-surfers/com.kiloo.subwaysurf"
 uptodown-dlurl  = "https://subway-surfers.en.uptodown.com/android"
 # no apkmirror-dlurl: apkmirror 404s on every slug tried for this app
+
+[Temple-Run-2-legendsciber]
+patches-source  = "legendsciber/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "legendsciber"
+morphe-dlurl    = "com.imangi.templerun2"
+apkeep-dlurl    = "com.imangi.templerun2"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/imangi-studios/temple-run-2/"
+apkpure-dlurl   = "https://apkpure.net/temple-run-2/com.imangi.templerun2"
+gplaydl-dlurl   = "com.imangi.templerun2"

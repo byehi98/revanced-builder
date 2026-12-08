@@ -1,0 +1,39 @@
+# lokesh-sparrow/loki-patches
+#
+# Patches bundle: https://github.com/lokesh-sparrow/loki-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[Truecaller-lokesh-sparrow]
+patches-source  = "lokesh-sparrow/loki-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "lokesh-sparrow"
+morphe-dlurl    = "com.truecaller"
+apkeep-dlurl    = "com.truecaller"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/"
+apkpure-dlurl   = "https://apkpure.net/truecaller/com.truecaller"
+gplaydl-dlurl   = "com.truecaller"
+
+[MX-Player-Pro-lokesh-sparrow]
+patches-source  = "lokesh-sparrow/loki-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "lokesh-sparrow"
+morphe-dlurl    = "com.mxtech.videoplayer.pro"
+aptoide-dlurl   = "com.mxtech.videoplayer.pro"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/mx-media-entertainment-pte-ltd/mx-player-pro/"
+
+[Document-Scanner-lokesh-sparrow]
+patches-source  = "lokesh-sparrow/loki-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "lokesh-sparrow"
+morphe-dlurl    = "com.cv.docscanner"
+aptoide-dlurl   = "com.cv.docscanner"
+apkeep-dlurl    = "com.cv.docscanner"
+apkcombo-dlurl  = "https://apkcombo.com/document-scanner/com.cv.docscanner/"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/lufick/document-scanner-pdf-creator/"
+apkpure-dlurl   = "https://apkpure.net/document-scanner/com.cv.docscanner"
+gplaydl-dlurl   = "com.cv.docscanner"
+uptodown-dlurl  = "https://doc-scanner.en.uptodown.com/android"

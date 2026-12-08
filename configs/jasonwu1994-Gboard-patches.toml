@@ -1,0 +1,19 @@
+# jasonwu1994/Gboard-patches
+#
+# Patches bundle: https://github.com/jasonwu1994/Gboard-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[Gboard-jasonwu1994]
+patches-source  = "jasonwu1994/Gboard-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "jasonwu1994"
+morphe-dlurl    = "com.google.android.inputmethod.latin"
+aptoide-dlurl   = "com.google.android.inputmethod.latin"
+apkeep-dlurl    = "com.google.android.inputmethod.latin"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/gboard/"
+apkpure-dlurl   = "https://apkpure.net/gboard/com.google.android.inputmethod.latin"
+gplaydl-dlurl   = "com.google.android.inputmethod.latin"

@@ -1,0 +1,18 @@
+# rimixyz/morphe-patches
+#
+# Patches bundle: https://github.com/rimixyz/morphe-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[New-Star-Soccer-rimixyz]
+patches-source  = "rimixyz/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "rimixyz"
+morphe-dlurl    = "com.newstargames.newstarsoccer"
+apkeep-dlurl    = "com.newstargames.newstarsoccer"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/new-star-publishing-ltd/new-star-soccer/"
+apkpure-dlurl   = "https://apkpure.net/new-star-soccer/com.newstargames.newstarsoccer"
+gplaydl-dlurl   = "com.newstargames.newstarsoccer"

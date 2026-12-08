@@ -1,0 +1,19 @@
+# bin0culars/bin0culars-patches
+#
+# Patches bundle: https://github.com/bin0culars/bin0culars-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[Reddit-bin0culars]
+patches-source  = "bin0culars/bin0culars-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "bin0culars"
+morphe-dlurl    = "com.reddit.frontpage"
+aptoide-dlurl   = "com.reddit.frontpage"
+apkeep-dlurl    = "com.reddit.frontpage"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit/"
+apkpure-dlurl   = "https://apkpure.net/reddit/com.reddit.frontpage"
+gplaydl-dlurl   = "com.reddit.frontpage"

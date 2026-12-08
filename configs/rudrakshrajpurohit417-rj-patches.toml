@@ -1,0 +1,15 @@
+# rudrakshrajpurohit417/rj-patches
+#
+# Patches bundle: https://gitlab.com/rudrakshrajpurohit417/rj-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[MovieBox-rudrakshrajpurohit417]
+patches-source  = "GitLab:rudrakshrajpurohit417/rj-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "rudrakshrajpurohit417"
+morphe-dlurl    = "com.community.oneroom"
+uptodown-dlurl  = "https://com-community-oneroom.en.uptodown.com/android"
