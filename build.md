@@ -1,23 +1,17 @@
 
-**2 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: k4z3x0r/patches-1.74.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.74.0)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: NotknownnA/patches-1.6.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.6.0)
+Patches: AJcubes/patches-1.26.0.mpp  
+[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.26.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 Patches: rudrakshrajpurohit417/patches-1.2.0.mpp  
 [Changelog](https://gitlab.com/rudrakshrajpurohit417/rj-patches/-/releases/v1.2.0)  
 
 Skipped:  
-MacroDroid-AJcubes: 6.3.3
-Patches: AJcubes/patches-1.25.0.mpp  
 Google-Photos-Akash-Sriram: 8.0.0.1011730683
 Patches: Akash-Sriram/patches-1.19.0.mpp  
 Opera-GX-Kaneki: 3.3.18
@@ -67,6 +61,8 @@ YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.49.124
 YouTube-Music-Morphe: 9.35.54
 YouTube-Music-Morphe-Dev: 9.49.51
+Fing-NotknownnA: 12.13.6
+Patches: NotknownnA/patches-1.6.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-1.6.6.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -205,6 +201,8 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Spotify-k4z3x0r: 9.2.6.2785  
+Patches: k4z3x0r/patches-1.74.0.mpp  
 AudioRelay-lain: 0.26.1
 Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
@@ -269,8 +267,7 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                
+Patches: sushruth/patches-1.0.0.mpp                                                  
 
 ### Built versions  
-Fing-NotknownnA: 12.13.6
-Spotify-k4z3x0r: 9.2.6.2785  
+MacroDroid-AJcubes: 6.3.3  
