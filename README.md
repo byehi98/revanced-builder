@@ -15,7 +15,7 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 ## Build Status
 <!-- BUILD_STATUS_START -->
 <details>
-<summary><b>208 of 209 apps built</b> — click to expand the full list</summary>
+<summary><b>208 of 208 apps built</b> — click to expand the full list</summary>
 
 #### `AJcubes/morphe-patches` · `patches-1.26.0.mpp`
 
@@ -86,7 +86,7 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | `Medium-bufferk` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/medium-bufferk-bufferk-v4.5.1784910928-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.medium.reader%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Medium-bufferk%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22medium-bufferk-bufferk%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 | `Truecaller-bufferk` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/truecaller-bufferk-bufferk-v26.10.6-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.truecaller%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Truecaller-bufferk%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22truecaller-bufferk-bufferk%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `byehi98/okish-morphe-patches` · `patches-1.54.0.mpp`
+#### `byehi98/okish-morphe-patches` · `patches-1.55.0-dev.8.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
@@ -207,12 +207,6 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `WPS-Office-ginDoki19` ([APK](https://github.com/byehi98/revanced-builder/releases/download/510/wps-office-gindoki19-gindoki19-v26.11.1-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22cn.wps.moffice_eng%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22WPS-Office-ginDoki19%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22wps-office-gindoki19-gindoki19%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `GitLab:rudrakshrajpurohit417/rj-patches` · `patches-1.2.0.mpp`
-
-| App | Status | Obtainium |
-| :--- | :---: | :---: |
-| `MovieBox-rudrakshrajpurohit417` | ❌ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.community.oneroom%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22MovieBox-rudrakshrajpurohit417%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22moviebox-rudrakshrajpurohit417-rudrakshrajpurohit417%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
-
 #### `heval99/Heval-Morphe-Patches` · `patches-3.3.0.mpp`
 
 | App | Status | Obtainium |
@@ -278,12 +272,12 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `Reddit-Adobo` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/reddit-adobo-adobo-v2026.47.0-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.reddit.frontpage%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Reddit-Adobo%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22reddit-adobo-adobo%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `JoFSlash/morphe-patches` · `patches-1.14.0.mpp`
+#### `JoFSlash/morphe-patches` · `patches-1.15.0.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `Quora-JoFSlash` ([APK](https://github.com/byehi98/revanced-builder/releases/download/515/quora-jofslash-jofslash-v3.2.47-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.quora.android%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Quora-JoFSlash%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22quora-jofslash-jofslash%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
-| `Wikipedia-JoFSlash` ([APK](https://github.com/byehi98/revanced-builder/releases/download/515/wikipedia-jofslash-jofslash-v50622-r-2026-12-02-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22org.wikipedia%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Wikipedia-JoFSlash%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22wikipedia-jofslash-jofslash%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `Quora-JoFSlash` ([APK](https://github.com/byehi98/revanced-builder/releases/download/516/quora-jofslash-jofslash-v3.2.47-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.quora.android%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Quora-JoFSlash%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22quora-jofslash-jofslash%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `Wikipedia-JoFSlash` ([APK](https://github.com/byehi98/revanced-builder/releases/download/516/wikipedia-jofslash-jofslash-v50622-r-2026-12-02-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22org.wikipedia%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Wikipedia-JoFSlash%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22wikipedia-jofslash-jofslash%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `jzl1/morphe-patches` · `patches-1.6.0.mpp`
 
@@ -291,11 +285,11 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `analiti-jzl1` ([APK](https://github.com/byehi98/revanced-builder/releases/download/510/analiti-jzl1-jzl1-v2026.10.99133-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.analiti.fastest.android%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22analiti-jzl1%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22analiti-jzl1-jzl1%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `k4z3x0r/kazexor-patches` · `patches-1.82.0.mpp`
+#### `k4z3x0r/kazexor-patches` · `patches-1.82.1.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `Spotify-k4z3x0r` ([APK](https://github.com/byehi98/revanced-builder/releases/download/515/spotify-k4z3x0r-k4z3x0r-v9.2.6.2785-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.spotify.music%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Spotify-k4z3x0r%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22spotify-k4z3x0r-k4z3x0r%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `Spotify-k4z3x0r` ([APK](https://github.com/byehi98/revanced-builder/releases/download/516/spotify-k4z3x0r-k4z3x0r-v9.2.6.2785-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.spotify.music%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Spotify-k4z3x0r%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22spotify-k4z3x0r-k4z3x0r%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `kiraio-moe/Lain-Patches` · `patches-1.3.0.mpp`
 
@@ -335,7 +329,7 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | `The-Battle-of-Polytopia-MiguelNinja19` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/the-battle-of-polytopia-miguelninja19-miguelninja19-v18.1.16768-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22air.com.midjiwan.polytopia%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22The-Battle-of-Polytopia-MiguelNinja19%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22the-battle-of-polytopia-miguelninja19-miguelninja19%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 | `Zombie-Catchers-MiguelNinja19` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/zombie-catchers-miguelninja19-miguelninja19-v1.71.21-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22fi.twomenandadog.zombiecatchers%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Zombie-Catchers-MiguelNinja19%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22zombie-catchers-miguelninja19-miguelninja19%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `MorpheApp/morphe-patches` · `patches-2.5.0.mpp`
+#### `MorpheApp/morphe-patches` · `patches-2.6.0-dev.7.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
