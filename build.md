@@ -1,23 +1,15 @@
 
-**4 apps built.**
+**2 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: heval99/patches-3.3.0.mpp  
-[Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.3.0)
+Patches: k4z3x0r/patches-1.74.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.74.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: hxreborn/patches-1.100.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.100.0)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: k4z3x0r/patches-1.73.1.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.73.1)
-
-CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: NotknownnA/patches-1.5.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.5.0)
+Patches: NotknownnA/patches-1.6.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.6.0)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 Patches: rudrakshrajpurohit417/patches-1.2.0.mpp  
@@ -185,6 +177,7 @@ CREX-heval99: 26.11.08
 CamScanner-heval99: 7.29.6.2611250000
 Eyecon-heval99: 4.2026.11.30.1453
 Firefox-heval99: 161.0.1
+GPS-Map-Camera-Editor-heval99: 1.0.34
 Truecaller-heval99: 26.46.7
 Candy-Crush-Saga-hxreborn: 1.341.2.1
 Patches: hxreborn/patches-1.100.0.mpp  
@@ -192,6 +185,7 @@ Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
 KWGT-hxreborn: 3.82b621115
 MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2645.1
 ProtonVPN-hxreborn: 5.22.3.0
 Protonmail-hxreborn: 7.12.11
 Symfonium-hxreborn: 15.1.0
@@ -275,10 +269,8 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                              
+Patches: sushruth/patches-1.0.0.mpp                                                
 
 ### Built versions  
 Fing-NotknownnA: 12.13.6
-GPS-Map-Camera-Editor-heval99: 1.0.34
-Outlook-hxreborn: 5.2645.1
 Spotify-k4z3x0r: 9.2.6.2785  
