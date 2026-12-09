@@ -17,11 +17,11 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 <details>
 <summary><b>208 of 209 apps built</b> — click to expand the full list</summary>
 
-#### `AJcubes/morphe-patches` · `patches-1.25.0.mpp`
+#### `AJcubes/morphe-patches` · `patches-1.26.0.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `MacroDroid-AJcubes` ([APK](https://github.com/byehi98/revanced-builder/releases/download/510/macrodroid-ajcubes-ajcubes-v6.3.3-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.arlosoft.macrodroid%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22MacroDroid-AJcubes%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22macrodroid-ajcubes-ajcubes%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `MacroDroid-AJcubes` ([APK](https://github.com/byehi98/revanced-builder/releases/download/513/macrodroid-ajcubes-ajcubes-v6.3.3-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.arlosoft.macrodroid%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22MacroDroid-AJcubes%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22macrodroid-ajcubes-ajcubes%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `Akash-Sriram/morphe-google-photos` · `patches-1.19.0.mpp`
 
