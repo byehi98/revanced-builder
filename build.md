@@ -4,8 +4,8 @@
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: byehi98/patches-1.55.0-dev.11.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.55.0-dev.11)
+Patches: byehi98/patches-1.55.0-dev.13.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.55.0-dev.13)
 
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
@@ -14,8 +14,8 @@ CLI: MorpheApp/morphe-desktop-2.6.3-all.jar
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
 CLI: MorpheApp/morphe-desktop-2.6.3-all.jar  
-Patches: k4z3x0r/patches-1.86.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.86.0)  
+Patches: k4z3x0r/patches-1.87.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.87.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.3  
@@ -264,7 +264,7 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                              
+Patches: sushruth/patches-1.0.0.mpp                                                                
 
 ### Built versions  
 Dead-Target-okish: 4.186.0
