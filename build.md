@@ -1,39 +1,31 @@
 
-**15 apps built.**
+**5 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: Akash-Sriram/patches-1.20.0.mpp  
-[Changelog](https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.20.0)
-
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: byehi98/patches-1.56.0.mpp  
 [Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.56.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: hxreborn/patches-1.103.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0)
+Patches: hyzor/patches-1.22.3.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: k4z3x0r/patches-1.123.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.123.0)
+
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.117.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.117.0)  
+Patches: rimixyz/patches-1.15.0.mpp  
+[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
 Patches: AJcubes/patches-1.27.0.mpp  
+Google-Photos-Akash-Sriram: 8.3.0.1032258758
+Patches: Akash-Sriram/patches-1.20.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -194,10 +186,20 @@ Eyecon-heval99: 4.2026.11.30.1453
 Firefox-heval99: 161.0.1
 GPS-Map-Camera-Editor-heval99: 1.0.34
 Truecaller-heval99: 26.46.7
-NYT-Games-hyzor: 6.51.0
-Patches: hyzor/patches-1.22.2.mpp  
-Trakt-hyzor: 3.31.0
-nzb360-hyzor: 25.4  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Patches: hxreborn/patches-1.103.0.mpp  
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
+ProtonVPN-hxreborn: 5.22.3.0
+Protonmail-hxreborn: 7.12.13
+Symfonium-hxreborn: 15.1.0
+TeraBox-hxreborn: 4.30.0
+TradingView-hxreborn: 1.20.87.2.1002610
+Walpy-Wallpapers-hxreborn: 3.1.7
+ZArchiver-hxreborn: 1.0.10  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -225,8 +227,6 @@ Fing-pigfoot: 12.13.5
 Patches: pigfoot/patches-0.9.0.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
 Patches: prathxmOp/patches-1.22.0.mpp  
-New-Star-Soccer-rimixyz: 4.35
-Patches: rimixyz/patches-1.14.0.mpp  
 AccuBattery-rushiranpise: 2.1.8
 Patches: rushiranpise/patches-1.23.1.mpp  
 Accuweather-rushiranpise: 21.1.15-3-rc
@@ -269,21 +269,11 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                          
+Patches: sushruth/patches-1.0.0.mpp                                                                                            
 
 ### Built versions  
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-Google-Photos-Akash-Sriram: 8.3.0.1032258758
-KWGT-hxreborn: 3.82b621115
-MovieBox-hxreborn: 4.0.03.1020.03
-Outlook-hxreborn: 5.2647.1
-ProtonVPN-hxreborn: 5.22.3.0
-Protonmail-hxreborn: 7.12.13
+NYT-Games-hyzor: 6.52.0
+New-Star-Soccer-rimixyz: 4.35
 Spotify-k4z3x0r: 2.8.2982
-Symfonium-hxreborn: 15.1.0
-TeraBox-hxreborn: 4.30.0
-TradingView-hxreborn: 1.20.87.2.1002610
-Walpy-Wallpapers-hxreborn: 3.1.7
-ZArchiver-hxreborn: 1.0.10  
+Trakt-hyzor: 3.32.0
+nzb360-hyzor: 25.5  
