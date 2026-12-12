@@ -1,5 +1,5 @@
 
-**4 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -8,15 +8,8 @@ Patches: byehi98/patches-1.56.0.mpp
 [Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.56.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.115.1.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.115.1)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.6.0-dev.11.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.11)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
+Patches: k4z3x0r/patches-1.116.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.116.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -64,8 +57,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.5.0.mpp  
+Reddit-Morphe-Dev: 2026.50.0
+Patches: MorpheApp/patches-2.6.0-dev.11.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.49.127-SECONDARY
 YouTube-Music-Morphe: 9.35.54
+YouTube-Music-Morphe-Dev: 9.49.53  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -268,10 +265,7 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                      
+Patches: sushruth/patches-1.0.0.mpp                                                                                        
 
 ### Built versions  
-Reddit-Morphe-Dev: 2026.50.0
-Spotify-k4z3x0r: 2.8.2982
-YouTube-Morphe-Dev: 21.49.127-SECONDARY
-YouTube-Music-Morphe-Dev: 9.49.53  
+Spotify-k4z3x0r: 2.8.2982  
