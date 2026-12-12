@@ -1,5 +1,5 @@
 
-**2 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -8,12 +8,8 @@ Patches: byehi98/patches-1.56.0.mpp
 [Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.56.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.108.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.108.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: NotknownnA/patches-1.9.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.9.0)  
+Patches: k4z3x0r/patches-1.115.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.115.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -67,6 +63,8 @@ YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.49.127-SECONDARY
 YouTube-Music-Morphe: 9.35.54
 YouTube-Music-Morphe-Dev: 9.49.53  
+Fing-NotknownnA: 12.13.6
+Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-1.6.6.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -267,8 +265,7 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                
+Patches: sushruth/patches-1.0.0.mpp                                                                                  
 
 ### Built versions  
-Fing-NotknownnA: 12.13.6
 Spotify-k4z3x0r: 2.8.2982  
