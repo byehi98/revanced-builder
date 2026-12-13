@@ -1,0 +1,16 @@
+# toidicakhia/morphe-app-patches
+#
+# Patches bundle: https://github.com/toidicakhia/morphe-app-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[1111-toidicakhia]
+patches-source  = "toidicakhia/morphe-app-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "toidicakhia"
+morphe-dlurl    = "com.cloudflare.onedotonedotonedotone"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/cloudflare/1-1-1-1-faster-safer-internet/"
+gplaydl-dlurl   = "com.cloudflare.onedotonedotonedotone"

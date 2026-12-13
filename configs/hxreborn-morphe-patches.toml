@@ -145,3 +145,12 @@ apkeep-dlurl    = "com.microsoft.office.outlook"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/microsoft-corporation/outlook/"
 apkpure-dlurl   = "https://apkpure.net/outlook/com.microsoft.office.outlook"
 gplaydl-dlurl   = "com.microsoft.office.outlook"
+
+[X-plore-File-Manager-hxreborn]
+patches-source  = "hxreborn/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "hxreborn"
+aptoide-dlurl   = "com.lonelycatgames.Xplore"
+apkeep-dlurl    = "com.lonelycatgames.Xplore"
+apkpure-dlurl   = "https://apkpure.net/x-plore-file-manager/com.lonelycatgames.Xplore"
+gplaydl-dlurl   = "com.lonelycatgames.Xplore"
