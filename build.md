@@ -1,16 +1,23 @@
 
-**4 apps built.**
+**13 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: amfakh/patches-2.30.0.mpp  
-[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.30.0)
+Patches: hxreborn/patches-1.104.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.6.0-dev.13.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.13)
-
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -61,8 +68,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.5.0.mpp  
+Reddit-Morphe-Dev: 2026.50.0
+Patches: MorpheApp/patches-2.6.0-dev.13.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.49.128
 YouTube-Music-Morphe: 9.35.54
+YouTube-Music-Morphe-Dev: 9.50.51  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -79,6 +90,8 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
+GitHub-amfakh: 1.288.0
+Patches: amfakh/patches-2.30.0.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.53.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -176,21 +189,6 @@ Eyecon-heval99: 4.2026.11.30.1453
 Firefox-heval99: 161.0.1
 GPS-Map-Camera-Editor-heval99: 1.0.34
 Truecaller-heval99: 26.46.7
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Patches: hxreborn/patches-1.103.0.mpp  
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-KWGT-hxreborn: 3.82b621115
-MovieBox-hxreborn: 4.0.03.1020.03
-Outlook-hxreborn: 5.2647.1
-ProtonVPN-hxreborn: 5.22.3.0
-Protonmail-hxreborn: 7.12.13
-Symfonium-hxreborn: 15.1.0
-TeraBox-hxreborn: 4.30.0
-TradingView-hxreborn: 1.20.87.2.1002610
-Walpy-Wallpapers-hxreborn: 3.1.7
-X-plore-File-Manager-hxreborn: 4.54.00  
-ZArchiver-hxreborn: 1.0.10  
 NYT-Games-hyzor: 6.52.0
 Patches: hyzor/patches-1.22.3.mpp  
 Nova-Launcher-hyzor: 90700
@@ -282,10 +280,19 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                        
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.0.mpp    
+Patches: toidicakhia/patches-1.15.0.mpp      
 
 ### Built versions  
-GitHub-amfakh: 1.288.0
-Reddit-Morphe-Dev: 2026.50.0
-YouTube-Morphe-Dev: 21.49.128
-YouTube-Music-Morphe-Dev: 9.50.51  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+ProtonVPN-hxreborn: 5.22.3.0
+Protonmail-hxreborn: 7.12.13
+Symfonium-hxreborn: 15.1.0
+TeraBox-hxreborn: 4.30.0
+TradingView-hxreborn: 1.20.87.2.1002610
+Walpy-Wallpapers-hxreborn: 3.1.7
+X-plore-File-Manager-hxreborn: 4.54.00
+ZArchiver-hxreborn: 1.0.10  
