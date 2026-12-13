@@ -4,8 +4,8 @@
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.57.0-dev.2.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.2)
+Patches: byehi98/patches-1.57.0-dev.3.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.3)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -14,8 +14,8 @@ CLI: MorpheApp/morphe-desktop-2.7.0-all.jar
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: SysAdminDoc/patches-0.0.17.mpp  
-[Changelog](https://github.com/SysAdminDoc/HushPinterest/releases/tag/v0.0.17)  
+Patches: k4z3x0r/patches-1.135.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.135.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -81,6 +81,8 @@ Irplus-RookieEnough: 1.9.13
 Letterboxd-RookieEnough: 3.6.12
 Photomath-RookieEnough: 8.48.0
 SoundCloud-RookieEnough: 2026.11.20.release
+Pinterest-SysAdminDoc: 14.47.0
+Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
 GitHub-amfakh: 1.287.0
@@ -198,8 +200,6 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Spotify-k4z3x0r: 9.2.8.2987
-Patches: k4z3x0r/patches-1.134.1.mpp  
 AudioRelay-lain: 0.26.1
 Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
@@ -263,14 +263,14 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                  
+Patches: sushruth/patches-1.0.0.mpp                                                                                                    
 
 ### Built versions  
 Dead-Target-okish: 4.186.0
 Freejobalert-okish: 1.0.0
 Lemmings-Puzzle-Survival-okish: 9.5.1
-Pinterest-SysAdminDoc: 14.47.0
 Plants-vs-Zombies-Free-okish: 3.19.0
 Smashit-okish: 1.5.15
+Spotify-k4z3x0r: 9.2.8.2987
 Vector-okish: 3.1.0
 Vita-Mahjong-okish: 3.50.1  
