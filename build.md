@@ -1,23 +1,25 @@
 
-**2 apps built.**
+**6 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.56.0.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.56.0)
+Patches: AJcubes/patches-1.28.0.mpp  
+[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.28.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.133.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.133.0)
+Patches: k4z3x0r/patches-1.134.1.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.134.1)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: SysAdminDoc/patches-0.0.29.mpp  
-[Changelog](https://github.com/SysAdminDoc/HushTelegram/releases/tag/v0.0.29)  
+Patches: lokesh-sparrow/patches-3.9.0.mpp  
+[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.9.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
 Skipped:  
-MacroDroid-AJcubes: 6.3.6
-Patches: AJcubes/patches-1.27.0.mpp  
 Google-Photos-Akash-Sriram: 8.3.0.1032258758
 Patches: Akash-Sriram/patches-1.20.0.mpp  
 Opera-GX-Kaneki: 3.3.18
@@ -81,6 +83,8 @@ Photomath-RookieEnough: 8.48.0
 SoundCloud-RookieEnough: 2026.11.20.release
 Pinterest-SysAdminDoc: 14.46.0
 Patches: SysAdminDoc/patches-0.0.16.mpp  
+Telegram-Hush: 13.4.6  
+Patches: SysAdminDoc/patches-0.0.29.mpp  
 GitHub-amfakh: 1.287.0
 Patches: amfakh/patches-2.29.1.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
@@ -212,11 +216,6 @@ iLovePDF-lain: 4.0.1
 Subway-Surfers-legendsciber: 3.72.0
 Patches: legendsciber/patches-1.59.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
-Advanced-Download-Manager-lokesh-sparrow: 14.0.43
-Patches: lokesh-sparrow/patches-3.8.1.mpp  
-Document-Scanner-lokesh-sparrow: 6.9.16
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Truecaller-lokesh-sparrow: 26.47.6
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
 Fing-pigfoot: 12.13.5
@@ -267,8 +266,12 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                              
+Patches: sushruth/patches-1.0.0.mpp                                                                                                
 
 ### Built versions  
+Advanced-Download-Manager-lokesh-sparrow: 14.0.43
+Document-Scanner-lokesh-sparrow: 6.9.16
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+MacroDroid-AJcubes: 6.3.6
 Spotify-k4z3x0r: 9.2.8.2987
-Telegram-Hush: 13.4.6  
+Truecaller-lokesh-sparrow: 26.47.6  
