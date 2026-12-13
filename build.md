@@ -1,48 +1,21 @@
 
-**9 apps built.**
+**4 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: darkbyteprojects/patches-1.3.1.mpp  
-[Changelog](https://github.com/darkbyteprojects/darkbyte-patches/releases/tag/v1.3.1)
+Patches: amfakh/patches-2.30.0.mpp  
+[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.30.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: hxreborn/patches-1.103.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: hyzor/patches-1.22.3.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3)
+Patches: MorpheApp/patches-2.6.0-dev.13.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.13)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.136.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.136.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: mirbyte/patches-1.6.0.mpp  
-[Changelog](https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: nullfieldloop/patches-1.1.0.mpp  
-[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.1.0)
-
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: rimixyz/patches-1.15.0.mpp  
-[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: rushiforai/patches-1.23.1.mpp  
-[Changelog](https://github.com/rushiforai/morphe-patches/releases/tag/v1.23.1)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: toidicakhia/patches-1.15.0.mpp  
-[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: WaggBR/patches-1.1.0.mpp  
-[Changelog](https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.1.0)  
+[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -88,12 +61,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.5.0.mpp  
-Reddit-Morphe-Dev: 2026.50.0
-Patches: MorpheApp/patches-2.6.0-dev.12.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.49.128
 YouTube-Music-Morphe: 9.35.54
-YouTube-Music-Morphe-Dev: 9.50.51  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -110,8 +79,6 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
-GitHub-amfakh: 1.287.0
-Patches: amfakh/patches-2.29.1.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.53.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -185,6 +152,8 @@ Patches: cesbar/patches-1.14.0.mpp
 Solitaire-cesbar: 1.20.3
 Twitter-crimera: 12.19.1-release.0
 Patches: crimera/patches-3.12.0.mpp  
+Dainik-Bhaskar-darkbyteprojects: 17.3.0
+Patches: darkbyteprojects/patches-1.3.1.mpp  
 Brave-Beta-dh6k: 1.101.57
 Patches: dh6k/patches-1.9.0.mpp  
 Brave-Nightly-dh6k: 1.102.43
@@ -220,9 +189,12 @@ Symfonium-hxreborn: 15.1.0
 TeraBox-hxreborn: 4.30.0
 TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
+X-plore-File-Manager-hxreborn: 4.54.00  
 ZArchiver-hxreborn: 1.0.10  
 NYT-Games-hyzor: 6.52.0
 Patches: hyzor/patches-1.22.3.mpp  
+Nova-Launcher-hyzor: 90700
+Solid-Explorer-hyzor: 3.7.0b
 Trakt-hyzor: 3.32.0
 nzb360-hyzor: 25.5  
 Flow-Free-ihatenodejs: latest
@@ -233,6 +205,7 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Maps-k4z3x0r: 26.49.00.1032234246
 Patches: k4z3x0r/patches-1.136.0.mpp  
 Google-Photos-k4z3x0r: 8.4.0.1038368332
 Spotify-k4z3x0r: 9.2.8.2987
@@ -251,14 +224,20 @@ Patches: lokesh-sparrow/patches-3.9.0.mpp
 Document-Scanner-lokesh-sparrow: 6.9.16
 MX-Player-Pro-lokesh-sparrow: 1.93.4
 Truecaller-lokesh-sparrow: 26.47.6  
+TradingView-mirbyte: 1.20.86.0.1002565
+Patches: mirbyte/patches-1.6.0.mpp  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
+Reddit-nullfieldloop: 2026.49.0
+Patches: nullfieldloop/patches-1.1.0.mpp  
 Fing-pigfoot: 12.13.5
 Patches: pigfoot/patches-0.9.0.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
 Patches: prathxmOp/patches-1.22.0.mpp  
 Patches: rimixyz/patches-1.15.0.mpp  
 New-Star-Soccer-rimixyz: 4.35
+CPU-Z-rushiforai: 1.60
+Patches: rushiforai/patches-1.23.1.mpp  
 AccuBattery-rushiranpise: 2.1.8
 Patches: rushiranpise/patches-1.23.1.mpp  
 Accuweather-rushiranpise: 21.1.15-3-rc
@@ -302,14 +281,11 @@ Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                        
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.15.0.mpp    
 
 ### Built versions  
-1111-toidicakhia: 6.38.12
-CPU-Z-rushiforai: 1.60
-Dainik-Bhaskar-darkbyteprojects: 17.3.0
-Google-Maps-k4z3x0r: 26.49.00.1032234246
-Nova-Launcher-hyzor: 90700
-Reddit-nullfieldloop: 2026.49.0
-Solid-Explorer-hyzor: 3.7.0b
-TradingView-mirbyte: 1.20.86.0.1002565
-X-plore-File-Manager-hxreborn: 4.54.00  
+GitHub-amfakh: 1.288.0
+Reddit-Morphe-Dev: 2026.50.0
+YouTube-Morphe-Dev: 21.49.128
+YouTube-Music-Morphe-Dev: 9.50.51  
