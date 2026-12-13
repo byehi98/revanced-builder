@@ -1,39 +1,52 @@
 
-**14 apps built.**
+**9 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: AJcubes/patches-1.29.0.mpp  
-[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.29.0)
+Patches: darkbyteprojects/patches-1.3.1.mpp  
+[Changelog](https://github.com/darkbyteprojects/darkbyte-patches/releases/tag/v1.3.1)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.57.0-dev.4.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.4)
+Patches: hxreborn/patches-1.103.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.103.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: hyzor/patches-1.22.3.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3)
+
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: k4z3x0r/patches-1.136.0.mpp  
 [Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.136.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: kasimeka/patches-1.2.1.mpp  
-[Changelog](https://github.com/kasimeka/morphe-patches/releases/tag/v1.2.1)
+Patches: mirbyte/patches-1.6.0.mpp  
+[Changelog](https://github.com/mirbyte/morphe-patches/releases/tag/v1.6.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.6.0-dev.12.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.12)
+Patches: nullfieldloop/patches-1.1.0.mpp  
+[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.1.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
+Patches: rimixyz/patches-1.15.0.mpp  
+[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: rushiforai/patches-1.23.1.mpp  
+[Changelog](https://github.com/rushiforai/morphe-patches/releases/tag/v1.23.1)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: toidicakhia/patches-1.15.0.mpp  
+[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: WaggBR/patches-1.1.0.mpp  
+[Changelog](https://github.com/WaggBR/Wagg13Patch_Morphe/releases/tag/v1.1.0)  
 
 Skipped:  
+MacroDroid-AJcubes: 6.3.6
+Patches: AJcubes/patches-1.29.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -75,8 +88,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.5.0.mpp  
+Reddit-Morphe-Dev: 2026.50.0
+Patches: MorpheApp/patches-2.6.0-dev.12.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.49.128
 YouTube-Music-Morphe: 9.35.54
+YouTube-Music-Morphe-Dev: 9.50.51  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -120,12 +137,15 @@ Burrito-Bison-okish: 3.75
 Crash-of-Cars-okish: 1.9.37
 Crossy-Road-okish: 7.16.0
 Dan-The-Man-okish: 1.14.14
+Dead-Target-okish: 4.186.0
+Patches: byehi98/patches-1.57.0-dev.4.mpp  
 Dead-Trigger-okish: 2.3.4
 Document-Scanner-okish: 6.9.16
 Doodle-Jump-okish: 3.11.40
 Dr-Driving-okish: 1.73
 Earn-to-Die-2-okish: 1.5.6
 Fancy-Pants-okish: 1.0.53
+Freejobalert-okish: 1.0.0
 Fruit-Ninja-okish: 3.98.4
 Grimvalor-okish: 1.2.13
 HAAK-okish: 1.4.3
@@ -136,6 +156,7 @@ Injustice-okish: 3.5.1
 Into-The-Dead-2-okish: 1.89.1
 Into-The-Dead-okish: 2.9.6
 Jetpack-Joyride-okish: 1.104.2
+Lemmings-Puzzle-Survival-okish: 9.5.1
 Lumina-Walls-okish: 1.0.2.6
 Magic-Sort-okish: 0.0.3630
 Magic-Survival-okish: 0.9941
@@ -144,9 +165,11 @@ Ninja-Arashi-2-okish: 1.9.6
 Ninja-Arashi-okish: 1.9.3
 Onlyone-okish: 1.3053
 Plagueinc-okish: 1.28.2
+Plants-vs-Zombies-Free-okish: 3.19.0
 Progressbar95-okish: 1.1111
 Rodeo-Stampede-okish: 4.27.0
 Shooty-Skies-okish: 3.441.100105
+Smashit-okish: 1.5.15
 Swamp-Attack-2-okish: 1.5.3
 Swamp-Attack-okish: 4.9.2.0
 Swift-Backup-okish: 5.1.1
@@ -155,6 +178,8 @@ Tentaclewars-okish: 2.1.27
 Traffic-Racer-okish: 4.0
 Traffic-Rider-okish: 2.21
 Truecloud-okish: 4.6.5.13
+Vector-okish: 3.1.0
+Vita-Mahjong-okish: 3.50.1
 Minesweeper-cesbar: 1.21.3
 Patches: cesbar/patches-1.14.0.mpp  
 Solitaire-cesbar: 1.20.3
@@ -208,6 +233,11 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Patches: k4z3x0r/patches-1.136.0.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Spotify-k4z3x0r: 9.2.8.2987
+Google-Photos-kasimeka: 8.3.0.1032258758
+Patches: kasimeka/patches-1.2.1.mpp  
 AudioRelay-lain: 0.26.1
 Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
@@ -227,8 +257,8 @@ Fing-pigfoot: 12.13.5
 Patches: pigfoot/patches-0.9.0.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
 Patches: prathxmOp/patches-1.22.0.mpp  
-New-Star-Soccer-rimixyz: 4.35
 Patches: rimixyz/patches-1.15.0.mpp  
+New-Star-Soccer-rimixyz: 4.35
 AccuBattery-rushiranpise: 2.1.8
 Patches: rushiranpise/patches-1.23.1.mpp  
 Accuweather-rushiranpise: 21.1.15-3-rc
@@ -271,20 +301,15 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                      
+Patches: sushruth/patches-1.0.0.mpp                                                                                                        
 
 ### Built versions  
-Dead-Target-okish: 4.186.0
-Freejobalert-okish: 1.0.0
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Google-Photos-kasimeka: 8.3.0.1032258758
-Lemmings-Puzzle-Survival-okish: 9.5.1
-MacroDroid-AJcubes: 6.3.6
-Plants-vs-Zombies-Free-okish: 3.19.0
-Reddit-Morphe-Dev: 2026.50.0
-Smashit-okish: 1.5.15
-Spotify-k4z3x0r: 9.2.8.2987
-Vector-okish: 3.1.0
-Vita-Mahjong-okish: 3.50.1
-YouTube-Morphe-Dev: 21.49.128
-YouTube-Music-Morphe-Dev: 9.50.51  
+1111-toidicakhia: 6.38.12
+CPU-Z-rushiforai: 1.60
+Dainik-Bhaskar-darkbyteprojects: 17.3.0
+Google-Maps-k4z3x0r: 26.49.00.1032234246
+Nova-Launcher-hyzor: 90700
+Reddit-nullfieldloop: 2026.49.0
+Solid-Explorer-hyzor: 3.7.0b
+TradingView-mirbyte: 1.20.86.0.1002565
+X-plore-File-Manager-hxreborn: 4.54.00  
