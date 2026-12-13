@@ -1,11 +1,15 @@
 
-**8 apps built.**
+**14 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.57.0-dev.3.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.3)
+Patches: AJcubes/patches-1.29.0.mpp  
+[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.29.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: byehi98/patches-1.57.0-dev.4.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.4)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -14,14 +18,22 @@ CLI: MorpheApp/morphe-desktop-2.7.0-all.jar
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.135.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.135.0)  
+Patches: k4z3x0r/patches-1.136.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.136.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: kasimeka/patches-1.2.1.mpp  
+[Changelog](https://github.com/kasimeka/morphe-patches/releases/tag/v1.2.1)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: MorpheApp/patches-2.6.0-dev.12.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.12)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
 Skipped:  
-MacroDroid-AJcubes: 6.3.6
-Patches: AJcubes/patches-1.28.0.mpp  
-Google-Photos-Akash-Sriram: 8.3.0.1032258758
-Patches: Akash-Sriram/patches-1.20.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -63,12 +75,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.5.0.mpp  
-Reddit-Morphe-Dev: 2026.50.0
-Patches: MorpheApp/patches-2.6.0-dev.11.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.49.127-SECONDARY
 YouTube-Music-Morphe: 9.35.54
-YouTube-Music-Morphe-Dev: 9.49.53  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -263,14 +271,20 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                    
+Patches: sushruth/patches-1.0.0.mpp                                                                                                      
 
 ### Built versions  
 Dead-Target-okish: 4.186.0
 Freejobalert-okish: 1.0.0
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Google-Photos-kasimeka: 8.3.0.1032258758
 Lemmings-Puzzle-Survival-okish: 9.5.1
+MacroDroid-AJcubes: 6.3.6
 Plants-vs-Zombies-Free-okish: 3.19.0
+Reddit-Morphe-Dev: 2026.50.0
 Smashit-okish: 1.5.15
 Spotify-k4z3x0r: 9.2.8.2987
 Vector-okish: 3.1.0
-Vita-Mahjong-okish: 3.50.1  
+Vita-Mahjong-okish: 3.50.1
+YouTube-Morphe-Dev: 21.49.128
+YouTube-Music-Morphe-Dev: 9.50.51  
