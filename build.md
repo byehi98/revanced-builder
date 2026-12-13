@@ -1,5 +1,5 @@
 
-**5 apps built.**
+**2 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -8,18 +8,12 @@ Patches: byehi98/patches-1.56.0.mpp
 [Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.56.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: hyzor/patches-1.22.3.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.3)
+Patches: k4z3x0r/patches-1.133.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.133.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.123.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.123.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: rimixyz/patches-1.15.0.mpp  
-[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)  
+Patches: SysAdminDoc/patches-0.0.29.mpp  
+[Changelog](https://github.com/SysAdminDoc/HushTelegram/releases/tag/v0.0.29)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -87,8 +81,6 @@ Photomath-RookieEnough: 8.48.0
 SoundCloud-RookieEnough: 2026.11.20.release
 Pinterest-SysAdminDoc: 14.46.0
 Patches: SysAdminDoc/patches-0.0.16.mpp  
-Telegram-Hush: 13.4.4
-Patches: SysAdminDoc/patches-0.0.28.mpp  
 GitHub-amfakh: 1.287.0
 Patches: amfakh/patches-2.29.1.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
@@ -200,6 +192,10 @@ TeraBox-hxreborn: 4.30.0
 TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 ZArchiver-hxreborn: 1.0.10  
+NYT-Games-hyzor: 6.52.0
+Patches: hyzor/patches-1.22.3.mpp  
+Trakt-hyzor: 3.32.0
+nzb360-hyzor: 25.5  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -227,6 +223,8 @@ Fing-pigfoot: 12.13.5
 Patches: pigfoot/patches-0.9.0.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
 Patches: prathxmOp/patches-1.22.0.mpp  
+New-Star-Soccer-rimixyz: 4.35
+Patches: rimixyz/patches-1.15.0.mpp  
 AccuBattery-rushiranpise: 2.1.8
 Patches: rushiranpise/patches-1.23.1.mpp  
 Accuweather-rushiranpise: 21.1.15-3-rc
@@ -269,11 +267,8 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                            
+Patches: sushruth/patches-1.0.0.mpp                                                                                              
 
 ### Built versions  
-NYT-Games-hyzor: 6.52.0
-New-Star-Soccer-rimixyz: 4.35
-Spotify-k4z3x0r: 2.8.2982
-Trakt-hyzor: 3.32.0
-nzb360-hyzor: 25.5  
+Spotify-k4z3x0r: 9.2.8.2987
+Telegram-Hush: 13.4.6  
