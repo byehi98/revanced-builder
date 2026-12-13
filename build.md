@@ -1,25 +1,25 @@
 
-**6 apps built.**
+**8 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: AJcubes/patches-1.28.0.mpp  
-[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.28.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.134.1.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.134.1)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: lokesh-sparrow/patches-3.9.0.mpp  
-[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.9.0)
+Patches: byehi98/patches-1.57.0-dev.2.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.2)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: SysAdminDoc/patches-0.0.17.mpp  
+[Changelog](https://github.com/SysAdminDoc/HushPinterest/releases/tag/v0.0.17)  
 
 Skipped:  
+MacroDroid-AJcubes: 6.3.6
+Patches: AJcubes/patches-1.28.0.mpp  
 Google-Photos-Akash-Sriram: 8.3.0.1032258758
 Patches: Akash-Sriram/patches-1.20.0.mpp  
 Opera-GX-Kaneki: 3.3.18
@@ -81,8 +81,6 @@ Irplus-RookieEnough: 1.9.13
 Letterboxd-RookieEnough: 3.6.12
 Photomath-RookieEnough: 8.48.0
 SoundCloud-RookieEnough: 2026.11.20.release
-Pinterest-SysAdminDoc: 14.46.0
-Patches: SysAdminDoc/patches-0.0.16.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
 GitHub-amfakh: 1.287.0
@@ -112,15 +110,12 @@ Burrito-Bison-okish: 3.75
 Crash-of-Cars-okish: 1.9.37
 Crossy-Road-okish: 7.16.0
 Dan-The-Man-okish: 1.14.14
-Dead-Target-okish: 4.186.0
-Patches: byehi98/patches-1.57.0-dev.1.mpp  
 Dead-Trigger-okish: 2.3.4
 Document-Scanner-okish: 6.9.16
 Doodle-Jump-okish: 3.11.40
 Dr-Driving-okish: 1.73
 Earn-to-Die-2-okish: 1.5.6
 Fancy-Pants-okish: 1.0.53
-Freejobalert-okish: 1.0.0
 Fruit-Ninja-okish: 3.98.4
 Grimvalor-okish: 1.2.13
 HAAK-okish: 1.4.3
@@ -131,7 +126,6 @@ Injustice-okish: 3.5.1
 Into-The-Dead-2-okish: 1.89.1
 Into-The-Dead-okish: 2.9.6
 Jetpack-Joyride-okish: 1.104.2
-Lemmings-Puzzle-Survival-okish: 9.5.1
 Lumina-Walls-okish: 1.0.2.6
 Magic-Sort-okish: 0.0.3630
 Magic-Survival-okish: 0.9941
@@ -140,11 +134,9 @@ Ninja-Arashi-2-okish: 1.9.6
 Ninja-Arashi-okish: 1.9.3
 Onlyone-okish: 1.3053
 Plagueinc-okish: 1.28.2
-Plants-vs-Zombies-Free-okish: 3.19.0
 Progressbar95-okish: 1.1111
 Rodeo-Stampede-okish: 4.27.0
 Shooty-Skies-okish: 3.441.100105
-Smashit-okish: 1.5.15
 Swamp-Attack-2-okish: 1.5.3
 Swamp-Attack-okish: 4.9.2.0
 Swift-Backup-okish: 5.1.1
@@ -153,8 +145,6 @@ Tentaclewars-okish: 2.1.27
 Traffic-Racer-okish: 4.0
 Traffic-Rider-okish: 2.21
 Truecloud-okish: 4.6.5.13
-Vector-okish: 3.1.0
-Vita-Mahjong-okish: 3.50.1
 Minesweeper-cesbar: 1.21.3
 Patches: cesbar/patches-1.14.0.mpp  
 Solitaire-cesbar: 1.20.3
@@ -208,6 +198,8 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Spotify-k4z3x0r: 9.2.8.2987
+Patches: k4z3x0r/patches-1.134.1.mpp  
 AudioRelay-lain: 0.26.1
 Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
@@ -216,6 +208,11 @@ iLovePDF-lain: 4.0.1
 Subway-Surfers-legendsciber: 3.72.0
 Patches: legendsciber/patches-1.59.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
+Advanced-Download-Manager-lokesh-sparrow: 14.0.43
+Patches: lokesh-sparrow/patches-3.9.0.mpp  
+Document-Scanner-lokesh-sparrow: 6.9.16
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+Truecaller-lokesh-sparrow: 26.47.6  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
 Fing-pigfoot: 12.13.5
@@ -266,12 +263,14 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                
+Patches: sushruth/patches-1.0.0.mpp                                                                                                  
 
 ### Built versions  
-Advanced-Download-Manager-lokesh-sparrow: 14.0.43
-Document-Scanner-lokesh-sparrow: 6.9.16
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-MacroDroid-AJcubes: 6.3.6
-Spotify-k4z3x0r: 9.2.8.2987
-Truecaller-lokesh-sparrow: 26.47.6  
+Dead-Target-okish: 4.186.0
+Freejobalert-okish: 1.0.0
+Lemmings-Puzzle-Survival-okish: 9.5.1
+Pinterest-SysAdminDoc: 14.47.0
+Plants-vs-Zombies-Free-okish: 3.19.0
+Smashit-okish: 1.5.15
+Vector-okish: 3.1.0
+Vita-Mahjong-okish: 3.50.1  
