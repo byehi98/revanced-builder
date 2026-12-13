@@ -1,0 +1,18 @@
+# mirbyte/morphe-patches
+#
+# Patches bundle: https://github.com/mirbyte/morphe-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[TradingView-mirbyte]
+patches-source  = "mirbyte/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "mirbyte"
+morphe-dlurl    = "com.tradingview.tradingviewapp"
+apkeep-dlurl    = "com.tradingview.tradingviewapp"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/tradingview-inc/tradingview-track-all-markets/"
+apkpure-dlurl   = "https://apkpure.net/tradingview/com.tradingview.tradingviewapp"
+gplaydl-dlurl   = "com.tradingview.tradingviewapp"

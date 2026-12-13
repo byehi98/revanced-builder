@@ -1,0 +1,16 @@
+# darkbyteprojects/darkbyte-patches
+#
+# Patches bundle: https://github.com/darkbyteprojects/darkbyte-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[Dainik-Bhaskar-darkbyteprojects]
+patches-source  = "darkbyteprojects/darkbyte-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "darkbyteprojects"
+morphe-dlurl    = "com.ak.ta.dainikbhaskar.activity"
+aptoide-dlurl   = "com.ak.ta.dainikbhaskar.activity"
+gplaydl-dlurl   = "com.ak.ta.dainikbhaskar.activity"

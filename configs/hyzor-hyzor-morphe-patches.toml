@@ -37,3 +37,12 @@ apkeep-dlurl    = "tv.trakt.trakt"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/trakt/trakt/"
 apkpure-dlurl   = "https://apkpure.net/trakt/tv.trakt.trakt"
 gplaydl-dlurl   = "tv.trakt.trakt"
+
+[Nova-Launcher-hyzor]
+patches-source  = "hyzor/hyzor-morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "hyzor"
+aptoide-dlurl   = "com.teslacoilsw.launcher"
+apkeep-dlurl    = "com.teslacoilsw.launcher"
+apkpure-dlurl   = "https://apkpure.net/nova-launcher/com.teslacoilsw.launcher"
+gplaydl-dlurl   = "com.teslacoilsw.launcher"

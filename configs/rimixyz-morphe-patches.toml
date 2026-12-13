@@ -16,3 +16,12 @@ apkeep-dlurl    = "com.newstargames.newstarsoccer"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/new-star-publishing-ltd/new-star-soccer/"
 apkpure-dlurl   = "https://apkpure.net/new-star-soccer/com.newstargames.newstarsoccer"
 gplaydl-dlurl   = "com.newstargames.newstarsoccer"
+
+[AmpereFlow-rimixyz]
+patches-source  = "rimixyz/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "rimixyz"
+morphe-dlurl    = "com.androxus.batterymeter"
+apkeep-dlurl    = "com.androxus.batterymeter"
+apkpure-dlurl   = "https://apkpure.net/ampereflow/com.androxus.batterymeter"
+gplaydl-dlurl   = "com.androxus.batterymeter"
