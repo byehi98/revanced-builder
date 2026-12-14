@@ -1,29 +1,26 @@
 
-**9 apps built.**
+**6 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.147.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.147.0)
+Patches: cesbar/patches-1.14.1.mpp  
+[Changelog](https://github.com/cesbar/zpatches/releases/tag/v1.14.1)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.6.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)
+Patches: k4z3x0r/patches-1.147.1.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.147.1)
 
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.6.1-dev.1.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.1-dev.1)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: rimixyz/patches-1.15.0.mpp  
-[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)  
+[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: toidicakhia/patches-1.15.1.mpp  
+[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.1)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -67,6 +64,14 @@ Oddmar-MiguelNinja19: 0.111
 Plants-vs-Zombies-MiguelNinja19: 3.18.0
 The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
+Reddit-Morphe: 2026.40.0
+Patches: MorpheApp/patches-2.6.0.mpp  
+Reddit-Morphe-Dev: 2026.50.0
+Patches: MorpheApp/patches-2.6.1-dev.1.mpp  
+YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.49.128
+YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.50.51
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -153,9 +158,6 @@ Traffic-Rider-okish: 2.21
 Truecloud-okish: 4.6.5.13
 Vector-okish: 3.1.0
 Vita-Mahjong-okish: 3.50.1  
-Minesweeper-cesbar: 1.21.3
-Patches: cesbar/patches-1.14.0.mpp  
-Solitaire-cesbar: 1.20.3
 Twitter-crimera: 12.19.1-release.0
 Patches: crimera/patches-3.12.0.mpp  
 Dainik-Bhaskar-darkbyteprojects: 17.3.0
@@ -282,17 +284,12 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                        
-1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.0.mpp                
+Patches: sushruth/patches-1.0.0.mpp                                                                                                          
 
 ### Built versions  
+1111-toidicakhia: 6.38.12
 Google-Maps-k4z3x0r: 26.49.00.1032234246
 Google-Photos-k4z3x0r: 8.3.0.1035852144
-Reddit-Morphe-Dev: 2026.50.0
-Reddit-Morphe: 2026.40.0
-Spotify-k4z3x0r: 9.2.8.2987
-YouTube-Morphe-Dev: 21.49.128
-YouTube-Morphe: 21.35.448
-YouTube-Music-Morphe-Dev: 9.50.51
-YouTube-Music-Morphe: 9.35.54  
+Minesweeper-cesbar: 1.21.3
+Solitaire-cesbar: 1.20.4
+Spotify-k4z3x0r: 9.2.8.2987  
