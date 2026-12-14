@@ -1,12 +1,24 @@
 
-**3 apps built.**
+**9 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.6.0-dev.15.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.15)
+Patches: k4z3x0r/patches-1.147.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.147.0)
 
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: MorpheApp/patches-2.6.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: MorpheApp/patches-2.6.1-dev.1.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.1-dev.1)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -55,10 +67,6 @@ Oddmar-MiguelNinja19: 0.111
 Plants-vs-Zombies-MiguelNinja19: 3.18.0
 The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
-Reddit-Morphe: 2026.40.0
-Patches: MorpheApp/patches-2.5.0.mpp  
-YouTube-Morphe: 21.35.448
-YouTube-Music-Morphe: 9.35.54
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -203,10 +211,6 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Maps-k4z3x0r: 26.49.00.1032234246
-Patches: k4z3x0r/patches-1.145.0.mpp  
-Google-Photos-k4z3x0r: 8.3.0.1035852144
-Spotify-k4z3x0r: 9.2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.2.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -280,9 +284,15 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                        
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.0.mpp              
+Patches: toidicakhia/patches-1.15.0.mpp                
 
 ### Built versions  
+Google-Maps-k4z3x0r: 26.49.00.1032234246
+Google-Photos-k4z3x0r: 8.3.0.1035852144
 Reddit-Morphe-Dev: 2026.50.0
+Reddit-Morphe: 2026.40.0
+Spotify-k4z3x0r: 9.2.8.2987
 YouTube-Morphe-Dev: 21.49.128
-YouTube-Music-Morphe-Dev: 9.50.51  
+YouTube-Morphe: 21.35.448
+YouTube-Music-Morphe-Dev: 9.50.51
+YouTube-Music-Morphe: 9.35.54  
