@@ -1,19 +1,11 @@
 
-**5 apps built.**
+**3 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: hxreborn/patches-1.104.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.104.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: jasonwu1994/patches-5.1.0.mpp  
-[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.137.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.137.0)
+Patches: k4z3x0r/patches-1.139.1.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.139.1)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -192,6 +184,7 @@ Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
 KWGT-hxreborn: 3.82b621115
 MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
 ProtonVPN-hxreborn: 5.22.3.0
 Protonmail-hxreborn: 7.12.13
 Symfonium-hxreborn: 15.1.0
@@ -208,6 +201,8 @@ Trakt-hyzor: 3.32.0
 nzb360-hyzor: 25.5  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
+Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
+Patches: jasonwu1994/patches-5.1.0.mpp  
 Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
@@ -285,11 +280,9 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                        
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.0.mpp        
+Patches: toidicakhia/patches-1.15.0.mpp          
 
 ### Built versions  
-Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
 Google-Maps-k4z3x0r: 26.49.00.1032234246
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Outlook-hxreborn: 5.2647.1
+Google-Photos-k4z3x0r: 8.3.0.1035852144
 Spotify-k4z3x0r: 9.2.8.2987  
