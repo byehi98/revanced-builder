@@ -1,34 +1,23 @@
 
-**9 apps built.**
+**5 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: amfakh/patches-2.31.0.mpp  
-[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.31.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: darkbyteprojects/patches-1.4.0.mpp  
-[Changelog](https://github.com/darkbyteprojects/darkbyte-patches/releases/tag/v1.4.0)
-
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: heval99/patches-3.4.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.152.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.152.0)
+Patches: lokesh-sparrow/patches-3.10.0.mpp  
+[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.10.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: kasimeka/patches-1.3.1.mpp  
-[Changelog](https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.1)
-
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.7.0-dev.1.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.1)
+Patches: MorpheApp/patches-2.7.0-dev.2.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.2)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -98,6 +87,8 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
+GitHub-amfakh: 1.288.0
+Patches: amfakh/patches-2.31.0.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.53.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -171,6 +162,8 @@ Patches: cesbar/patches-1.14.1.mpp
 Solitaire-cesbar: 1.20.4
 Twitter-crimera: 12.19.1-release.0
 Patches: crimera/patches-3.12.0.mpp  
+Dainik-Bhaskar-darkbyteprojects: 17.3.0
+Patches: darkbyteprojects/patches-1.4.0.mpp  
 Brave-Beta-dh6k: 1.101.57
 Patches: dh6k/patches-1.9.0.mpp  
 Brave-Nightly-dh6k: 1.102.43
@@ -220,6 +213,12 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Maps-k4z3x0r: 26.49.00.1032234246
+Patches: k4z3x0r/patches-1.152.0.mpp  
+Google-Photos-k4z3x0r: 8.3.0.1035852144
+Spotify-k4z3x0r: 9.2.8.2987
+Google-Photos-kasimeka: 8.3.0.1032258758
+Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
 Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
@@ -228,11 +227,6 @@ iLovePDF-lain: 4.0.1
 Subway-Surfers-legendsciber: 3.72.0
 Patches: legendsciber/patches-1.59.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
-Advanced-Download-Manager-lokesh-sparrow: 14.0.43
-Patches: lokesh-sparrow/patches-3.9.0.mpp  
-Document-Scanner-lokesh-sparrow: 6.9.16
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Truecaller-lokesh-sparrow: 26.47.6  
 TradingView-mirbyte: 1.20.86.0.1002565
 Patches: mirbyte/patches-1.6.0.mpp  
 Letterboxd-mvaishak: 3.6.9
@@ -291,15 +285,11 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                            
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.2.mpp    
+Patches: toidicakhia/patches-1.15.2.mpp      
 
 ### Built versions  
-Dainik-Bhaskar-darkbyteprojects: 17.3.0
-GitHub-amfakh: 1.288.0
-Google-Maps-k4z3x0r: 26.49.00.1032234246
-Google-Photos-k4z3x0r: 8.3.0.1035852144
-Google-Photos-kasimeka: 8.3.0.1032258758
+Advanced-Download-Manager-lokesh-sparrow: 14.0.43
+MX-Player-Pro-lokesh-sparrow: 1.93.4
 Reddit-Morphe-Dev: 2026.50.0
-Spotify-k4z3x0r: 9.2.8.2987
 YouTube-Morphe-Dev: 21.49.128
 YouTube-Music-Morphe-Dev: 9.50.51  
