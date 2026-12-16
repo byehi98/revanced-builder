@@ -1,5 +1,5 @@
 
-**39 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -8,54 +8,8 @@ Patches: heval99/patches-3.4.0.mpp
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.153.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.153.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: rushiforai/patches-1.24.0.mpp  
-[Changelog](https://github.com/rushiforai/morphe-patches/releases/tag/v1.24.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: rushiranpise/patches-1.24.0.mpp  
-[Changelog](https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
+[Changelog](https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -250,6 +204,10 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Maps-k4z3x0r: 26.49.00.1032234246
+Patches: k4z3x0r/patches-1.153.0.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Spotify-k4z3x0r: 9.2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -278,30 +236,20 @@ Patches: prathxmOp/patches-1.22.0.mpp
 AmpereFlow-rimixyz: 2.3.4
 Patches: rimixyz/patches-1.15.0.mpp  
 New-Star-Soccer-rimixyz: 4.35
-Google-News-sabopura: 5.171.0.1009119516
-Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp  
-Spotify-spicetify: 9.2.4.2644
-Patches: spicetify/patches-1.4.0.mpp  
-Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                              
-1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.3.mpp            
-
-### Built versions  
+CPU-Z-rushiforai: 1.60
+Patches: rushiforai/patches-1.24.0.mpp  
 AccuBattery-rushiranpise: 2.1.8
+Patches: rushiranpise/patches-1.24.0.mpp  
 Accuweather-rushiranpise: 21.1.15-3-rc
 AdGuard-rushiranpise: 4.14.68
 Amoledpix-rushiranpise: 7.3
 Apkmirror-Installer-rushiranpise: 2.0.3
 Block-Blast-rushiranpise: 10.4.5
 Block-Puzzle-rushiranpise: 6.1
-CPU-Z-rushiforai: 1.60
 CamScanner-rushiranpise: 7.24.5.2608200000
 Charge-Meter-rushiranpise: 3.0.1
 Cloudflare-Warp-rushiranpise: 6.38.11
 Dailyhunt-rushiranpise: 34.0.4
-Google-Maps-k4z3x0r: 26.49.00.1032234246
-Google-Photos-k4z3x0r: 8.4.0.1038368332
 Google-Photos-rushiranpise: 7.98.0.1007591100
 Greenify-rushiranpise: 5.1.1
 Killapps-rushiranpise: 1.58.0
@@ -321,9 +269,19 @@ Psiphon-rushiranpise: 486
 RAR-rushiranpise: 7.23.build134
 RS-File-Manager-rushiranpise: 2.3.0.4
 Server-Auditor-rushiranpise: 7.11.2
-Spotify-k4z3x0r: 9.2.8.2987
 TeraBox-rushiranpise: 4.30.0
 Torrent-Search-rushiranpise: 2.3.3
 Unimote-rushiranpise: 1.8.1
 Yatri-rushiranpise: 5.0.6
 qBitConnect-rushiranpise: 2.0.6  
+Google-News-sabopura: 5.171.0.1009119516
+Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp  
+Spotify-spicetify: 9.2.4.2644
+Patches: spicetify/patches-1.4.0.mpp  
+Imgur-sushruth: 7.34.0.0
+Patches: sushruth/patches-1.0.0.mpp                                                                                                              
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.15.3.mpp              
+
+### Built versions  
+Send-Files-To-TV-rushiranpise: 1.4.22  
