@@ -4,16 +4,14 @@
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: heval99/patches-3.4.0.mpp  
-[Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0)
+Patches: AJcubes/patches-1.31.0.mpp  
+[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.31.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: rushiranpise/patches-1.24.0.mpp  
-[Changelog](https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0)  
+Patches: heval99/patches-3.4.0.mpp  
+[Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0)  
 
 Skipped:  
-MacroDroid-AJcubes: 6.3.6
-Patches: AJcubes/patches-1.30.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -268,6 +266,7 @@ ProtonVPN-Rushiranpise: 5.19.78.0
 Psiphon-rushiranpise: 486
 RAR-rushiranpise: 7.23.build134
 RS-File-Manager-rushiranpise: 2.3.0.4
+Send-Files-To-TV-rushiranpise: 1.4.22  
 Server-Auditor-rushiranpise: 7.11.2
 TeraBox-rushiranpise: 4.30.0
 Torrent-Search-rushiranpise: 2.3.3
@@ -281,7 +280,7 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.3.mpp              
+Patches: toidicakhia/patches-1.15.3.mpp                
 
 ### Built versions  
-Send-Files-To-TV-rushiranpise: 1.4.22  
+MacroDroid-AJcubes: 6.3.6  
