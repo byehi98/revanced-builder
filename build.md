@@ -1,8 +1,20 @@
 
-**5 apps built.**
+**14 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: Entree3k/patches-1.24.0.mpp  
+[Changelog](https://github.com/Entree3k/Morning-Entree-Patches/releases/tag/v1.24.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: heval99/patches-3.4.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0)
@@ -14,10 +26,8 @@ Patches: lokesh-sparrow/patches-3.10.0.mpp
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.7.0-dev.2.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.2)
+Patches: MorpheApp/patches-2.7.0-dev.3.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.3)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -43,16 +53,6 @@ Patches: BlazeFTL/FTL patches-1.43.7.6.mpp
 File-Manager-XFolder-FTL: 1.5.5.7
 RS-File-Manager-BlazeFTL: 2.3.2
 WIFI-WPS-WPA-TESTER-FTL: rc-5.164  
-Arm-Workout-Entree3k: 2.4.3
-Patches: Entree3k/patches-1.22.0.mpp  
-Does-Not-Commute-Entree3k: 1.5.5
-Home-Workout-Entree3k: 1.7.6
-Lose-Weight-App-for-Men-Entree3k: 2.4.37
-MacroDroid-Entree3k: 5.65.9
-NZB360-Entree3k: 24.1
-PinOut-Entree3k: 1.0.7
-Send-Files-To-TV-Entree3k: 1.4.22
-Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
 Quora-JoFSlash: 3.2.47
@@ -227,6 +227,9 @@ iLovePDF-lain: 4.0.1
 Subway-Surfers-legendsciber: 3.72.0
 Patches: legendsciber/patches-1.59.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
+Advanced-Download-Manager-lokesh-sparrow: 14.0.43
+Patches: lokesh-sparrow/patches-3.10.0.mpp  
+MX-Player-Pro-lokesh-sparrow: 1.93.4
 TradingView-mirbyte: 1.20.86.0.1002565
 Patches: mirbyte/patches-1.6.0.mpp  
 Letterboxd-mvaishak: 3.6.9
@@ -285,11 +288,20 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                            
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.2.mpp      
+Patches: toidicakhia/patches-1.15.2.mpp        
 
 ### Built versions  
-Advanced-Download-Manager-lokesh-sparrow: 14.0.43
-MX-Player-Pro-lokesh-sparrow: 1.93.4
+Arm-Workout-Entree3k: 2.4.3
+Document-Scanner-lokesh-sparrow: 6.9.16
+Does-Not-Commute-Entree3k: 1.5.5
+Home-Workout-Entree3k: 1.7.6
+Lose-Weight-App-for-Men-Entree3k: 2.4.37
+MacroDroid-Entree3k: 5.65.9
+NZB360-Entree3k: 24.1
+PinOut-Entree3k: 1.0.7
 Reddit-Morphe-Dev: 2026.50.0
+Send-Files-To-TV-Entree3k: 1.4.22
+Six-Pack-in-30-Days-Entree3k: 1.4.8
+Truecaller-lokesh-sparrow: 26.47.6
 YouTube-Morphe-Dev: 21.49.128
 YouTube-Music-Morphe-Dev: 9.50.51  
