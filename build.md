@@ -1,15 +1,15 @@
 
-**9 apps built.**
+**11 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: amfakh/patches-2.32.1.mpp  
-[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.32.1)
+Patches: AJcubes/patches-1.30.0.mpp  
+[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.30.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.57.0-dev.6.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.6)
+Patches: byehi98/patches-1.57.0-dev.7.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.7)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -17,6 +17,10 @@ CLI: MorpheApp/morphe-desktop-2.7.0-all.jar
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: ginDoki19/patches-3.0.0.mpp  
+[Changelog](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.0.0)
+
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: heval99/patches-3.4.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0)
@@ -24,15 +28,9 @@ Patches: heval99/patches-3.4.0.mpp
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: rimixyz/patches-1.15.0.mpp  
-[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: toidicakhia/patches-1.15.3.mpp  
-[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.3)  
+[Changelog](https://github.com/rimixyz/morphe-patches/releases/tag/v1.15.0)  
 
 Skipped:  
-MacroDroid-AJcubes: 6.3.6
-Patches: AJcubes/patches-1.29.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -96,6 +94,8 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
+GitHub-amfakh: 1.288.0
+Patches: amfakh/patches-2.32.1.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.53.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -172,8 +172,6 @@ Patches: durgesh0505/patches-1.27.8.mpp
 Does-Not-Commute-durgesh0505: 1.5.5
 Letterboxd-ethanm6: 3.6.12
 Patches: ethanm6/patches-1.4.4.mpp  
-WPS-Office-ginDoki19: 26.11.1  
-Patches: ginDoki19/patches-2.20.0.mpp  
 AdGuard-heval99: 4.16.2
 Patches: heval99/patches-3.4.0.mpp  
 AnyDesk-heval99: 9.1.0
@@ -288,14 +286,18 @@ Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                              
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.15.3.mpp    
 
 ### Built versions  
-1111-toidicakhia: 6.38.12
+AmpereFlow-rimixyz: 2.3.4
 Dead-Target-okish: 4.186.0
 Freejobalert-okish: 1.0.0
-GitHub-amfakh: 1.288.0
+GPS-Map-Camera-Editor-heval99: 1.0.35
 Lemmings-Puzzle-Survival-okish: 9.5.1
+MacroDroid-AJcubes: 6.3.6
 Plants-vs-Zombies-Free-okish: 3.19.0
 Smashit-okish: 1.5.15
 Vector-okish: 3.1.0
-Vita-Mahjong-okish: 3.51.0  
+Vita-Mahjong-okish: 3.51.0
+WPS-Office-ginDoki19: 26.11.2  
