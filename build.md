@@ -1,11 +1,18 @@
 
-**1 apps built.**
+**5 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: heval99/patches-3.4.0.mpp  
-[Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.4.0)  
+Patches: arandomhooman/patches-1.54.0.mpp  
+[Changelog](https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.54.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: bin0culars/patches-1.25.0.mpp  
+[Changelog](https://github.com/bin0culars/bin0culars-patches/releases/tag/v1.25.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6  
@@ -75,16 +82,9 @@ Telegram-Hush: 13.4.6
 Patches: SysAdminDoc/patches-0.0.29.mpp  
 GitHub-amfakh: 1.288.0
 Patches: amfakh/patches-2.32.1.mpp  
-Advanced-Download-Manager-hoomans: 14.0.39
-Patches: arandomhooman/patches-1.53.0.mpp  
-FolderSync-hoomans: 4.12.0
-Microsoft-SwiftKey-hoomans: 9.13.13.5
-Poweramp-hoomans: build-1025-bundle-play
 Google-Maps-bearinmindcat: 26.44.06.1006895251
 Patches: bearinmindcat/patches-2.10.4.mpp  
 Samsung-Keyboard-bearinmindcat: 5.9.40.75
-Reddit-bin0culars: 2026.47.0
-Patches: bin0culars/patches-1.24.0.mpp  
 Brave-Bufferk: 1.92.140
 Patches: bufferk/patches-1.8.1.mpp  
 Medium-bufferk: 4.5.1784910928
@@ -165,6 +165,7 @@ AdGuard-heval99: 4.16.2
 Patches: heval99/patches-3.4.0.mpp  
 AnyDesk-heval99: 9.1.0
 AquaMail-heval99: 2.8.2
+Brave-Browser-heval99: 1.101.63  
 CREX-heval99: 26.12.04
 CamScanner-heval99: 7.30.5.2611260000
 Eyecon-heval99: 4.2026.12.10.1545
@@ -278,7 +279,11 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.3.mpp                  
+Patches: toidicakhia/patches-1.15.3.mpp                    
 
 ### Built versions  
-Brave-Browser-heval99: 1.101.63  
+Advanced-Download-Manager-hoomans: 14.0.39
+FolderSync-hoomans: 4.12.0
+Microsoft-SwiftKey-hoomans: 9.13.13.5
+Poweramp-hoomans: build-1025-bundle-play
+Reddit-bin0culars: 2026.47.0  
