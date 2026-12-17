@@ -4,20 +4,11 @@
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: amfakh/patches-2.32.2.mpp  
-[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.32.2)
+Patches: k4z3x0r/patches-1.156.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.156.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: hxreborn/patches-1.107.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.107.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.154.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.154.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: mirbyte/patches-1.7.0.mpp  
-[Changelog](https://github.com/mirbyte/morphe-patches/releases/tag/v1.7.0)  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6  
@@ -85,6 +76,8 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
+GitHub-amfakh: 1.288.0
+Patches: amfakh/patches-2.32.2.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -188,6 +181,7 @@ Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
 KWGT-hxreborn: 3.82b621115
 MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
 ProtonVPN-hxreborn: 5.22.3.0
 Protonmail-hxreborn: 7.12.14
 Symfonium-hxreborn: 16.0.0
@@ -210,9 +204,6 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Maps-k4z3x0r: 26.50.01.1037654286
-Patches: k4z3x0r/patches-1.154.0.mpp  
-Spotify-k4z3x0r: 9.2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -228,6 +219,8 @@ Patches: lokesh-sparrow/patches-3.10.1.mpp
 Document-Scanner-lokesh-sparrow: 6.9.16
 MX-Player-Pro-lokesh-sparrow: 1.93.4
 Truecaller-lokesh-sparrow: 26.47.6
+TradingView-mirbyte: 1.20.86.0.1002565  
+Patches: mirbyte/patches-1.7.0.mpp  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
 Reddit-nullfieldloop: 2026.49.0
@@ -285,9 +278,9 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.3.mpp                          
+Patches: toidicakhia/patches-1.15.3.mpp                            
 
 ### Built versions  
-GitHub-amfakh: 1.288.0
-Outlook-hxreborn: 5.2647.1
-TradingView-mirbyte: 1.20.86.0.1002565  
+Google-Maps-k4z3x0r: 26.50.01.1037654286
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Spotify-k4z3x0r: 9.2.8.2987  
