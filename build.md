@@ -1,16 +1,31 @@
 
-**7 apps built.**
+**13 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.57.0-dev.16.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.16)
+Patches: amfakh/patches-2.32.3.mpp  
+[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.32.3)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: bearinmindcat/patches-2.10.5.mpp  
+[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.5)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: byehi98/patches-1.57.0-dev.18.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.18)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: k4z3x0r/patches-1.159.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.159.0)
+
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
@@ -80,16 +95,11 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
-GitHub-amfakh: 1.288.0
-Patches: amfakh/patches-2.32.2.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
 Microsoft-SwiftKey-hoomans: 9.13.13.5
 Poweramp-hoomans: build-1025-bundle-play
-Google-Maps-bearinmindcat: 26.44.06.1006895251
-Patches: bearinmindcat/patches-2.10.4.mpp  
-Samsung-Keyboard-bearinmindcat: 5.9.40.75
 Reddit-bin0culars: 2026.47.0  
 Patches: bin0culars/patches-1.25.0.mpp  
 Brave-Bufferk: 1.92.140
@@ -200,10 +210,6 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Maps-k4z3x0r: 26.50.01.1037654286
-Patches: k4z3x0r/patches-1.158.0.mpp  
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Spotify-k4z3x0r: 9.2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -278,13 +284,19 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.4.mpp      
+Patches: toidicakhia/patches-1.15.4.mpp        
 
 ### Built versions  
 Dead-Target-okish: 4.186.0
 Freejobalert-okish: 1.0.0
+GitHub-amfakh: 1.288.0
+Google-Maps-bearinmindcat: 26.44.06.1006895251
+Google-Maps-k4z3x0r: 26.50.01.1037654286
+Google-Photos-k4z3x0r: 8.4.0.1038368332
 Lemmings-Puzzle-Survival-okish: 9.5.1
 Plants-vs-Zombies-Free-okish: 3.19.0
+Samsung-Keyboard-bearinmindcat: 5.9.40.75
 Smashit-okish: 1.5.15
+Spotify-k4z3x0r: 9.2.8.2987
 Vector-okish: 3.1.0
 Vita-Mahjong-okish: 3.51.0  
