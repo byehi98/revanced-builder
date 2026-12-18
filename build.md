@@ -1,5 +1,5 @@
 
-**1 apps built.**
+**9 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -7,6 +7,18 @@ CLI: MorpheApp/morphe-desktop-2.7.0-all.jar
 Patches: dh6k/patches-1.10.0.mpp  
 [Changelog](https://github.com/dh6k/morphe-patches/releases/tag/v1.10.0)
 
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: heval99/patches-3.5.0.mpp  
+[Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
@@ -153,6 +165,8 @@ Twitter-crimera: 12.19.1-release.0
 Patches: crimera/patches-3.12.0.mpp  
 Dainik-Bhaskar-darkbyteprojects: 17.3.0
 Patches: darkbyteprojects/patches-1.4.0.mpp  
+Patches: dh6k/patches-1.10.0.mpp  
+Brave-dh6k: latest  
 Arrow-Puzzle-durgesh0505: 1.7.0
 Patches: durgesh0505/patches-1.27.8.mpp  
 Does-Not-Commute-durgesh0505: 1.5.5
@@ -160,17 +174,6 @@ Letterboxd-ethanm6: 3.6.12
 Patches: ethanm6/patches-1.4.4.mpp  
 WPS-Office-ginDoki19: 26.11.2  
 Patches: ginDoki19/patches-3.0.0.mpp  
-AdGuard-heval99: 4.16.2
-Patches: heval99/patches-3.4.0.mpp  
-AnyDesk-heval99: 9.1.0
-AquaMail-heval99: 2.8.2
-Brave-Browser-heval99: 1.101.63  
-CREX-heval99: 26.12.04
-CamScanner-heval99: 7.30.5.2611260000
-Eyecon-heval99: 4.2026.12.10.1545
-Firefox-heval99: 162.0
-GPS-Map-Camera-Editor-heval99: 1.0.35
-Truecaller-heval99: 26.48.7
 Candy-Crush-Saga-hxreborn: 1.341.2.1
 Patches: hxreborn/patches-1.107.0.mpp  
 Candy-Crush-Soda-Saga-hxreborn: 1.332.6
@@ -278,7 +281,15 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.4.mpp          
+Patches: toidicakhia/patches-1.15.4.mpp            
 
 ### Built versions  
-Brave-dh6k: latest  
+AnyDesk-heval99: 9.1.0
+AquaMail-heval99: 2.8.3
+Brave-Browser-heval99: 1.101.66
+CREX-heval99: 26.12.04
+CamScanner-heval99: 7.31.0.2612020000
+Eyecon-heval99: 4.2026.12.14.1611
+Firefox-heval99: 162.0.1
+GPS-Map-Camera-Editor-heval99: 1.0.35
+Truecaller-heval99: 26.49.9  
