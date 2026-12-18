@@ -4,8 +4,12 @@
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.57.0-dev.11.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.11)
+Patches: AJcubes/patches-1.36.0.mpp  
+[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.36.0)
+
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: byehi98/patches-1.57.0-dev.14.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.14)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
@@ -14,18 +18,13 @@ CLI: MorpheApp/morphe-desktop-2.7.0-all.jar
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: k4z3x0r/patches-1.158.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.158.0)
+Patches: MorpheApp/patches-2.7.0-dev.6.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: toidicakhia/patches-1.15.4.mpp  
-[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.4)  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
 Skipped:  
-MacroDroid-AJcubes: 6.3.6  
-Patches: AJcubes/patches-1.31.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -67,12 +66,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.6.0.mpp  
-Reddit-Morphe-Dev: 2026.50.0
-Patches: MorpheApp/patches-2.7.0-dev.5.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.50.522
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.50.51  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -209,6 +204,10 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Maps-k4z3x0r: 26.50.01.1037654286
+Patches: k4z3x0r/patches-1.158.0.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Spotify-k4z3x0r: 9.2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -282,16 +281,18 @@ Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.15.4.mpp    
 
 ### Built versions  
-1111-toidicakhia: 6.38.12
 Dead-Target-okish: 4.186.0
 Freejobalert-okish: 1.0.0
-Google-Maps-k4z3x0r: 26.50.01.1037654286
-Google-Photos-k4z3x0r: 8.4.0.1038368332
 Lemmings-Puzzle-Survival-okish: 9.5.1
+MacroDroid-AJcubes: 6.3.6
 Plants-vs-Zombies-Free-okish: 3.19.0
+Reddit-Morphe-Dev: 2026.50.0
 Smashit-okish: 1.5.15
-Spotify-k4z3x0r: 9.2.8.2987
 Vector-okish: 3.1.0
-Vita-Mahjong-okish: 3.51.0  
+Vita-Mahjong-okish: 3.51.0
+YouTube-Morphe-Dev: 21.50.523
+YouTube-Music-Morphe-Dev: 9.50.51  
