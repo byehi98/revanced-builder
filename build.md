@@ -1,30 +1,22 @@
 
-**11 apps built.**
+**7 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: AJcubes/patches-1.36.0.mpp  
-[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v1.36.0)
-
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.57.0-dev.14.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.14)
+Patches: byehi98/patches-1.57.0-dev.16.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0-dev.16)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.7.0-dev.6.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.6)
-
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
 Skipped:  
+MacroDroid-AJcubes: 6.3.6
+Patches: AJcubes/patches-1.36.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -66,8 +58,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.6.0.mpp  
+Reddit-Morphe-Dev: 2026.50.0
+Patches: MorpheApp/patches-2.7.0-dev.6.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.50.523
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.50.51  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -282,17 +278,13 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.4.mpp    
+Patches: toidicakhia/patches-1.15.4.mpp      
 
 ### Built versions  
 Dead-Target-okish: 4.186.0
 Freejobalert-okish: 1.0.0
 Lemmings-Puzzle-Survival-okish: 9.5.1
-MacroDroid-AJcubes: 6.3.6
 Plants-vs-Zombies-Free-okish: 3.19.0
-Reddit-Morphe-Dev: 2026.50.0
 Smashit-okish: 1.5.15
 Vector-okish: 3.1.0
-Vita-Mahjong-okish: 3.51.0
-YouTube-Morphe-Dev: 21.50.523
-YouTube-Music-Morphe-Dev: 9.50.51  
+Vita-Mahjong-okish: 3.51.0  
