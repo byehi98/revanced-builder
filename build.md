@@ -1,14 +1,19 @@
 
-**6 apps built.**
+**7 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: byehi98/patches-1.57.0.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0)
+Patches: BholeyKaBhakt/patches-2.18.0.mpp  
+[Changelog](https://github.com/BholeyKaBhakt/android-patches-xtra/releases/tag/v2.18.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: byehi98/patches-1.57.0.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0)
+
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: dh6k/patches-1.10.0.mpp  
 [Changelog](https://github.com/dh6k/morphe-patches/releases/tag/v1.10.0)
@@ -19,14 +24,11 @@ Patches: heval99/patches-3.5.0.mpp
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.7.0-dev.7.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.7)
+Patches: MorpheApp/patches-2.7.0-dev.8.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.8)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: toidicakhia/patches-1.15.6.mpp  
-[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.6)  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -35,12 +37,6 @@ Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
 Patches: Aunali321/patches-2.0.0.rvp  
-Automate-xtra: 1.54.0-play
-Patches: BholeyKaBhakt/patches-2.17.0.mpp  
-Backdrops-xtra: 6.6
-Patches: BholeyKaBhakt/patches-2.17.0.mpp  
-Solid-Explorer-xtra: 3.6.6
-Speedtest-xtra: 7.1.4
 All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
 Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
 File-Manager-XFolder-FTL: 1.5.5.7
@@ -119,6 +115,7 @@ Crossy-Road-okish: 7.16.0
 Dan-The-Man-okish: 1.14.16
 Patches: byehi98/patches-1.57.0.mpp  
 Dead-Trigger-okish: 2.3.5
+Document-Scanner-okish: 6.9.16
 Doodle-Jump-okish: 3.11.40
 Dr-Driving-okish: 1.73
 Earn-to-Die-2-okish: 1.5.6
@@ -139,6 +136,7 @@ Lumina-Walls-okish: 1.0.2.6
 Magic-Sort-okish: 0.0.3702
 Magic-Survival-okish: 0.9941
 Missiles-okish: 1.45
+Ninja-Arashi-2-okish: 2.0
 Ninja-Arashi-okish: 1.9.5
 Onlyone-okish: 1.3054
 Plagueinc-okish: 1.28.2
@@ -289,11 +287,14 @@ Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                    
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.15.6.mpp    
 
 ### Built versions  
-1111-toidicakhia: 6.38.12
-Document-Scanner-okish: 6.9.16
-Ninja-Arashi-2-okish: 2.0
+Automate-xtra: 1.54.0-play
+Backdrops-xtra: 6.6.2
 Reddit-Morphe-Dev: 2026.50.0
+Solid-Explorer-xtra: 3.6.7
+Speedtest-xtra: 7.1.6
 YouTube-Morphe-Dev: 21.50.523
 YouTube-Music-Morphe-Dev: 9.50.51  
