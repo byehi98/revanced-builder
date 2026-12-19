@@ -1,15 +1,12 @@
 
-**7 apps built.**
+**14 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: BholeyKaBhakt/patches-2.18.0.mpp  
-[Changelog](https://github.com/BholeyKaBhakt/android-patches-xtra/releases/tag/v2.18.0)
+Patches: bin0culars/patches-1.26.0.mpp  
+[Changelog](https://github.com/bin0culars/bin0culars-patches/releases/tag/v1.26.0)
 
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: byehi98/patches-1.57.0.mpp  
 [Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0)
@@ -24,9 +21,20 @@ Patches: heval99/patches-3.5.0.mpp
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.5.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: MorpheApp/patches-2.7.0-dev.8.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.8)
+Patches: hxreborn/patches-1.108.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.108.0)
 
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
 
@@ -37,6 +45,12 @@ Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
 Patches: Aunali321/patches-2.0.0.rvp  
+Automate-xtra: 1.54.0-play
+Patches: BholeyKaBhakt/patches-2.18.0.mpp  
+Backdrops-xtra: 6.6.2
+Patches: BholeyKaBhakt/patches-2.18.0.mpp  
+Solid-Explorer-xtra: 3.6.7
+Speedtest-xtra: 7.1.6
 All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
 Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
 File-Manager-XFolder-FTL: 1.5.5.7
@@ -68,8 +82,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.6.0.mpp  
+Reddit-Morphe-Dev: 2026.50.0
+Patches: MorpheApp/patches-2.7.0-dev.8.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.50.523
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.50.51  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -96,8 +114,6 @@ Poweramp-hoomans: build-1025-bundle-play
 Google-Maps-bearinmindcat: 26.44.06.1006895251
 Patches: bearinmindcat/patches-2.10.5.mpp  
 Samsung-Keyboard-bearinmindcat: 5.9.40.75
-Reddit-bin0culars: 2026.47.0  
-Patches: bin0culars/patches-1.25.0.mpp  
 Brave-Bufferk: 1.92.140
 Patches: bufferk/patches-1.8.1.mpp  
 Medium-bufferk: 4.5.1784910928
@@ -181,21 +197,6 @@ Eyecon-heval99: 4.2026.12.14.1611
 Firefox-heval99: 162.0.1
 GPS-Map-Camera-Editor-heval99: 1.0.35
 Truecaller-heval99: 26.49.9  
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Patches: hxreborn/patches-1.107.0.mpp  
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-KWGT-hxreborn: 3.82b621115
-MovieBox-hxreborn: 4.0.03.1020.03
-Outlook-hxreborn: 5.2647.1
-ProtonVPN-hxreborn: 5.22.3.0
-Protonmail-hxreborn: 7.12.14
-Symfonium-hxreborn: 16.0.0
-TeraBox-hxreborn: 4.30.5
-TradingView-hxreborn: 1.20.87.2.1002610
-Walpy-Wallpapers-hxreborn: 3.1.7
-X-plore-File-Manager-hxreborn: 4.54.00
-ZArchiver-hxreborn: 1.0.10  
 NYT-Games-hyzor: 6.52.0
 Patches: hyzor/patches-1.22.3.mpp  
 Nova-Launcher-hyzor: 90700
@@ -288,13 +289,20 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                    
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.6.mpp    
+Patches: toidicakhia/patches-1.15.6.mpp      
 
 ### Built versions  
-Automate-xtra: 1.54.0-play
-Backdrops-xtra: 6.6.2
-Reddit-Morphe-Dev: 2026.50.0
-Solid-Explorer-xtra: 3.6.7
-Speedtest-xtra: 7.1.6
-YouTube-Morphe-Dev: 21.50.523
-YouTube-Music-Morphe-Dev: 9.50.51  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
+ProtonVPN-hxreborn: 5.22.3.0
+Protonmail-hxreborn: 7.12.14
+Reddit-bin0culars: 2026.47.0
+Symfonium-hxreborn: 16.0.0
+TeraBox-hxreborn: 4.30.5
+TradingView-hxreborn: 1.20.87.2.1002610
+Walpy-Wallpapers-hxreborn: 3.1.7
+X-plore-File-Manager-hxreborn: 4.54.00
+ZArchiver-hxreborn: 1.0.10  
