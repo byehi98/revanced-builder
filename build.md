@@ -1,12 +1,8 @@
 
-**14 apps built.**
+**6 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-Patches: bin0culars/patches-1.26.0.mpp  
-[Changelog](https://github.com/bin0culars/bin0culars-patches/releases/tag/v1.26.0)
-
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 Patches: byehi98/patches-1.57.0.mpp  
 [Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.57.0)
@@ -25,18 +21,16 @@ Patches: hxreborn/patches-1.108.0.mpp
 [Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.108.0)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
+Patches: hyzor/patches-1.22.4.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.4)
+
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
+Patches: toidicakhia/patches-1.15.7.mpp  
+[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.7)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -114,6 +108,8 @@ Poweramp-hoomans: build-1025-bundle-play
 Google-Maps-bearinmindcat: 26.44.06.1006895251
 Patches: bearinmindcat/patches-2.10.5.mpp  
 Samsung-Keyboard-bearinmindcat: 5.9.40.75
+Reddit-bin0culars: 2026.47.0
+Patches: bin0culars/patches-1.26.0.mpp  
 Brave-Bufferk: 1.92.140
 Patches: bufferk/patches-1.8.1.mpp  
 Medium-bufferk: 4.5.1784910928
@@ -197,12 +193,20 @@ Eyecon-heval99: 4.2026.12.14.1611
 Firefox-heval99: 162.0.1
 GPS-Map-Camera-Editor-heval99: 1.0.35
 Truecaller-heval99: 26.49.9  
-NYT-Games-hyzor: 6.52.0
-Patches: hyzor/patches-1.22.3.mpp  
-Nova-Launcher-hyzor: 90700
-Solid-Explorer-hyzor: 3.7.0b
-Trakt-hyzor: 3.32.0
-nzb360-hyzor: 25.5  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Patches: hxreborn/patches-1.108.0.mpp  
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
+ProtonVPN-hxreborn: 5.22.3.0
+Protonmail-hxreborn: 7.12.14
+Symfonium-hxreborn: 16.0.0
+TeraBox-hxreborn: 4.30.5
+TradingView-hxreborn: 1.20.87.2.1002610
+Walpy-Wallpapers-hxreborn: 3.1.7
+X-plore-File-Manager-hxreborn: 4.54.00
+ZArchiver-hxreborn: 1.0.10  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -287,22 +291,12 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                                    
-1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.6.mpp      
+Patches: sushruth/patches-1.0.0.mpp                                                                                                                      
 
 ### Built versions  
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Cx-File-Explorer-hxreborn: 2.8.3
-KWGT-hxreborn: 3.82b621115
-MovieBox-hxreborn: 4.0.03.1020.03
-Outlook-hxreborn: 5.2647.1
-ProtonVPN-hxreborn: 5.22.3.0
-Protonmail-hxreborn: 7.12.14
-Reddit-bin0culars: 2026.47.0
-Symfonium-hxreborn: 16.0.0
-TeraBox-hxreborn: 4.30.5
-TradingView-hxreborn: 1.20.87.2.1002610
-Walpy-Wallpapers-hxreborn: 3.1.7
-X-plore-File-Manager-hxreborn: 4.54.00
-ZArchiver-hxreborn: 1.0.10  
+1111-toidicakhia: 6.38.12
+NYT-Games-hyzor: 6.52.0
+Nova-Launcher-hyzor: 90700
+Solid-Explorer-hyzor: 3.7.0b
+Trakt-hyzor: 3.32.0
+nzb360-hyzor: 25.5  
