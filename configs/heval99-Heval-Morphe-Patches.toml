@@ -52,16 +52,6 @@ morphe-dlurl    = "org.mozilla.firefox"
 aptoide-dlurl   = "org.mozilla.firefox"
 apkeep-dlurl    = "org.mozilla.firefox"
 
-[AdGuard-heval99]
-patches-source  = "heval99/Heval-Morphe-Patches"
-cli-source      = "MorpheApp/morphe-cli"
-rv-brand        = "heval99"
-morphe-dlurl    = "com.adguard.android"
-aptoide-dlurl   = "com.adguard.android"
-apkeep-dlurl    = "com.adguard.android"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/adguard-software-limited/adguard/"
-apkpure-dlurl   = "https://apkpure.net/adguard/com.adguard.android"
-
 [CamScanner-heval99]
 patches-source  = "heval99/Heval-Morphe-Patches"
 cli-source      = "MorpheApp/morphe-cli"

@@ -73,14 +73,6 @@ cli-source      = "MorpheApp/morphe-cli"
 rv-brand        = "hxreborn"
 apkeep-dlurl    = "com.tradingview.tradingviewapp"
 
-[Candy-Crush-Soda-Saga-hxreborn]
-patches-source  = "hxreborn/morphe-patches"
-cli-source      = "MorpheApp/morphe-cli"
-rv-brand        = "hxreborn"
-morphe-dlurl    = "com.king.candycrushsodasaga"
-apkpure-dlurl   = "https://apkpure.net/candy-crush-soda-saga/com.king.candycrushsodasaga"
-gplaydl-dlurl   = "com.king.candycrushsodasaga"
-
 [Candy-Crush-Saga-hxreborn]
 patches-source  = "hxreborn/morphe-patches"
 cli-source      = "MorpheApp/morphe-cli"
@@ -154,3 +146,13 @@ aptoide-dlurl   = "com.lonelycatgames.Xplore"
 apkeep-dlurl    = "com.lonelycatgames.Xplore"
 apkpure-dlurl   = "https://apkpure.net/x-plore-file-manager/com.lonelycatgames.Xplore"
 gplaydl-dlurl   = "com.lonelycatgames.Xplore"
+
+[Candy-Crush-Soda-Saga-hxreborn]
+patches-source  = "hxreborn/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "hxreborn"
+morphe-dlurl    = "com.king.candycrushsodasaga"
+apkeep-dlurl    = "com.king.candycrushsodasaga"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/king/candy-crush-soda-saga/"
+apkpure-dlurl   = "https://apkpure.net/candy-crush-soda-saga/com.king.candycrushsodasaga"
+gplaydl-dlurl   = "com.king.candycrushsodasaga"
