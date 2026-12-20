@@ -1,5 +1,5 @@
 
-**6 apps built.**
+**2 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -12,16 +12,10 @@ Patches: heval99/patches-3.6.0.mpp
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hyzor/patches-1.22.6.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6)
+Patches: legendsciber/patches-1.59.1.mpp  
+[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.60.0)
 
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: nullfieldloop/patches-1.3.2.mpp  
-[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.3.2)  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -200,6 +194,12 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
+NYT-Games-hyzor: 6.52.0
+Patches: hyzor/patches-1.22.6.mpp  
+Nova-Launcher-hyzor: 90800
+Solid-Explorer-hyzor: 3.7.0b
+Trakt-hyzor: 3.32.0
+nzb360-hyzor: 25.5  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -219,9 +219,6 @@ Patches: kiraio-moe/patches-1.3.0.mpp
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
-Subway-Surfers-legendsciber: 3.72.0
-Patches: legendsciber/patches-1.59.0.mpp  
-Temple-Run-2-legendsciber: 1.136.0
 Advanced-Download-Manager-lokesh-sparrow: 14.0.43
 Patches: lokesh-sparrow/patches-3.10.1.mpp  
 Document-Scanner-lokesh-sparrow: 6.9.16
@@ -231,6 +228,8 @@ TradingView-mirbyte: 1.20.86.0.1002565
 Patches: mirbyte/patches-1.7.0.mpp  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
+Reddit-nullfieldloop: 2026.50.0
+Patches: nullfieldloop/patches-1.3.2.mpp  
 Fing-pigfoot: 12.13.5
 Patches: pigfoot/patches-0.9.0.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
@@ -284,12 +283,8 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                        
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.8.mpp      
+Patches: toidicakhia/patches-1.15.8.mpp        
 
 ### Built versions  
-NYT-Games-hyzor: 6.52.0
-Nova-Launcher-hyzor: 90800
-Reddit-nullfieldloop: 2026.50.0
-Solid-Explorer-hyzor: 3.7.0b
-Trakt-hyzor: 3.32.0
-nzb360-hyzor: 25.5  
+Subway-Surfers-legendsciber: 3.72.0
+Temple-Run-2-legendsciber: 1.136.0  
