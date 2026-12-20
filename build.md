@@ -1,5 +1,5 @@
 
-**9 apps built.**
+**7 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -13,19 +13,16 @@ Patches: heval99/patches-3.6.0.mpp
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: nullfieldloop/patches-1.3.0.mpp  
-[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.3.0)
+Patches: hyzor/patches-1.22.5.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.5)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: toidicakhia/patches-1.15.8.mpp  
-[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.8)  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: nullfieldloop/patches-1.3.1.mpp  
+[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.3.1)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -180,6 +177,14 @@ Letterboxd-ethanm6: 3.6.12
 Patches: ethanm6/patches-1.4.4.mpp  
 WPS-Office-ginDoki19: 26.11.2
 Patches: ginDoki19/patches-3.1.0.mpp  
+AnyDesk-heval99: 9.1.0
+Patches: heval99/patches-3.6.0.mpp  
+AquaMail-heval99: 2.8.3
+CREX-heval99: 26.12.04
+CamScanner-heval99: 7.31.0.2612020000
+Eyecon-heval99: 4.2026.12.14.1611
+Firefox-heval99: 162.0.1
+Truecaller-heval99: 26.49.9  
 Candy-Crush-Saga-hxreborn: 1.341.2.1
 Patches: hxreborn/patches-1.108.0.mpp  
 Candy-Crush-Soda-Saga-hxreborn: 1.332.6
@@ -195,12 +200,6 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
-NYT-Games-hyzor: 6.52.0
-Patches: hyzor/patches-1.22.4.mpp  
-Nova-Launcher-hyzor: 90700
-Solid-Explorer-hyzor: 3.7.0b
-Trakt-hyzor: 3.32.0
-nzb360-hyzor: 25.5  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -284,14 +283,14 @@ Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                        
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.15.8.mpp    
 
 ### Built versions  
-1111-toidicakhia: 6.38.12
-AnyDesk-heval99: 9.1.0
-AquaMail-heval99: 2.8.3
-CREX-heval99: 26.12.04
-CamScanner-heval99: 7.31.0.2612020000
-Eyecon-heval99: 4.2026.12.14.1611
-Firefox-heval99: 162.0.1
+Brave-Browser-heval99: 1.101.67
+NYT-Games-hyzor: 6.52.0
+Nova-Launcher-hyzor: 90700
 Reddit-nullfieldloop: 2026.50.0
-Truecaller-heval99: 26.49.9  
+Solid-Explorer-hyzor: 3.7.0b
+Trakt-hyzor: 3.32.0
+nzb360-hyzor: 25.5  
