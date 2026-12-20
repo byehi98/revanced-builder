@@ -1,5 +1,5 @@
 
-**7 apps built.**
+**6 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -12,17 +12,16 @@ Patches: heval99/patches-3.6.0.mpp
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hyzor/patches-1.22.5.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.5)
+Patches: hyzor/patches-1.22.6.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.22.6)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: nullfieldloop/patches-1.3.1.mpp  
-[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.3.1)  
+Patches: nullfieldloop/patches-1.3.2.mpp  
+[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.3.2)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -180,6 +179,7 @@ Patches: ginDoki19/patches-3.1.0.mpp
 AnyDesk-heval99: 9.1.0
 Patches: heval99/patches-3.6.0.mpp  
 AquaMail-heval99: 2.8.3
+Brave-Browser-heval99: 1.101.67
 CREX-heval99: 26.12.04
 CamScanner-heval99: 7.31.0.2612020000
 Eyecon-heval99: 4.2026.12.14.1611
@@ -284,12 +284,11 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                        
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.8.mpp    
+Patches: toidicakhia/patches-1.15.8.mpp      
 
 ### Built versions  
-Brave-Browser-heval99: 1.101.67
 NYT-Games-hyzor: 6.52.0
-Nova-Launcher-hyzor: 90700
+Nova-Launcher-hyzor: 90800
 Reddit-nullfieldloop: 2026.50.0
 Solid-Explorer-hyzor: 3.7.0b
 Trakt-hyzor: 3.32.0
