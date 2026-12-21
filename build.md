@@ -4,24 +4,18 @@
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: amfakh/patches-2.33.0.mpp  
-[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.33.0)
+Patches: ginDoki19/patches-3.1.1.mpp  
+[Changelog](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.1.1)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: byehi98/patches-1.58.0-dev.1.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.58.0-dev.1)
+Patches: MorpheApp/patches-2.7.0-dev.11.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.11)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: heval99/patches-3.6.0.mpp  
-[Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v3.6.0)
-
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hxreborn/patches-1.109.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0)
-
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: nullfieldloop/patches-1.4.1.mpp  
-[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.4.1)  
+Patches: toidicakhia/patches-1.16.0.mpp  
+[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.16.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -67,12 +61,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.6.0.mpp  
-Reddit-Morphe-Dev: 2026.51.0
-Patches: MorpheApp/patches-2.7.0-dev.9.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -89,6 +79,8 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
+GitHub-amfakh: 1.289.1
+Patches: amfakh/patches-2.33.0.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -114,6 +106,7 @@ Burrito-Bison-okish: 3.75
 Crash-of-Cars-okish: 1.9.37
 Crossy-Road-okish: 7.16.0
 Dan-The-Man-okish: 1.14.16
+Dead-Target-okish: 4.189.0
 Patches: byehi98/patches-1.58.0-dev.1.mpp  
 Dead-Trigger-okish: 2.3.5
 Document-Scanner-okish: 6.9.16
@@ -172,8 +165,6 @@ Patches: durgesh0505/patches-1.27.8.mpp
 Does-Not-Commute-durgesh0505: 1.5.5
 Letterboxd-ethanm6: 3.6.12
 Patches: ethanm6/patches-1.4.4.mpp  
-WPS-Office-ginDoki19: 26.11.2
-Patches: ginDoki19/patches-3.1.0.mpp  
 AnyDesk-heval99: 9.1.0
 Patches: heval99/patches-3.6.0.mpp  
 AquaMail-heval99: 2.8.3
@@ -182,6 +173,7 @@ CREX-heval99: 26.12.04
 CamScanner-heval99: 7.31.0.2612020000
 Eyecon-heval99: 4.2026.12.14.1611
 Firefox-heval99: 162.0.1
+GPS-Map-Camera-Editor-heval99: 1.0.35
 Truecaller-heval99: 26.49.9  
 Candy-Crush-Saga-hxreborn: 1.341.2.1
 Patches: hxreborn/patches-1.109.0.mpp  
@@ -189,6 +181,7 @@ Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
 KWGT-hxreborn: 3.82b621115
 MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
 ProtonVPN-hxreborn: 5.22.3.0
 Protonmail-hxreborn: 7.12.14
 Symfonium-hxreborn: 16.0.0
@@ -234,6 +227,8 @@ TradingView-mirbyte: 1.20.86.0.1002565
 Patches: mirbyte/patches-1.7.0.mpp  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
+Reddit-nullfieldloop: 2026.50.0  
+Patches: nullfieldloop/patches-1.4.1.mpp  
 Fing-pigfoot: 12.13.5
 Patches: pigfoot/patches-0.9.0.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
@@ -285,13 +280,11 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                                          
-1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.15.9.mpp    
+Patches: sushruth/patches-1.0.0.mpp                                                                                                                            
 
 ### Built versions  
-Dead-Target-okish: 4.189.0
-GPS-Map-Camera-Editor-heval99: 1.0.35
-GitHub-amfakh: 1.289.1
-Outlook-hxreborn: 5.2647.1
-Reddit-nullfieldloop: 2026.50.0  
+1111-toidicakhia: 6.38.12
+Reddit-Morphe-Dev: 2026.51.0
+WPS-Office-ginDoki19: 26.11.2
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe-Dev: 9.51.51  
