@@ -1,8 +1,12 @@
 
-**14 apps built.**
+**5 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: amfakh/patches-2.33.0.mpp  
+[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.33.0)
+
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 Patches: byehi98/patches-1.58.0-dev.1.mpp  
 [Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.58.0-dev.1)
@@ -16,21 +20,8 @@ Patches: hxreborn/patches-1.109.0.mpp
 [Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.109.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: toidicakhia/patches-1.15.9.mpp  
-[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.15.9)  
+Patches: nullfieldloop/patches-1.4.1.mpp  
+[Changelog](https://github.com/nullfieldloop/redditpatch/releases/tag/v1.4.1)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -98,8 +89,6 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
-GitHub-amfakh: 1.288.0
-Patches: amfakh/patches-2.32.3.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -194,6 +183,20 @@ CamScanner-heval99: 7.31.0.2612020000
 Eyecon-heval99: 4.2026.12.14.1611
 Firefox-heval99: 162.0.1
 Truecaller-heval99: 26.49.9  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Patches: hxreborn/patches-1.109.0.mpp  
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+ProtonVPN-hxreborn: 5.22.3.0
+Protonmail-hxreborn: 7.12.14
+Symfonium-hxreborn: 16.0.0
+TeraBox-hxreborn: 4.30.5
+TradingView-hxreborn: 1.20.87.2.1002610
+Walpy-Wallpapers-hxreborn: 3.1.7
+X-plore-File-Manager-hxreborn: 4.54.00
+ZArchiver-hxreborn: 1.0.10  
 NYT-Games-hyzor: 6.52.0
 Patches: hyzor/patches-1.22.6.mpp  
 Nova-Launcher-hyzor: 90800
@@ -231,8 +234,6 @@ TradingView-mirbyte: 1.20.86.0.1002565
 Patches: mirbyte/patches-1.7.0.mpp  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
-Reddit-nullfieldloop: 2026.50.0
-Patches: nullfieldloop/patches-1.3.2.mpp  
 Fing-pigfoot: 12.13.5
 Patches: pigfoot/patches-0.9.0.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
@@ -285,19 +286,12 @@ Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                          
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.15.9.mpp    
 
 ### Built versions  
-1111-toidicakhia: 6.38.12
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-KWGT-hxreborn: 3.82b621115
-MovieBox-hxreborn: 4.0.03.1020.03
-ProtonVPN-hxreborn: 5.22.3.0
-Protonmail-hxreborn: 7.12.14
-Symfonium-hxreborn: 16.0.0
-TeraBox-hxreborn: 4.30.5
-TradingView-hxreborn: 1.20.87.2.1002610
-Walpy-Wallpapers-hxreborn: 3.1.7
-X-plore-File-Manager-hxreborn: 4.54.00
-ZArchiver-hxreborn: 1.0.10  
+Dead-Target-okish: 4.189.0
+GPS-Map-Camera-Editor-heval99: 1.0.35
+GitHub-amfakh: 1.289.1
+Outlook-hxreborn: 5.2647.1
+Reddit-nullfieldloop: 2026.50.0  
