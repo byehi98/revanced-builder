@@ -1,33 +1,11 @@
 
-**13 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hyzor/patches-1.23.0.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.23.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: k4z3x0r/patches-1.160.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.160.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: legendsciber/patches-1.61.0.mpp  
-[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.61.1)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/patches-2.7.0-dev.12.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.12)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
+Patches: jasonwu1994/patches-5.1.1.mpp  
+[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -73,8 +51,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.6.0.mpp  
+Reddit-Morphe-Dev: 2026.51.0
+Patches: MorpheApp/patches-2.7.0-dev.12.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.51.51
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -204,14 +186,22 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
+NYT-Games-hyzor: 6.52.0
+Patches: hyzor/patches-1.23.0.mpp  
+Nova-Launcher-hyzor: 90800
+Solid-Explorer-hyzor: 3.7.2b
+Trakt-hyzor: 3.32.0
+nzb360-hyzor: 25.5  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
-Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
-Patches: jasonwu1994/patches-5.1.0.mpp  
 Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Maps-k4z3x0r: latest
+Patches: k4z3x0r/patches-1.160.0.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Spotify-k4z3x0r: 2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -219,6 +209,9 @@ Patches: kiraio-moe/patches-1.3.0.mpp
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
+Subway-Surfers-legendsciber: 3.73.0
+Patches: legendsciber/patches-1.61.0.mpp  
+Temple-Run-2-legendsciber: 1.136.0
 Advanced-Download-Manager-lokesh-sparrow: 14.0.43
 Patches: lokesh-sparrow/patches-3.10.1.mpp  
 Document-Scanner-lokesh-sparrow: 6.9.16
@@ -283,19 +276,7 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                            
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.0.mpp    
+Patches: toidicakhia/patches-1.16.0.mpp      
 
 ### Built versions  
-Google-Maps-k4z3x0r: latest
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-NYT-Games-hyzor: 6.52.0
-Nova-Launcher-hyzor: 90800
-Reddit-Morphe-Dev: 2026.51.0
-Solid-Explorer-hyzor: 3.7.2b
-Spotify-k4z3x0r: 2.8.2987
-Subway-Surfers-legendsciber: 3.73.0
-Temple-Run-2-legendsciber: 1.136.0
-Trakt-hyzor: 3.32.0
-YouTube-Morphe-Dev: 21.50.524
-YouTube-Music-Morphe-Dev: 9.51.51
-nzb360-hyzor: 25.5  
+Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
