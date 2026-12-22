@@ -1,22 +1,33 @@
 
-**7 apps built.**
+**15 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: bearinmindcat/patches-2.10.6.mpp  
-[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6)
+Patches: JoFSlash/patches-1.17.1.mpp  
+[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.17.1)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: JoFSlash/patches-1.17.0.mpp  
-[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.17.0)
+Patches: MorpheApp/patches-2.8.0-dev.1.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/patches-2.7.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: NotknownnA/patches-1.10.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.10.0)
 
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: RookieEnough/patches-1.6.7.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.7)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
@@ -59,23 +70,10 @@ Oddmar-MiguelNinja19: 0.111
 Plants-vs-Zombies-MiguelNinja19: 3.18.0
 The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
+Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.7.0.mpp  
-Reddit-Morphe-Dev: 2026.51.0
-Patches: MorpheApp/patches-2.7.0.mpp  
-YouTube-Morphe-Dev: 21.50.524
-YouTube-Music-Morphe-Dev: 9.51.51  
-Fing-NotknownnA: 12.13.6
-Patches: NotknownnA/patches-1.9.0.mpp  
-Adobe-Photoshop-Mix-RookieEnough: 2.6.3
-Patches: RookieEnough/patches-1.6.6.mpp  
-Cricbuzz-RookieEnough: 6.24.01
-Google-News-RookieEnough: 172.0.1024046478
-Google-Photos-RookieEnough: 7.92.0.977185651
-Icon-Pack-Studio-RookieEnough: 2.2
-Irplus-RookieEnough: 1.9.13
-Letterboxd-RookieEnough: 3.6.12
-Photomath-RookieEnough: 8.48.0
-SoundCloud-RookieEnough: 2026.11.20.release
+YouTube-Morphe: 21.35.448
+YouTube-Music-Morphe: 9.35.54  
 Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
@@ -87,6 +85,9 @@ Patches: arandomhooman/patches-1.54.0.mpp
 FolderSync-hoomans: 4.12.0
 Microsoft-SwiftKey-hoomans: 9.13.13.5
 Poweramp-hoomans: build-1025-bundle-play
+Google-Maps-bearinmindcat: 26.44.06.1006895251
+Patches: bearinmindcat/patches-2.10.6.mpp  
+Samsung-Keyboard-bearinmindcat: 5.9.40.75
 Reddit-bin0culars: 2026.47.0
 Patches: bin0culars/patches-1.26.0.mpp  
 Brave-Bufferk: 1.92.140
@@ -282,13 +283,21 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.1.mpp      
+Patches: toidicakhia/patches-1.16.1.mpp        
 
 ### Built versions  
-Google-Maps-bearinmindcat: 26.44.06.1006895251
+Adobe-Photoshop-Mix-RookieEnough: 2.6.3
+Cricbuzz-RookieEnough: 6.24.01
+Fing-NotknownnA: 12.13.6
+Google-News-RookieEnough: 172.0.1046319940
+Google-Photos-RookieEnough: 7.92.0.977185651
+Icon-Pack-Studio-RookieEnough: 2.2
+Irplus-RookieEnough: 1.9.13
+Letterboxd-RookieEnough: 3.6.12
+Photomath-RookieEnough: 8.48.0
 Quora-JoFSlash: 3.2.47
-Reddit-Morphe: 2026.40.0
-Samsung-Keyboard-bearinmindcat: 5.9.40.75
+Reddit-Morphe-Dev: 2026.51.0
+SoundCloud-RookieEnough: 2026.12.03.release
 Wikipedia-JoFSlash: 50622-r-2026-12-02
-YouTube-Morphe: 21.35.448
-YouTube-Music-Morphe: 9.35.54  
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe-Dev: 9.51.51  
