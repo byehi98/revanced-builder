@@ -1,11 +1,25 @@
 
-**1 apps built.**
+**6 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: jasonwu1994/patches-5.1.1.mpp  
-[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.1.1)  
+Patches: amfakh/patches-2.33.1.mpp  
+[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.33.1)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: darkbyteprojects/patches-1.5.0.mpp  
+[Changelog](https://github.com/darkbyteprojects/darkbyte-patches/releases/tag/v1.5.0)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: MorpheApp/patches-2.7.0-dev.14.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: toidicakhia/patches-1.16.1.mpp  
+[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.16.1)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -51,12 +65,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.6.0.mpp  
-Reddit-Morphe-Dev: 2026.51.0
-Patches: MorpheApp/patches-2.7.0-dev.12.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.51.51
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -73,8 +83,6 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
-GitHub-amfakh: 1.289.1
-Patches: amfakh/patches-2.33.0.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -148,8 +156,6 @@ Patches: cesbar/patches-1.14.1.mpp
 Solitaire-cesbar: 1.20.4
 Twitter-crimera: 12.19.1-release.0
 Patches: crimera/patches-3.12.0.mpp  
-Dainik-Bhaskar-darkbyteprojects: 17.3.0
-Patches: darkbyteprojects/patches-1.4.0.mpp  
 Brave-Beta-dh6k: latest
 Patches: dh6k/patches-1.10.0.mpp  
 Brave-Nightly-dh6k: 1.103.50
@@ -194,6 +200,8 @@ Trakt-hyzor: 3.32.0
 nzb360-hyzor: 25.5  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
+Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
+Patches: jasonwu1994/patches-5.1.1.mpp  
 Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
@@ -274,9 +282,12 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                                            
-1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.0.mpp      
+Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 
 ### Built versions  
-Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
+1111-toidicakhia: 6.38.12
+Dainik-Bhaskar-darkbyteprojects: 17.4.0
+GitHub-amfakh: 1.289.1
+Reddit-Morphe-Dev: 2026.51.0
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe-Dev: 9.51.51  
