@@ -261,11 +261,11 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `Trakt-IMXEren` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/trakt-imxeren-imxeren-v3.13.0-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22tv.trakt.trakt%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Trakt-IMXEren%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22trakt-imxeren-imxeren%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `jasonwu1994/Gboard-patches` · `patches-5.1.0.mpp`
+#### `jasonwu1994/Gboard-patches` · `patches-5.1.1.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `Gboard-jasonwu1994` ([APK](https://github.com/byehi98/revanced-builder/releases/download/543/gboard-jasonwu1994-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.google.android.inputmethod.latin%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Gboard-jasonwu1994%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22gboard-jasonwu1994-jasonwu1994%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `Gboard-jasonwu1994` ([APK](https://github.com/byehi98/revanced-builder/releases/download/588/gboard-jasonwu1994-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.google.android.inputmethod.latin%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Gboard-jasonwu1994%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22gboard-jasonwu1994-jasonwu1994%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `jkennethcarino/adobo` · `patches-2.0.1.mpp`
 
@@ -344,7 +344,7 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `TradingView-mirbyte` ([APK](https://github.com/byehi98/revanced-builder/releases/download/565/tradingview-mirbyte-mirbyte-v1.20.86.0.1002565-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.tradingview.tradingviewapp%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22TradingView-mirbyte%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22tradingview-mirbyte-mirbyte%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `MorpheApp/morphe-patches` · `patches-2.6.0.mpp`
+#### `MorpheApp/morphe-patches` · `patches-2.7.0-dev.12.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
