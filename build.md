@@ -1,25 +1,29 @@
 
-**6 apps built.**
+**12 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: amfakh/patches-2.33.1.mpp  
-[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.33.1)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: darkbyteprojects/patches-1.5.0.mpp  
-[Changelog](https://github.com/darkbyteprojects/darkbyte-patches/releases/tag/v1.5.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/patches-2.7.0-dev.14.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0-dev.14)
+Patches: Entree3k/patches-1.25.0.mpp  
+[Changelog](https://github.com/Entree3k/Morning-Entree-Patches/releases/tag/v1.25.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: toidicakhia/patches-1.16.1.mpp  
-[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.16.1)  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: MorpheApp/patches-2.7.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -39,16 +43,6 @@ Patches: BlazeFTL/FTL patches-1.43.7.6.mpp
 File-Manager-XFolder-FTL: 1.5.5.7
 RS-File-Manager-BlazeFTL: 2.3.2
 WIFI-WPS-WPA-TESTER-FTL: rc-5.164  
-Arm-Workout-Entree3k: 2.4.3
-Patches: Entree3k/patches-1.24.0.mpp  
-Does-Not-Commute-Entree3k: 1.5.5
-Home-Workout-Entree3k: 1.7.6
-Lose-Weight-App-for-Men-Entree3k: 2.4.37
-MacroDroid-Entree3k: 5.65.9
-NZB360-Entree3k: 24.1
-PinOut-Entree3k: 1.0.7
-Send-Files-To-TV-Entree3k: 1.4.22
-Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
 Quora-JoFSlash: 3.2.47
@@ -63,10 +57,6 @@ Oddmar-MiguelNinja19: 0.111
 Plants-vs-Zombies-MiguelNinja19: 3.18.0
 The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
-Reddit-Morphe: 2026.40.0
-Patches: MorpheApp/patches-2.6.0.mpp  
-YouTube-Morphe: 21.35.448
-YouTube-Music-Morphe: 9.35.54  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -83,6 +73,8 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
+GitHub-amfakh: 1.289.1
+Patches: amfakh/patches-2.33.1.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -156,6 +148,8 @@ Patches: cesbar/patches-1.14.1.mpp
 Solitaire-cesbar: 1.20.4
 Twitter-crimera: 12.19.1-release.0
 Patches: crimera/patches-3.12.0.mpp  
+Dainik-Bhaskar-darkbyteprojects: 17.4.0
+Patches: darkbyteprojects/patches-1.5.0.mpp  
 Brave-Beta-dh6k: latest
 Patches: dh6k/patches-1.10.0.mpp  
 Brave-Nightly-dh6k: 1.103.50
@@ -283,11 +277,19 @@ Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.16.1.mpp    
 
 ### Built versions  
-1111-toidicakhia: 6.38.12
-Dainik-Bhaskar-darkbyteprojects: 17.4.0
-GitHub-amfakh: 1.289.1
+Arm-Workout-Entree3k: 2.4.3
+Does-Not-Commute-Entree3k: 1.5.5
+Home-Workout-Entree3k: 1.7.6
+Lose-Weight-App-for-Men-Entree3k: 2.4.37
+MacroDroid-Entree3k: 5.65.9
+NZB360-Entree3k: 24.1
+PinOut-Entree3k: 1.0.7
 Reddit-Morphe-Dev: 2026.51.0
+Send-Files-To-TV-Entree3k: 1.4.22
+Six-Pack-in-30-Days-Entree3k: 1.4.8
 YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe-Dev: 9.51.51  
