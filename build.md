@@ -1,35 +1,15 @@
 
-**15 apps built.**
+**2 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: JoFSlash/patches-1.17.1.mpp  
-[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.17.1)
+Patches: amfakh/patches-2.34.0.mpp  
+[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.34.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/patches-2.8.0-dev.1.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.1)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: NotknownnA/patches-1.10.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.10.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: RookieEnough/patches-1.6.7.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.7)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
+Patches: NotknownnA/patches-1.12.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.12.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -61,6 +41,9 @@ Send-Files-To-TV-Entree3k: 1.4.22
 Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
+Quora-JoFSlash: 3.2.47
+Patches: JoFSlash/patches-1.17.1.mpp  
+Wikipedia-JoFSlash: 50622-r-2026-12-02
 Anger-of-Stick-5-MiguelNinja19: 1.1.94
 Patches: MiguelNinja19/patches-1.13.6.mpp  
 Climb-MiguelNinja19: latest
@@ -72,14 +55,26 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.7.0.mpp  
+Reddit-Morphe-Dev: 2026.51.0
+Patches: MorpheApp/patches-2.8.0-dev.1.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.51.51  
+Adobe-Photoshop-Mix-RookieEnough: 2.6.3
+Patches: RookieEnough/patches-1.6.7.mpp  
+Cricbuzz-RookieEnough: 6.24.01
+Google-News-RookieEnough: 172.0.1046319940
+Google-Photos-RookieEnough: 7.92.0.977185651
+Icon-Pack-Studio-RookieEnough: 2.2
+Irplus-RookieEnough: 1.9.13
+Letterboxd-RookieEnough: 3.6.12
+Photomath-RookieEnough: 8.48.0
+SoundCloud-RookieEnough: 2026.12.03.release
 Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
-GitHub-amfakh: 1.289.1
-Patches: amfakh/patches-2.33.1.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -283,21 +278,8 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.1.mpp        
+Patches: toidicakhia/patches-1.16.1.mpp          
 
 ### Built versions  
-Adobe-Photoshop-Mix-RookieEnough: 2.6.3
-Cricbuzz-RookieEnough: 6.24.01
-Fing-NotknownnA: 12.13.6
-Google-News-RookieEnough: 172.0.1046319940
-Google-Photos-RookieEnough: 7.92.0.977185651
-Icon-Pack-Studio-RookieEnough: 2.2
-Irplus-RookieEnough: 1.9.13
-Letterboxd-RookieEnough: 3.6.12
-Photomath-RookieEnough: 8.48.0
-Quora-JoFSlash: 3.2.47
-Reddit-Morphe-Dev: 2026.51.0
-SoundCloud-RookieEnough: 2026.12.03.release
-Wikipedia-JoFSlash: 50622-r-2026-12-02
-YouTube-Morphe-Dev: 21.50.524
-YouTube-Music-Morphe-Dev: 9.51.51  
+Fing-NotknownnA: 12.13.7
+GitHub-amfakh: 1.289.1  
