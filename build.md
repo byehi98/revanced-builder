@@ -1,27 +1,22 @@
 
-**12 apps built.**
+**7 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: Entree3k/patches-1.25.0.mpp  
-[Changelog](https://github.com/Entree3k/Morning-Entree-Patches/releases/tag/v1.25.0)
+Patches: bearinmindcat/patches-2.10.6.mpp  
+[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.6)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: JoFSlash/patches-1.17.0.mpp  
+[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.17.0)
+
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 Patches: MorpheApp/patches-2.7.0.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
 
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
@@ -43,11 +38,18 @@ Patches: BlazeFTL/FTL patches-1.43.7.6.mpp
 File-Manager-XFolder-FTL: 1.5.5.7
 RS-File-Manager-BlazeFTL: 2.3.2
 WIFI-WPS-WPA-TESTER-FTL: rc-5.164  
+Arm-Workout-Entree3k: 2.4.3
+Patches: Entree3k/patches-1.25.0.mpp  
+Does-Not-Commute-Entree3k: 1.5.5
+Home-Workout-Entree3k: 1.7.6
+Lose-Weight-App-for-Men-Entree3k: 2.4.37
+MacroDroid-Entree3k: 5.65.9
+NZB360-Entree3k: 24.1
+PinOut-Entree3k: 1.0.7
+Send-Files-To-TV-Entree3k: 1.4.22
+Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
-Quora-JoFSlash: 3.2.47
-Patches: JoFSlash/patches-1.15.0.mpp  
-Wikipedia-JoFSlash: 50622-r-2026-12-02  
 Anger-of-Stick-5-MiguelNinja19: 1.1.94
 Patches: MiguelNinja19/patches-1.13.6.mpp  
 Climb-MiguelNinja19: latest
@@ -57,6 +59,11 @@ Oddmar-MiguelNinja19: 0.111
 Plants-vs-Zombies-MiguelNinja19: 3.18.0
 The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
+Patches: MorpheApp/patches-2.7.0.mpp  
+Reddit-Morphe-Dev: 2026.51.0
+Patches: MorpheApp/patches-2.7.0.mpp  
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.6
 Patches: NotknownnA/patches-1.9.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -80,9 +87,6 @@ Patches: arandomhooman/patches-1.54.0.mpp
 FolderSync-hoomans: 4.12.0
 Microsoft-SwiftKey-hoomans: 9.13.13.5
 Poweramp-hoomans: build-1025-bundle-play
-Google-Maps-bearinmindcat: 26.44.06.1006895251
-Patches: bearinmindcat/patches-2.10.5.mpp  
-Samsung-Keyboard-bearinmindcat: 5.9.40.75
 Reddit-bin0culars: 2026.47.0
 Patches: bin0culars/patches-1.26.0.mpp  
 Brave-Bufferk: 1.92.140
@@ -278,18 +282,13 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.1.mpp    
+Patches: toidicakhia/patches-1.16.1.mpp      
 
 ### Built versions  
-Arm-Workout-Entree3k: 2.4.3
-Does-Not-Commute-Entree3k: 1.5.5
-Home-Workout-Entree3k: 1.7.6
-Lose-Weight-App-for-Men-Entree3k: 2.4.37
-MacroDroid-Entree3k: 5.65.9
-NZB360-Entree3k: 24.1
-PinOut-Entree3k: 1.0.7
-Reddit-Morphe-Dev: 2026.51.0
-Send-Files-To-TV-Entree3k: 1.4.22
-Six-Pack-in-30-Days-Entree3k: 1.4.8
-YouTube-Morphe-Dev: 21.50.524
-YouTube-Music-Morphe-Dev: 9.51.51  
+Google-Maps-bearinmindcat: 26.44.06.1006895251
+Quora-JoFSlash: 3.2.47
+Reddit-Morphe: 2026.40.0
+Samsung-Keyboard-bearinmindcat: 5.9.40.75
+Wikipedia-JoFSlash: 50622-r-2026-12-02
+YouTube-Morphe: 21.35.448
+YouTube-Music-Morphe: 9.35.54  
