@@ -1,14 +1,12 @@
 
-**5 apps built.**
+**3 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hyzor/patches-1.24.1.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.24.1)
+Patches: MorpheApp/patches-2.8.0-dev.3.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3)
 
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
@@ -56,12 +54,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.7.0.mpp  
-Reddit-Morphe-Dev: 2026.51.0
-Patches: MorpheApp/patches-2.8.0-dev.2.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.13.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -190,6 +184,12 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
+NYT-Games-hyzor: 6.53.0
+Patches: hyzor/patches-1.24.1.mpp  
+Nova-Launcher-hyzor: 90800
+Solid-Explorer-hyzor: 3.7.2b
+Trakt-hyzor: 3.34.1
+nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
@@ -276,11 +276,9 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.1.mpp                    
+Patches: toidicakhia/patches-1.16.1.mpp                      
 
 ### Built versions  
-NYT-Games-hyzor: 6.53.0
-Nova-Launcher-hyzor: 90800
-Solid-Explorer-hyzor: 3.7.2b
-Trakt-hyzor: 3.34.1
-nzb360-hyzor: 25.5.1  
+Reddit-Morphe-Dev: 2026.51.0
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe-Dev: 9.51.51  
