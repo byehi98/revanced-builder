@@ -1,28 +1,20 @@
 
-**13 apps built.**
+**5 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: k4z3x0r/patches-1.162.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.162.0)
+Patches: darkbyteprojects/patches-1.6.0.mpp  
+[Changelog](https://github.com/darkbyteprojects/darkbyte-patches/releases/tag/v1.6.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: NotknownnA/patches-1.13.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.13.0)
+Patches: jkennethcarino/patches-2.1.0-dev.1.mpp  
+[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.1.0-dev.1)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: RookieEnough/patches-1.7.0.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.7.0)
+Patches: MorpheApp/patches-2.8.0-dev.2.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2)
 
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
@@ -70,12 +62,20 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.7.0.mpp  
-Reddit-Morphe-Dev: 2026.51.0
-Patches: MorpheApp/patches-2.8.0-dev.1.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.51.51  
+Fing-NotknownnA: 12.13.7
+Patches: NotknownnA/patches-1.13.0.mpp  
+Adobe-Photoshop-Mix-RookieEnough: 2.6.3
+Patches: RookieEnough/patches-1.7.0.mpp  
+Cricbuzz-RookieEnough: 6.24.01
+Google-News-RookieEnough: 172.0.1046319940
+Google-Photos-RookieEnough: 8.2.1.1030128190
+Icon-Pack-Studio-RookieEnough: 2.2
+Irplus-RookieEnough: 1.9.13
+Letterboxd-RookieEnough: 3.6.12
+Photomath-RookieEnough: 8.48.0
+SoundCloud-RookieEnough: 2026.12.03.release
 Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
@@ -155,8 +155,6 @@ Patches: cesbar/patches-1.14.1.mpp
 Solitaire-cesbar: 1.20.4
 Twitter-crimera: 12.19.1-release.0
 Patches: crimera/patches-3.12.0.mpp  
-Dainik-Bhaskar-darkbyteprojects: 17.4.0
-Patches: darkbyteprojects/patches-1.5.0.mpp  
 Brave-Beta-dh6k: latest
 Patches: dh6k/patches-1.10.0.mpp  
 Brave-Nightly-dh6k: 1.103.50
@@ -202,10 +200,12 @@ Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
 Patches: jasonwu1994/patches-5.1.1.mpp  
-Reddit-Adobo: 2026.47.0
-Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Maps-k4z3x0r: 49.01.1032234246
+Patches: k4z3x0r/patches-1.162.0.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Spotify-k4z3x0r: 2.8.2987  
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -280,19 +280,11 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.1.mpp                
+Patches: toidicakhia/patches-1.16.1.mpp                  
 
 ### Built versions  
-Adobe-Photoshop-Mix-RookieEnough: 2.6.3
-Cricbuzz-RookieEnough: 6.24.01
-Fing-NotknownnA: 12.13.7
-Google-Maps-k4z3x0r: 49.01.1032234246
-Google-News-RookieEnough: 172.0.1046319940
-Google-Photos-RookieEnough: 8.2.1.1030128190
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Icon-Pack-Studio-RookieEnough: 2.2
-Irplus-RookieEnough: 1.9.13
-Letterboxd-RookieEnough: 3.6.12
-Photomath-RookieEnough: 8.48.0
-SoundCloud-RookieEnough: 2026.12.03.release
-Spotify-k4z3x0r: 2.8.2987  
+Dainik-Bhaskar-darkbyteprojects: 17.4.0
+Reddit-Adobo: 2026.51.0
+Reddit-Morphe-Dev: 2026.51.0
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe-Dev: 9.51.51  
