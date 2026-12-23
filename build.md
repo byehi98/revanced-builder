@@ -1,15 +1,30 @@
 
-**2 apps built.**
+**13 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: ginDoki19/patches-3.2.0.mpp  
-[Changelog](https://github.com/ginDoki19/GinArena-patch/releases/tag/v3.2.0)
+Patches: k4z3x0r/patches-1.162.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.162.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hxreborn/patches-1.110.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.110.0)  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: NotknownnA/patches-1.13.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.13.0)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: RookieEnough/patches-1.7.0.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.7.0)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -61,18 +76,6 @@ YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
 YouTube-Music-Morphe-Dev: 9.51.51  
-Fing-NotknownnA: 12.13.7
-Patches: NotknownnA/patches-1.12.0.mpp  
-Adobe-Photoshop-Mix-RookieEnough: 2.6.3
-Patches: RookieEnough/patches-1.6.7.mpp  
-Cricbuzz-RookieEnough: 6.24.01
-Google-News-RookieEnough: 172.0.1046319940
-Google-Photos-RookieEnough: 7.92.0.977185651
-Icon-Pack-Studio-RookieEnough: 2.2
-Irplus-RookieEnough: 1.9.13
-Letterboxd-RookieEnough: 3.6.12
-Photomath-RookieEnough: 8.48.0
-SoundCloud-RookieEnough: 2026.12.03.release
 Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
@@ -163,6 +166,7 @@ Patches: durgesh0505/patches-1.27.8.mpp
 Does-Not-Commute-durgesh0505: 1.5.5
 Letterboxd-ethanm6: 3.6.12
 Patches: ethanm6/patches-1.4.4.mpp  
+WPS-Office-ginDoki19: 26.12.1  
 AnyDesk-heval99: 9.1.0
 Patches: heval99/patches-3.6.0.mpp  
 AquaMail-heval99: 2.8.3
@@ -179,6 +183,7 @@ Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
 KWGT-hxreborn: 3.82b621115
 MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
 ProtonVPN-hxreborn: 5.22.38.0
 Protonmail-hxreborn: 7.12.14
 Symfonium-hxreborn: 16.0.0
@@ -201,10 +206,6 @@ Reddit-Adobo: 2026.47.0
 Patches: jkennethcarino/patches-2.0.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Maps-k4z3x0r: latest
-Patches: k4z3x0r/patches-1.160.0.mpp  
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Spotify-k4z3x0r: 2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -279,8 +280,19 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.1.mpp              
+Patches: toidicakhia/patches-1.16.1.mpp                
 
 ### Built versions  
-Outlook-hxreborn: 5.2647.1
-WPS-Office-ginDoki19: 26.12.1  
+Adobe-Photoshop-Mix-RookieEnough: 2.6.3
+Cricbuzz-RookieEnough: 6.24.01
+Fing-NotknownnA: 12.13.7
+Google-Maps-k4z3x0r: 49.01.1032234246
+Google-News-RookieEnough: 172.0.1046319940
+Google-Photos-RookieEnough: 8.2.1.1030128190
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Icon-Pack-Studio-RookieEnough: 2.2
+Irplus-RookieEnough: 1.9.13
+Letterboxd-RookieEnough: 3.6.12
+Photomath-RookieEnough: 8.48.0
+SoundCloud-RookieEnough: 2026.12.03.release
+Spotify-k4z3x0r: 2.8.2987  
