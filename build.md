@@ -1,15 +1,11 @@
 
-**13 apps built.**
+**8 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: amfakh/patches-2.35.1.mpp  
-[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.35.1)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: byehi98/patches-1.58.0-dev.5.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.58.0-dev.5)
+Patches: byehi98/patches-1.58.0-dev.6.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.58.0-dev.6)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
@@ -18,18 +14,8 @@ CLI: MorpheApp/morphe-desktop-2.8.0-all.jar
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: crimera/patches-3.13.0.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/patches-2.8.0-dev.4.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.4)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: toidicakhia/patches-1.16.2.mpp  
-[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.16.2)  
+Patches: jkennethcarino/patches-2.1.0-dev.2.mpp  
+[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.1.0-dev.2)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -75,8 +61,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.7.0.mpp  
+Reddit-Morphe-Dev: 2026.51.0
+Patches: MorpheApp/patches-2.8.0-dev.4.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.13.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -93,6 +83,8 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
+GitHub-amfakh: 1.289.1
+Patches: amfakh/patches-2.35.1.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -156,6 +148,8 @@ Truecloud-okish: 4.6.5.13
 Minesweeper-cesbar: 1.21.3
 Patches: cesbar/patches-1.14.1.mpp  
 Solitaire-cesbar: 1.20.4
+Twitter-crimera: 12.19.1-release.0
+Patches: crimera/patches-3.13.0.mpp  
 Dainik-Bhaskar-darkbyteprojects: 17.4.0
 Patches: darkbyteprojects/patches-1.6.0.mpp  
 Brave-Beta-dh6k: latest
@@ -203,8 +197,6 @@ Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
 Patches: jasonwu1994/patches-5.1.1.mpp  
-Reddit-Adobo: 2026.51.0
-Patches: jkennethcarino/patches-2.1.0-dev.1.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
 Google-Maps-k4z3x0r: 49.01.1032234246
@@ -284,18 +276,15 @@ Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                
+1111-toidicakhia: 6.38.12
+Patches: toidicakhia/patches-1.16.2.mpp    
 
 ### Built versions  
-1111-toidicakhia: 6.38.12
 Dead-Target-okish: 4.189.0
 Freejobalert-okish: 1.0.0
-GitHub-amfakh: 1.289.1
 Lemmings-Puzzle-Survival-okish: 9.6.2
 Plants-vs-Zombies-Free-okish: 3.19.0
-Reddit-Morphe-Dev: 2026.51.0
+Reddit-Adobo: 2026.51.0
 Smashit-okish: 1.5.15
-Twitter-crimera: 12.19.1-release.0
 Vector-okish: 3.2.0
-Vita-Mahjong-okish: 3.52.0
-YouTube-Morphe-Dev: 21.50.524
-YouTube-Music-Morphe-Dev: 9.51.51  
+Vita-Mahjong-okish: 3.52.0  
