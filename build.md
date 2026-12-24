@@ -1,11 +1,23 @@
 
-**1 apps built.**
+**7 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: mirbyte/patches-1.8.0.mpp  
-[Changelog](https://github.com/mirbyte/morphe-patches/releases/tag/v1.8.0)  
+Patches: amfakh/patches-2.35.0.mpp  
+[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.35.0)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: hyzor/patches-1.25.0.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.0)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: mvaishak/patches-3.2.0.mpp  
+[Changelog](https://github.com/mvaishak/letterboxd-morphe-patches/releases/tag/v3.2.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -73,8 +85,6 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
-GitHub-amfakh: 1.289.1  
-Patches: amfakh/patches-2.34.0.mpp  
 Advanced-Download-Manager-hoomans: 14.0.39
 Patches: arandomhooman/patches-1.54.0.mpp  
 FolderSync-hoomans: 4.12.0
@@ -185,12 +195,6 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
-NYT-Games-hyzor: 6.53.0
-Patches: hyzor/patches-1.24.1.mpp  
-Nova-Launcher-hyzor: 90800
-Solid-Explorer-hyzor: 3.7.2b
-Trakt-hyzor: 3.34.1
-nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
@@ -218,8 +222,8 @@ Patches: lokesh-sparrow/patches-3.10.1.mpp
 Document-Scanner-lokesh-sparrow: 6.9.16
 MX-Player-Pro-lokesh-sparrow: 1.93.4
 Truecaller-lokesh-sparrow: 26.47.6
-Letterboxd-mvaishak: 3.6.9
-Patches: mvaishak/patches-3.1.1.mpp  
+TradingView-mirbyte: 1.20.86.0.1002565  
+Patches: mirbyte/patches-1.8.0.mpp  
 Reddit-nullfieldloop: 2026.50.0  
 Patches: nullfieldloop/patches-1.4.1.mpp  
 Fing-pigfoot: 12.13.5
@@ -275,7 +279,13 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.1.mpp                        
+Patches: toidicakhia/patches-1.16.1.mpp                          
 
 ### Built versions  
-TradingView-mirbyte: 1.20.86.0.1002565  
+GitHub-amfakh: 1.289.1
+Letterboxd-mvaishak: 3.6.15
+NYT-Games-hyzor: 6.53.0
+Nova-Launcher-hyzor: 90800
+Solid-Explorer-hyzor: 3.7.2b
+Trakt-hyzor: 3.34.1
+nzb360-hyzor: 25.5.1  
