@@ -1,14 +1,11 @@
 
-**3 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/patches-2.8.0-dev.3.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.3)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
+Patches: mirbyte/patches-1.8.0.mpp  
+[Changelog](https://github.com/mirbyte/morphe-patches/releases/tag/v1.8.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -54,8 +51,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.7.0.mpp  
+Reddit-Morphe-Dev: 2026.51.0
+Patches: MorpheApp/patches-2.8.0-dev.3.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.13.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -217,8 +218,6 @@ Patches: lokesh-sparrow/patches-3.10.1.mpp
 Document-Scanner-lokesh-sparrow: 6.9.16
 MX-Player-Pro-lokesh-sparrow: 1.93.4
 Truecaller-lokesh-sparrow: 26.47.6
-TradingView-mirbyte: 1.20.86.0.1002565  
-Patches: mirbyte/patches-1.7.0.mpp  
 Letterboxd-mvaishak: 3.6.9
 Patches: mvaishak/patches-3.1.1.mpp  
 Reddit-nullfieldloop: 2026.50.0  
@@ -276,9 +275,7 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                              
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.1.mpp                      
+Patches: toidicakhia/patches-1.16.1.mpp                        
 
 ### Built versions  
-Reddit-Morphe-Dev: 2026.51.0
-YouTube-Morphe-Dev: 21.50.524
-YouTube-Music-Morphe-Dev: 9.51.51  
+TradingView-mirbyte: 1.20.86.0.1002565  
