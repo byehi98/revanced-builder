@@ -1,22 +1,25 @@
 
-**8 apps built.**
+**11 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: byehi98/patches-1.58.0.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.58.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: k4z3x0r/patches-1.163.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.163.0)
+Patches: arandomhooman/patches-1.56.0.mpp  
+[Changelog](https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: lokesh-sparrow/patches-3.11.0.mpp  
-[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0)
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: bearinmindcat/patches-2.10.7.mpp  
+[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7)
 
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: hyzor/patches-1.25.1.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
@@ -89,14 +92,6 @@ Telegram-Hush: 13.4.6
 Patches: SysAdminDoc/patches-0.0.29.mpp  
 GitHub-amfakh: 1.289.1
 Patches: amfakh/patches-2.35.1.mpp  
-Advanced-Download-Manager-hoomans: 14.0.39
-Patches: arandomhooman/patches-1.54.0.mpp  
-FolderSync-hoomans: 4.12.0
-Microsoft-SwiftKey-hoomans: 9.13.13.5
-Poweramp-hoomans: build-1025-bundle-play
-Google-Maps-bearinmindcat: 26.44.06.1006895251
-Patches: bearinmindcat/patches-2.10.6.mpp  
-Samsung-Keyboard-bearinmindcat: 5.9.40.75
 Reddit-bin0culars: 2026.47.0
 Patches: bin0culars/patches-1.26.0.mpp  
 Brave-Bufferk: 1.92.140
@@ -106,6 +101,7 @@ Truecaller-bufferk: 26.10.6
 20-Minutes-Till-Dawn-okish: 8.7
 Patches: byehi98/patches-1.58.0.mpp  
 Adda247-okish: 12.8.7
+Aliens-Drive-Me-Crazy-okish: 3.2.11
 Alto-Adventure-okish: 1.8.34
 Alto-Odyssey-okish: 1.0.45
 Big-Hunter-okish: 3.1.2
@@ -198,12 +194,6 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
-NYT-Games-hyzor: 6.53.0
-Patches: hyzor/patches-1.25.0.mpp  
-Nova-Launcher-hyzor: 90800
-Solid-Explorer-hyzor: 3.7.2b
-Trakt-hyzor: 3.34.1
-nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
@@ -212,6 +202,10 @@ Reddit-Adobo: 2026.51.0
 Patches: jkennethcarino/patches-2.1.0-dev.2.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Maps-k4z3x0r: 49.01.1032234246
+Patches: k4z3x0r/patches-1.163.0.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Spotify-k4z3x0r: 2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
 Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
@@ -222,6 +216,11 @@ iLovePDF-lain: 4.0.1
 Subway-Surfers-legendsciber: 3.73.1
 Patches: legendsciber/patches-1.62.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
+Advanced-Download-Manager-lokesh-sparrow: 14.0.45
+Patches: lokesh-sparrow/patches-3.11.0.mpp  
+Document-Scanner-lokesh-sparrow: 6.9.16
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+Truecaller-lokesh-sparrow: 26.49.9  
 TradingView-mirbyte: 1.20.86.0.1002565  
 Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
@@ -281,14 +280,17 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.2.mpp        
+Patches: toidicakhia/patches-1.16.2.mpp          
 
 ### Built versions  
-Advanced-Download-Manager-lokesh-sparrow: 14.0.45
-Aliens-Drive-Me-Crazy-okish: 3.2.11
-Document-Scanner-lokesh-sparrow: 6.9.16
-Google-Maps-k4z3x0r: 49.01.1032234246
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Spotify-k4z3x0r: 2.8.2987
-Truecaller-lokesh-sparrow: 26.49.9  
+Advanced-Download-Manager-hoomans: 14.0.39
+FolderSync-hoomans: 4.12.0
+Google-Maps-bearinmindcat: 26.44.06.1006895251
+Microsoft-SwiftKey-hoomans: 9.13.13.5
+NYT-Games-hyzor: 6.53.0
+Nova-Launcher-hyzor: 90800
+Poweramp-hoomans: build-1025-bundle-play
+Samsung-Keyboard-bearinmindcat: 5.9.40.75
+Solid-Explorer-hyzor: 3.7.2b
+Trakt-hyzor: 3.34.1
+nzb360-hyzor: 25.5.1  
