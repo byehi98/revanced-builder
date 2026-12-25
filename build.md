@@ -1,29 +1,15 @@
 
-**15 apps built.**
+**2 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/patches-2.8.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)
+Patches: jkennethcarino/patches-2.1.0-dev.3.mpp  
+[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.1.0-dev.3)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: RookieEnough/patches-1.8.0.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.8.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
+Patches: NotknownnA/patches-1.14.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.14.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -67,8 +53,24 @@ Oddmar-MiguelNinja19: 0.111
 Plants-vs-Zombies-MiguelNinja19: 3.18.0
 The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
-Fing-NotknownnA: 12.13.7
-Patches: NotknownnA/patches-1.13.0.mpp  
+Reddit-Morphe: 2026.40.0
+Patches: MorpheApp/patches-2.8.0.mpp  
+Reddit-Morphe-Dev: 2026.51.0
+Patches: MorpheApp/patches-2.8.0.mpp  
+YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.51.51
+Adobe-Photoshop-Mix-RookieEnough: 2.6.3
+Patches: RookieEnough/patches-1.8.0.mpp  
+Cricbuzz-RookieEnough: 6.24.01
+Google-News-RookieEnough: 172.0.1046319940
+Google-Photos-RookieEnough: 8.2.1.1030128190
+Icon-Pack-Studio-RookieEnough: 2.2
+Irplus-RookieEnough: 1.9.13
+Letterboxd-RookieEnough: 3.6.12
+Photomath-RookieEnough: 8.48.0
+SoundCloud-RookieEnough: 2026.12.03.release
 Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
@@ -195,8 +197,6 @@ Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
 Patches: jasonwu1994/patches-5.1.1.mpp  
-Reddit-Adobo: 2026.51.0
-Patches: jkennethcarino/patches-2.1.0-dev.2.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
 Google-Maps-k4z3x0r: 49.01.1032234246
@@ -278,21 +278,8 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                  
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.3.mpp    
+Patches: toidicakhia/patches-1.16.3.mpp      
 
 ### Built versions  
-Adobe-Photoshop-Mix-RookieEnough: 2.6.3
-Cricbuzz-RookieEnough: 6.24.01
-Google-News-RookieEnough: 172.0.1046319940
-Google-Photos-RookieEnough: 8.2.1.1030128190
-Icon-Pack-Studio-RookieEnough: 2.2
-Irplus-RookieEnough: 1.9.13
-Letterboxd-RookieEnough: 3.6.12
-Photomath-RookieEnough: 8.48.0
-Reddit-Morphe-Dev: 2026.51.0
-Reddit-Morphe: 2026.40.0
-SoundCloud-RookieEnough: 2026.12.03.release
-YouTube-Morphe-Dev: 21.50.524
-YouTube-Morphe: 21.35.448
-YouTube-Music-Morphe-Dev: 9.51.51
-YouTube-Music-Morphe: 9.35.54  
+Fing-NotknownnA: 12.13.7
+Reddit-Adobo: 2026.51.0  
