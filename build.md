@@ -1,49 +1,78 @@
 
-**11 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: arandomhooman/patches-1.56.0.mpp  
-[Changelog](https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: bearinmindcat/patches-2.10.7.mpp  
-[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.7)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hyzor/patches-1.25.1.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.25.1)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
+Patches: lokesh-sparrow/patches-3.11.0.mpp  
+[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0)  
 
 Skipped:  
-MacroDroid-AJcubes: 6.3.6
+Patches: arandomhooman/patches-1.56.0.mpp  
+Patches: bearinmindcat/patches-2.10.7.mpp  
+Patches: hyzor/patches-1.25.1.mpp  
 Patches: AJcubes/patches-1.36.0.mpp  
-Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
-Telegram-Aunali321: 13.4.2
 Patches: Aunali321/patches-2.0.0.rvp  
+Patches: BholeyKaBhakt/patches-2.18.1.mpp  
+Patches: BholeyKaBhakt/patches-2.18.1.mpp  
+Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
+Patches: Entree3k/patches-1.25.0.mpp  
+Patches: IMXEren/patches-1.4.1.mpp  
+Patches: JoFSlash/patches-1.17.1.mpp  
+Patches: MiguelNinja19/patches-1.13.6.mpp  
+Patches: MorpheApp/patches-2.7.0.mpp  
+Patches: MorpheApp/patches-2.8.0-dev.5.mpp  
+Patches: NotknownnA/patches-1.13.0.mpp  
+Patches: RookieEnough/patches-1.7.0.mpp  
+Patches: SysAdminDoc/patches-0.0.17.mpp  
+Patches: SysAdminDoc/patches-0.0.29.mpp  
+Patches: amfakh/patches-2.35.1.mpp  
+Patches: bin0culars/patches-1.26.0.mpp  
+Patches: bufferk/patches-1.8.1.mpp  
+Patches: byehi98/patches-1.58.0.mpp  
+Patches: byehi98/patches-1.58.0.mpp  
+Patches: cesbar/patches-1.14.1.mpp  
+Patches: crimera/patches-3.13.0.mpp  
+Patches: darkbyteprojects/patches-1.6.0.mpp  
+Patches: dh6k/patches-1.10.0.mpp  
+Patches: durgesh0505/patches-1.27.8.mpp  
+Patches: ethanm6/patches-1.4.4.mpp  
+Patches: heval99/patches-3.6.0.mpp  
+Patches: hxreborn/patches-1.110.0.mpp  
+Patches: ihatenodejs/patches-1.10.0.mpp  
+Patches: jasonwu1994/patches-5.1.1.mpp  
+Patches: jkennethcarino/patches-2.1.0-dev.2.mpp  
+Patches: jzl1/patches-1.6.0.mpp  
+Patches: k4z3x0r/patches-1.163.0.mpp  
+Patches: kasimeka/patches-1.3.1.mpp  
+Patches: kiraio-moe/patches-1.3.0.mpp  
+Patches: legendsciber/patches-1.62.0.mpp  
+Patches: lokesh-sparrow/patches-3.11.0.mpp  
+Patches: mirbyte/patches-1.8.0.mpp  
+Patches: mvaishak/patches-3.2.0.mpp  
+Patches: nullfieldloop/patches-1.4.1.mpp  
+Patches: pigfoot/patches-0.9.0.mpp  
+Patches: prathxmOp/patches-1.22.0.mpp  
+Patches: rimixyz/patches-1.15.0.mpp  
+Patches: rushiforai/patches-1.24.0.mpp  
+Patches: rushiranpise/patches-1.24.0.mpp  
+Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp  
+Patches: spicetify/patches-1.4.0.mpp  
+Patches: sushruth/patches-1.0.0.mpp                                                                                                                                
+Patches: toidicakhia/patches-1.16.2.mpp          
+MacroDroid-AJcubes: 6.3.6
+Opera-GX-Kaneki: 3.3.18
+Telegram-Aunali321: 13.4.2
 Automate-xtra: 1.54.0-play
-Patches: BholeyKaBhakt/patches-2.18.1.mpp  
 Backdrops-xtra: 6.6.2
-Patches: BholeyKaBhakt/patches-2.18.1.mpp  
 Solid-Explorer-xtra: 3.6.7
 Speedtest-xtra: 7.1.6
 All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
-Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
 File-Manager-XFolder-FTL: 1.5.5.7
 RS-File-Manager-BlazeFTL: 2.3.2
 WIFI-WPS-WPA-TESTER-FTL: rc-5.164  
 Arm-Workout-Entree3k: 2.4.3
-Patches: Entree3k/patches-1.25.0.mpp  
 Does-Not-Commute-Entree3k: 1.5.5
 Home-Workout-Entree3k: 1.7.6
 Lose-Weight-App-for-Men-Entree3k: 2.4.37
@@ -53,12 +82,9 @@ PinOut-Entree3k: 1.0.7
 Send-Files-To-TV-Entree3k: 1.4.22
 Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
-Patches: IMXEren/patches-1.4.1.mpp  
 Quora-JoFSlash: 3.2.47
-Patches: JoFSlash/patches-1.17.1.mpp  
 Wikipedia-JoFSlash: 50622-r-2026-12-02
 Anger-of-Stick-5-MiguelNinja19: 1.1.94
-Patches: MiguelNinja19/patches-1.13.6.mpp  
 Climb-MiguelNinja19: latest
 CubeX-Solver-MiguelNinja19: 4.1.2
 Hunter-Assassin-MiguelNinja19: latest
@@ -67,17 +93,13 @@ Plants-vs-Zombies-MiguelNinja19: 3.18.0
 The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
-Patches: MorpheApp/patches-2.7.0.mpp  
 Reddit-Morphe-Dev: 2026.51.0
-Patches: MorpheApp/patches-2.8.0-dev.5.mpp  
 YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
 YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7
-Patches: NotknownnA/patches-1.13.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
-Patches: RookieEnough/patches-1.7.0.mpp  
 Cricbuzz-RookieEnough: 6.24.01
 Google-News-RookieEnough: 172.0.1046319940
 Google-Photos-RookieEnough: 8.2.1.1030128190
@@ -87,19 +109,19 @@ Letterboxd-RookieEnough: 3.6.12
 Photomath-RookieEnough: 8.48.0
 SoundCloud-RookieEnough: 2026.12.03.release
 Pinterest-SysAdminDoc: 14.47.0
-Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
-Patches: SysAdminDoc/patches-0.0.29.mpp  
 GitHub-amfakh: 1.289.1
-Patches: amfakh/patches-2.35.1.mpp  
+Advanced-Download-Manager-hoomans: 14.0.39
+FolderSync-hoomans: 4.12.0
+Microsoft-SwiftKey-hoomans: 9.13.13.5
+Poweramp-hoomans: build-1025-bundle-play
+Google-Maps-bearinmindcat: 26.44.06.1006895251
+Samsung-Keyboard-bearinmindcat: 5.9.40.75
 Reddit-bin0culars: 2026.47.0
-Patches: bin0culars/patches-1.26.0.mpp  
 Brave-Bufferk: 1.92.140
-Patches: bufferk/patches-1.8.1.mpp  
 Medium-bufferk: 4.5.1784910928
 Truecaller-bufferk: 26.10.6
 20-Minutes-Till-Dawn-okish: 8.7
-Patches: byehi98/patches-1.58.0.mpp  
 Adda247-okish: 12.8.7
 Aliens-Drive-Me-Crazy-okish: 3.2.11
 Alto-Adventure-okish: 1.8.34
@@ -110,7 +132,6 @@ Crash-of-Cars-okish: 1.9.37
 Crossy-Road-okish: 7.16.0
 Dan-The-Man-okish: 1.14.16
 Dead-Target-okish: 4.189.0
-Patches: byehi98/patches-1.58.0.mpp  
 Dead-Trigger-okish: 2.3.5
 Document-Scanner-okish: 6.9.16
 Doodle-Jump-okish: 3.11.40
@@ -153,24 +174,17 @@ Truecloud-okish: 4.6.5.13
 Vector-okish: 3.2.0
 Vita-Mahjong-okish: 3.52.0
 Minesweeper-cesbar: 1.21.3
-Patches: cesbar/patches-1.14.1.mpp  
 Solitaire-cesbar: 1.20.4
 Twitter-crimera: 12.19.1-release.0
-Patches: crimera/patches-3.13.0.mpp  
 Dainik-Bhaskar-darkbyteprojects: 17.4.0
-Patches: darkbyteprojects/patches-1.6.0.mpp  
 Brave-Beta-dh6k: latest
-Patches: dh6k/patches-1.10.0.mpp  
 Brave-Nightly-dh6k: 1.103.50
 Brave-dh6k: latest  
 Arrow-Puzzle-durgesh0505: 1.7.0
-Patches: durgesh0505/patches-1.27.8.mpp  
 Does-Not-Commute-durgesh0505: 1.5.5
 Letterboxd-ethanm6: 3.6.12
-Patches: ethanm6/patches-1.4.4.mpp  
 WPS-Office-ginDoki19: 26.12.1  
 AnyDesk-heval99: 9.1.0
-Patches: heval99/patches-3.6.0.mpp  
 AquaMail-heval99: 2.8.3
 Brave-Browser-heval99: 1.101.67
 CREX-heval99: 26.12.04
@@ -180,7 +194,6 @@ Firefox-heval99: 162.0.1
 GPS-Map-Camera-Editor-heval99: 1.0.35
 Truecaller-heval99: 26.49.9  
 Candy-Crush-Saga-hxreborn: 1.341.2.1
-Patches: hxreborn/patches-1.110.0.mpp  
 Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
 KWGT-hxreborn: 3.82b621115
@@ -194,50 +207,38 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
+NYT-Games-hyzor: 6.53.0
+Nova-Launcher-hyzor: 90800
+Solid-Explorer-hyzor: 3.7.2b
+Trakt-hyzor: 3.34.1
+nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
-Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
-Patches: jasonwu1994/patches-5.1.1.mpp  
 Reddit-Adobo: 2026.51.0
-Patches: jkennethcarino/patches-2.1.0-dev.2.mpp  
 analiti-jzl1: 2026.10.99133  
-Patches: jzl1/patches-1.6.0.mpp  
 Google-Maps-k4z3x0r: 49.01.1032234246
-Patches: k4z3x0r/patches-1.163.0.mpp  
 Google-Photos-k4z3x0r: 8.4.0.1038368332
 Spotify-k4z3x0r: 2.8.2987
 Google-Photos-kasimeka: 8.3.0.1032258758
-Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
-Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
 Subway-Surfers-legendsciber: 3.73.1
-Patches: legendsciber/patches-1.62.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
 Advanced-Download-Manager-lokesh-sparrow: 14.0.45
-Patches: lokesh-sparrow/patches-3.11.0.mpp  
 Document-Scanner-lokesh-sparrow: 6.9.16
 MX-Player-Pro-lokesh-sparrow: 1.93.4
 Truecaller-lokesh-sparrow: 26.49.9  
 TradingView-mirbyte: 1.20.86.0.1002565  
-Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
-Patches: mvaishak/patches-3.2.0.mpp  
 Reddit-nullfieldloop: 2026.50.0  
-Patches: nullfieldloop/patches-1.4.1.mpp  
 Fing-pigfoot: 12.13.5
-Patches: pigfoot/patches-0.9.0.mpp  
 Chess-com-Prathxm: 4.10.29-googleplay  
-Patches: prathxmOp/patches-1.22.0.mpp  
 AmpereFlow-rimixyz: 2.3.4
-Patches: rimixyz/patches-1.15.0.mpp  
 New-Star-Soccer-rimixyz: 4.35
 CPU-Z-rushiforai: 1.60
-Patches: rushiforai/patches-1.24.0.mpp  
 AccuBattery-rushiranpise: 2.1.8
-Patches: rushiranpise/patches-1.24.0.mpp  
 Accuweather-rushiranpise: 21.1.15-3-rc
 AdGuard-rushiranpise: 4.14.68
 Amoledpix-rushiranpise: 7.3
@@ -274,23 +275,9 @@ Unimote-rushiranpise: 1.8.1
 Yatri-rushiranpise: 5.0.6
 qBitConnect-rushiranpise: 2.0.6  
 Google-News-sabopura: 5.171.0.1009119516
-Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp  
 Spotify-spicetify: 9.2.4.2644
-Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                                                
-1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.2.mpp          
+1111-toidicakhia: 6.38.12  
 
 ### Built versions  
-Advanced-Download-Manager-hoomans: 14.0.39
-FolderSync-hoomans: 4.12.0
-Google-Maps-bearinmindcat: 26.44.06.1006895251
-Microsoft-SwiftKey-hoomans: 9.13.13.5
-NYT-Games-hyzor: 6.53.0
-Nova-Launcher-hyzor: 90800
-Poweramp-hoomans: build-1025-bundle-play
-Samsung-Keyboard-bearinmindcat: 5.9.40.75
-Solid-Explorer-hyzor: 3.7.2b
-Trakt-hyzor: 3.34.1
-nzb360-hyzor: 25.5.1  
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332  
