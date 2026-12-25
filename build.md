@@ -4,8 +4,8 @@
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: NotknownnA/patches-1.15.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.15.0)  
+Patches: kasimeka/patches-1.3.2.mpp  
+[Changelog](https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.2)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -57,6 +57,8 @@ YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
 YouTube-Music-Morphe-Dev: 9.51.51
+Fing-NotknownnA: 12.13.7  
+Patches: NotknownnA/patches-1.15.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-1.8.0.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -201,8 +203,6 @@ Google-Maps-k4z3x0r: 49.01.1032234246
 Patches: k4z3x0r/patches-1.163.0.mpp  
 Google-Photos-k4z3x0r: 8.4.0.1038368332
 Spotify-k4z3x0r: 2.8.2987
-Google-Photos-kasimeka: 8.3.0.1032258758
-Patches: kasimeka/patches-1.3.1.mpp  
 AudioRelay-lain: 0.26.1
 Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
@@ -276,7 +276,7 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                  
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.3.mpp        
+Patches: toidicakhia/patches-1.16.3.mpp          
 
 ### Built versions  
-Fing-NotknownnA: 12.13.7  
+Google-Photos-kasimeka: 8.4.0.1038368332  
