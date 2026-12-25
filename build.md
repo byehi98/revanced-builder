@@ -1,42 +1,21 @@
 
-**25 apps built.**
+**5 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: arandomhooman/patches-1.56.1.mpp  
-[Changelog](https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.1)
+Patches: lokesh-sparrow/patches-3.11.0.mpp  
+[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.11.0)
+
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: MorpheApp/patches-2.8.0-dev.7.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.7)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: byehi98/patches-1.58.1-dev.1.mpp  
-[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.58.1-dev.1)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hxreborn/patches-1.111.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.111.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
+Patches: toidicakhia/patches-1.16.3.mpp  
+[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.16.3)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -82,12 +61,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.7.0.mpp  
-Reddit-Morphe-Dev: 2026.51.0
-Patches: MorpheApp/patches-2.8.0-dev.5.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.13.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -106,6 +81,11 @@ Telegram-Hush: 13.4.6
 Patches: SysAdminDoc/patches-0.0.29.mpp  
 GitHub-amfakh: 1.289.1
 Patches: amfakh/patches-2.35.1.mpp  
+Advanced-Download-Manager-hoomans: 14.0.39
+Patches: arandomhooman/patches-1.56.1.mpp  
+FolderSync-hoomans: 4.12.0
+Microsoft-SwiftKey-hoomans: 9.13.13.5
+Poweramp-hoomans: build-1025-bundle-play
 Google-Maps-bearinmindcat: 26.44.06.1006895251
 Patches: bearinmindcat/patches-2.10.7.mpp  
 Samsung-Keyboard-bearinmindcat: 5.9.40.75
@@ -126,12 +106,15 @@ Burrito-Bison-okish: 3.75
 Crash-of-Cars-okish: 1.9.37
 Crossy-Road-okish: 7.16.0
 Dan-The-Man-okish: 1.14.16
+Dead-Target-okish: 4.189.1
+Patches: byehi98/patches-1.58.1-dev.1.mpp  
 Dead-Trigger-okish: 2.3.5
 Document-Scanner-okish: 6.9.16
 Doodle-Jump-okish: 3.11.40
 Dr-Driving-okish: 1.73
 Earn-to-Die-2-okish: 1.5.6
 Fancy-Pants-okish: 1.0.53
+Freejobalert-okish: 1.0.0
 Fruit-Ninja-okish: 3.98.6
 Grimvalor-okish: 1.2.13
 HAAK-okish: 1.4.3
@@ -142,6 +125,7 @@ Injustice-okish: 3.5.1
 Into-The-Dead-2-okish: 1.89.2
 Into-The-Dead-okish: 2.9.6
 Jetpack-Joyride-okish: 1.104.2
+Lemmings-Puzzle-Survival-okish: 9.6.2
 Lumina-Walls-okish: 1.0.2.6
 Magic-Sort-okish: 0.0.3702
 Magic-Survival-okish: 0.9941
@@ -150,9 +134,11 @@ Ninja-Arashi-2-okish: 2.0
 Ninja-Arashi-okish: 1.9.5
 Onlyone-okish: 1.3054
 Plagueinc-okish: 1.28.2
+Plants-vs-Zombies-Free-okish: 3.19.0
 Progressbar95-okish: 1.1200
 Rodeo-Stampede-okish: 4.27.0
 Shooty-Skies-okish: 3.441.100105
+Smashit-okish: 1.5.15
 Swamp-Attack-2-okish: 1.5.4
 Swamp-Attack-okish: 4.9.2.0
 Swift-Backup-okish: 5.1.1
@@ -161,6 +147,8 @@ Tentaclewars-okish: 2.1.27
 Traffic-Racer-okish: 4.0
 Traffic-Rider-okish: 2.21
 Truecloud-okish: 4.6.5.13
+Vector-okish: 3.2.0
+Vita-Mahjong-okish: 3.52.0
 Minesweeper-cesbar: 1.21.3
 Patches: cesbar/patches-1.14.1.mpp  
 Solitaire-cesbar: 1.20.4
@@ -188,6 +176,21 @@ Eyecon-heval99: 4.2026.12.14.1611
 Firefox-heval99: 162.0.1
 GPS-Map-Camera-Editor-heval99: 1.0.35
 Truecaller-heval99: 26.49.9  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Patches: hxreborn/patches-1.111.0.mpp  
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
+ProtonVPN-hxreborn: 5.22.38.0
+Protonmail-hxreborn: 7.12.14
+Symfonium-hxreborn: 16.0.0
+TeraBox-hxreborn: 4.31.0
+TradingView-hxreborn: 1.20.87.2.1002610
+Walpy-Wallpapers-hxreborn: 3.1.7
+X-plore-File-Manager-hxreborn: 4.54.00
+ZArchiver-hxreborn: 1.0.10  
 NYT-Games-hyzor: 6.53.0
 Patches: hyzor/patches-1.25.1.mpp  
 Nova-Launcher-hyzor: 90800
@@ -219,7 +222,6 @@ Temple-Run-2-legendsciber: 1.136.0
 Advanced-Download-Manager-lokesh-sparrow: 14.0.45
 Patches: lokesh-sparrow/patches-3.11.0.mpp  
 Document-Scanner-lokesh-sparrow: 6.9.16
-Google-Photos-lokesh-sparrow: 8.4.0.1038368332  
 MX-Player-Pro-lokesh-sparrow: 1.93.4
 Truecaller-lokesh-sparrow: 26.49.9  
 TradingView-mirbyte: 1.20.86.0.1002565  
@@ -279,33 +281,11 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                                                
-1111-toidicakhia: 6.38.12  
-Patches: toidicakhia/patches-1.16.2.mpp            
+Patches: sushruth/patches-1.0.0.mpp                                                                                                                                  
 
 ### Built versions  
-Advanced-Download-Manager-hoomans: 14.0.39
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-Dead-Target-okish: 4.189.1
-FolderSync-hoomans: 4.12.0
-Freejobalert-okish: 1.0.0
-KWGT-hxreborn: 3.82b621115
-Lemmings-Puzzle-Survival-okish: 9.6.2
-Microsoft-SwiftKey-hoomans: 9.13.13.5
-MovieBox-hxreborn: 4.0.03.1020.03
-Outlook-hxreborn: 5.2647.1
-Plants-vs-Zombies-Free-okish: 3.19.0
-Poweramp-hoomans: build-1025-bundle-play
-ProtonVPN-hxreborn: 5.22.38.0
-Protonmail-hxreborn: 7.12.14
-Smashit-okish: 1.5.15
-Symfonium-hxreborn: 16.0.0
-TeraBox-hxreborn: 4.31.0
-TradingView-hxreborn: 1.20.87.2.1002610
-Vector-okish: 3.2.0
-Vita-Mahjong-okish: 3.52.0
-Walpy-Wallpapers-hxreborn: 3.1.7
-X-plore-File-Manager-hxreborn: 4.54.00
-ZArchiver-hxreborn: 1.0.10  
+1111-toidicakhia: 6.38.12
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332
+Reddit-Morphe-Dev: 2026.51.0
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe-Dev: 9.51.51  
