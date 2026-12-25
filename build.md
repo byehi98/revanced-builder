@@ -1,15 +1,11 @@
 
-**2 apps built.**
+**1 apps built.**
   
 Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: jkennethcarino/patches-2.1.0-dev.3.mpp  
-[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.1.0-dev.3)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: NotknownnA/patches-1.14.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.14.0)  
+Patches: NotknownnA/patches-1.15.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.15.0)  
 
 Skipped:  
 MacroDroid-AJcubes: 6.3.6
@@ -197,6 +193,8 @@ Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a  
 Patches: jasonwu1994/patches-5.1.1.mpp  
+Reddit-Adobo: 2026.51.0  
+Patches: jkennethcarino/patches-2.1.0-dev.3.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
 Google-Maps-k4z3x0r: 49.01.1032234246
@@ -278,8 +276,7 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                  
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.3.mpp      
+Patches: toidicakhia/patches-1.16.3.mpp        
 
 ### Built versions  
-Fing-NotknownnA: 12.13.7
-Reddit-Adobo: 2026.51.0  
+Fing-NotknownnA: 12.13.7  
