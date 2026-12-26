@@ -11,11 +11,11 @@
 patches-source  = "k4z3x0r/kazexor-patches"
 cli-source      = "MorpheApp/morphe-cli"
 rv-brand        = "k4z3x0r"
-# Pin Morphe GmsCore (app.morphe.android.gms); skip the patch default MicroG-RE.
-patcher-args    = "-OmicrogVariant=morphe_gms"
 morphe-dlurl    = "com.google.android.apps.photos"
 aptoide-dlurl   = "com.google.android.apps.photos"
 apkeep-dlurl    = "com.google.android.apps.photos"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
 apkpure-dlurl   = "https://apkpure.net/google-photos/com.google.android.apps.photos"
 gplaydl-dlurl   = "com.google.android.apps.photos"
+# Pin Morphe GmsCore (app.morphe.android.gms); skip the patch default MicroG-RE.
+patcher-args    = "-OmicrogVariant=morphe_gms"
