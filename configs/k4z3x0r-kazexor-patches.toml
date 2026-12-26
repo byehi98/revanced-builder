@@ -7,35 +7,15 @@
 # (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
 # is used when the current one cannot serve the required version.
 
-[Spotify-k4z3x0r]
-patches-source  = "k4z3x0r/kazexor-patches"
-cli-source      = "MorpheApp/morphe-cli"
-rv-brand        = "k4z3x0r"
-morphe-dlurl    = "com.spotify.music"
-aptoide-dlurl   = "com.spotify.music"
-apkeep-dlurl    = "com.spotify.music"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/"
-apkpure-dlurl   = "https://apkpure.net/spotify/com.spotify.music"
-gplaydl-dlurl   = "com.spotify.music"
-
 [Google-Photos-k4z3x0r]
 patches-source  = "k4z3x0r/kazexor-patches"
 cli-source      = "MorpheApp/morphe-cli"
 rv-brand        = "k4z3x0r"
+# Pin Morphe GmsCore (app.morphe.android.gms); skip the patch default MicroG-RE.
+patcher-args    = "-OmicrogVariant=morphe_gms"
 morphe-dlurl    = "com.google.android.apps.photos"
 aptoide-dlurl   = "com.google.android.apps.photos"
 apkeep-dlurl    = "com.google.android.apps.photos"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
 apkpure-dlurl   = "https://apkpure.net/google-photos/com.google.android.apps.photos"
 gplaydl-dlurl   = "com.google.android.apps.photos"
-
-[Google-Maps-k4z3x0r]
-patches-source  = "k4z3x0r/kazexor-patches"
-cli-source      = "MorpheApp/morphe-cli"
-rv-brand        = "k4z3x0r"
-morphe-dlurl    = "com.google.android.apps.maps"
-aptoide-dlurl   = "com.google.android.apps.maps"
-apkeep-dlurl    = "com.google.android.apps.maps"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/maps/"
-apkpure-dlurl   = "https://apkpure.net/google-maps/com.google.android.apps.maps"
-gplaydl-dlurl   = "com.google.android.apps.maps"
