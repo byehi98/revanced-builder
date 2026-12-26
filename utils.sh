@@ -832,7 +832,7 @@ release_notes_from_build_md() {
 		printf '**%s apps built**' "$built"
 		if [ "$unchanged" -gt 0 ]; then printf ' · %s unchanged' "$unchanged"; fi
 		printf '.\n\n'
-		printf 'Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs\n'
+		printf 'Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs\n'
 		printf 'Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store\n'
 		if [ -n "$patches" ]; then printf '\n### Patches\n%s\n' "$patches"; fi
 		printf '\n'

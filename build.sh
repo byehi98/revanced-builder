@@ -253,7 +253,7 @@ SKIPPED=$(grep . "$TEMP_DIR"/skipped 2>/dev/null || :)
 unchanged=$(grep -E '^[^[:space:]].*: ' <<<"$SKIPPED" | grep -cvE '^(Patches|CLI): ' || :)
 
 log "\n**${built_apps} apps built.**\n"
-log "Install [Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs"
+log "Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs"
 log "Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store"
 log "$(cat "$TEMP_DIR"/*/changelog.md)"
 
