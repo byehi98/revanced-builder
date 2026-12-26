@@ -1,19 +1,25 @@
 
-**3 apps built.**
+**5 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: AJcubes/patches-2.0.0.mpp  
-[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v2.0.0)
+Patches: legendsciber/patches-1.63.0.mpp  
+[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.64.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: bearinmindcat/patches-2.10.8.mpp  
-[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.8)
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: lokesh-sparrow/patches-3.12.0.mpp  
+[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0)
 
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
 Skipped:  
+MacroDroid-AJcubes: 6.4.2
+Patches: AJcubes/patches-2.0.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -84,6 +90,9 @@ Patches: arandomhooman/patches-1.56.1.mpp
 FolderSync-hoomans: 4.12.0
 Microsoft-SwiftKey-hoomans: 9.13.13.5
 Poweramp-hoomans: build-1025-bundle-play
+Google-Maps-bearinmindcat: 26.44.06.1006895251
+Patches: bearinmindcat/patches-2.10.8.mpp  
+Samsung-Keyboard-bearinmindcat: 5.9.40.75  
 Reddit-bin0culars: 2026.47.0
 Patches: bin0culars/patches-1.26.0.mpp  
 Brave-Bufferk: 1.92.140
@@ -208,15 +217,6 @@ Patches: kiraio-moe/patches-1.3.0.mpp
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
-Subway-Surfers-legendsciber: 3.73.1
-Patches: legendsciber/patches-1.62.0.mpp  
-Temple-Run-2-legendsciber: 1.136.0
-Advanced-Download-Manager-lokesh-sparrow: 14.0.45
-Patches: lokesh-sparrow/patches-3.11.0.mpp  
-Document-Scanner-lokesh-sparrow: 6.9.16
-Google-Photos-lokesh-sparrow: 8.4.0.1038368332
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Truecaller-lokesh-sparrow: 26.49.9  
 TradingView-mirbyte: 1.20.86.0.1002565  
 Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
@@ -276,9 +276,11 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                  
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.3.mpp                  
+Patches: toidicakhia/patches-1.16.3.mpp                    
 
 ### Built versions  
-Google-Maps-bearinmindcat: 26.44.06.1006895251
-MacroDroid-AJcubes: 6.4.2
-Samsung-Keyboard-bearinmindcat: 5.9.40.75  
+Advanced-Download-Manager-lokesh-sparrow: 14.0.45
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+Subway-Surfers-legendsciber: 3.73.1
+Temple-Run-2-legendsciber: 1.136.0  
