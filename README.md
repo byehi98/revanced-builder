@@ -17,11 +17,11 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 <details>
 <summary><b>215 of 215 apps built</b> — click to expand the full list</summary>
 
-#### `AJcubes/morphe-patches` · `patches-1.43.0.mpp`
+#### `AJcubes/morphe-patches` · `patches-2.0.0.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `MacroDroid-AJcubes` ([APK](https://github.com/byehi98/revanced-builder/releases/download/616/macrodroid-ajcubes-ajcubes-v6.4.2-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.arlosoft.macrodroid%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22MacroDroid-AJcubes%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22macrodroid-ajcubes-ajcubes%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `MacroDroid-AJcubes` ([APK](https://github.com/byehi98/revanced-builder/releases/download/617/macrodroid-ajcubes-ajcubes-v6.4.2-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.arlosoft.macrodroid%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22MacroDroid-AJcubes%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22macrodroid-ajcubes-ajcubes%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `Alastor-Kaneki/Morphe-Patches` · `patches-1.15.3.mpp`
 
@@ -50,12 +50,12 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `Telegram-Aunali321` ([APK](https://github.com/byehi98/revanced-builder/releases/download/489/telegram-aunali321-aunali321-v13.4.2-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22org.telegram.messenger%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Telegram-Aunali321%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22telegram-aunali321-aunali321%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `bearinmindcat/morphe-patches` · `patches-2.10.7.mpp`
+#### `bearinmindcat/morphe-patches` · `patches-2.10.8.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `Google-Maps-bearinmindcat` ([APK](https://github.com/byehi98/revanced-builder/releases/download/606/google-maps-bearinmindcat-bearinmindcat-v26.44.06.1006895251-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.google.android.apps.maps%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Google-Maps-bearinmindcat%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22google-maps-bearinmindcat-bearinmindcat%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
-| `Samsung-Keyboard-bearinmindcat` ([APK](https://github.com/byehi98/revanced-builder/releases/download/606/samsung-keyboard-bearinmindcat-bearinmindcat-v5.9.40.75-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.samsung.android.honeyboard%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Samsung-Keyboard-bearinmindcat%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22samsung-keyboard-bearinmindcat-bearinmindcat%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `Google-Maps-bearinmindcat` ([APK](https://github.com/byehi98/revanced-builder/releases/download/617/google-maps-bearinmindcat-bearinmindcat-v26.44.06.1006895251-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.google.android.apps.maps%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Google-Maps-bearinmindcat%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22google-maps-bearinmindcat-bearinmindcat%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `Samsung-Keyboard-bearinmindcat` ([APK](https://github.com/byehi98/revanced-builder/releases/download/617/samsung-keyboard-bearinmindcat-bearinmindcat-v5.9.40.75-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.samsung.android.honeyboard%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Samsung-Keyboard-bearinmindcat%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22samsung-keyboard-bearinmindcat-bearinmindcat%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `BholeyKaBhakt/android-patches-xtra` · `patches-2.18.1.mpp`
 
@@ -337,7 +337,7 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `TradingView-mirbyte` ([APK](https://github.com/byehi98/revanced-builder/releases/download/600/tradingview-mirbyte-mirbyte-v1.20.86.0.1002565-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.tradingview.tradingviewapp%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22TradingView-mirbyte%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22tradingview-mirbyte-mirbyte%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `MorpheApp/morphe-patches` · `patches-2.8.0.mpp`
+#### `MorpheApp/morphe-patches` · `patches-2.9.0-dev.1.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
