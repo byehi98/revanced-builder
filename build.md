@@ -1,20 +1,17 @@
 
-**5 apps built.**
+**4 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: legendsciber/patches-1.63.0.mpp  
-[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.64.0)
+Patches: JoFSlash/patches-1.18.0.mpp  
+[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.18.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 Patches: lokesh-sparrow/patches-3.12.0.mpp  
 [Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.0)
 
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
 Skipped:  
@@ -47,9 +44,6 @@ Send-Files-To-TV-Entree3k: 1.4.22
 Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
-Quora-JoFSlash: 3.2.47
-Patches: JoFSlash/patches-1.17.1.mpp  
-Wikipedia-JoFSlash: 50622-r-2026-12-02
 Anger-of-Stick-5-MiguelNinja19: 1.1.94
 Patches: MiguelNinja19/patches-1.13.6.mpp  
 Climb-MiguelNinja19: latest
@@ -217,6 +211,13 @@ Patches: kiraio-moe/patches-1.3.0.mpp
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
+Subway-Surfers-legendsciber: 3.73.1
+Patches: legendsciber/patches-1.63.0.mpp  
+Temple-Run-2-legendsciber: 1.136.0  
+Advanced-Download-Manager-lokesh-sparrow: 14.0.45
+Patches: lokesh-sparrow/patches-3.12.0.mpp  
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332
+MX-Player-Pro-lokesh-sparrow: 1.93.4
 TradingView-mirbyte: 1.20.86.0.1002565  
 Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
@@ -276,11 +277,10 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                  
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.3.mpp                    
+Patches: toidicakhia/patches-1.16.3.mpp                      
 
 ### Built versions  
-Advanced-Download-Manager-lokesh-sparrow: 14.0.45
-Google-Photos-lokesh-sparrow: 8.4.0.1038368332
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Subway-Surfers-legendsciber: 3.73.1
-Temple-Run-2-legendsciber: 1.136.0  
+Document-Scanner-lokesh-sparrow: 6.9.16
+Quora-JoFSlash: 3.2.47
+Truecaller-lokesh-sparrow: 26.49.9
+Wikipedia-JoFSlash: 50626-r-2026-12-16  
