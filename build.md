@@ -1,15 +1,16 @@
 
-**2 apps built.**
+**5 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: hxreborn/patches-1.114.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.114.0)
+Patches: hyzor/patches-1.28.3.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.3)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: NotknownnA/patches-1.17.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.17.0)  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
 
 Skipped:  
 MacroDroid-AJcubes: 6.4.2
@@ -61,6 +62,8 @@ YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
 YouTube-Music-Morphe-Dev: 9.51.51
+Fing-NotknownnA: 12.13.7
+Patches: NotknownnA/patches-1.17.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-2.0.0.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -177,6 +180,7 @@ Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
 KWGT-hxreborn: 3.82b621115
 MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1  
 ProtonVPN-hxreborn: 5.22.38.0
 Protonmail-hxreborn: 7.12.14
 Symfonium-hxreborn: 16.0.0
@@ -185,12 +189,6 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
-NYT-Games-hyzor: 6.53.0
-Patches: hyzor/patches-1.28.1.mpp  
-Nova-Launcher-hyzor: 90900
-Solid-Explorer-hyzor: 3.7.3b
-Trakt-hyzor: 3.34.2
-nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -276,8 +274,11 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                    
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.4.mpp    
+Patches: toidicakhia/patches-1.16.4.mpp      
 
 ### Built versions  
-Fing-NotknownnA: 12.13.7
-Outlook-hxreborn: 5.2647.1  
+NYT-Games-hyzor: 6.53.0
+Nova-Launcher-hyzor: 90900
+Solid-Explorer-hyzor: 3.7.3b
+Trakt-hyzor: 3.34.2
+nzb360-hyzor: 25.5.1  
