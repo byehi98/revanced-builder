@@ -1,47 +1,28 @@
 
-**25 apps built.**
+**10 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: arandomhooman/patches-1.56.2.mpp  
-[Changelog](https://github.com/arandomhooman/hoomans-morphe-patches/releases/tag/v1.56.2)
+Patches: amfakh/patches-2.36.0.mpp  
+[Changelog](https://github.com/amfakh/fakh-patches/releases/tag/v2.36.0)
 
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: darkbyteprojects/patches-1.8.0.mpp  
-[Changelog](https://github.com/darkbyteprojects/darkbyte-patches/releases/tag/v1.8.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: durgesh0505/patches-1.28.0.mpp  
-[Changelog](https://github.com/durgesh0505/chiggi_morphe_patches/releases/tag/v1.28.0)
-
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 Patches: hxreborn/patches-1.113.0.mpp  
 [Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.113.0)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
-Patches: hyzor/patches-1.27.0.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.27.0)
+Patches: hyzor/patches-1.28.1.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.1)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
+Patches: MorpheApp/patches-2.9.0-dev.2.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.2)
+
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
 
@@ -89,12 +70,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.8.0.mpp  
-Reddit-Morphe-Dev: 2026.51.0
-Patches: MorpheApp/patches-2.9.0-dev.1.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.50.524
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7  
 Patches: NotknownnA/patches-1.15.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -111,8 +88,11 @@ Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
 Patches: SysAdminDoc/patches-0.0.29.mpp  
-GitHub-amfakh: 1.289.1
-Patches: amfakh/patches-2.35.1.mpp  
+Advanced-Download-Manager-hoomans: 14.0.39
+Patches: arandomhooman/patches-1.56.2.mpp  
+FolderSync-hoomans: 4.12.0
+Microsoft-SwiftKey-hoomans: 9.13.13.5
+Poweramp-hoomans: build-1025-bundle-play
 Google-Maps-bearinmindcat: 26.44.06.1006895251
 Patches: bearinmindcat/patches-2.10.8.mpp  
 Samsung-Keyboard-bearinmindcat: 5.9.40.75  
@@ -181,10 +161,15 @@ Patches: cesbar/patches-1.14.1.mpp
 Solitaire-cesbar: 1.20.4
 Twitter-crimera: 12.19.1-release.0
 Patches: crimera/patches-3.13.0.mpp  
+Dainik-Bhaskar-darkbyteprojects: 17.4.0
+Patches: darkbyteprojects/patches-1.8.0.mpp  
 Brave-Beta-dh6k: latest
 Patches: dh6k/patches-1.10.0.mpp  
 Brave-Nightly-dh6k: 1.103.50
 Brave-dh6k: latest  
+Arrow-Puzzle-durgesh0505: 1.7.0
+Patches: durgesh0505/patches-1.28.0.mpp  
+Does-Not-Commute-durgesh0505: 1.5.5
 Letterboxd-ethanm6: 3.6.12
 Patches: ethanm6/patches-1.4.4.mpp  
 AnyDesk-heval99: 9.1.0
@@ -197,6 +182,20 @@ Eyecon-heval99: 4.2026.12.14.1611
 Firefox-heval99: 162.0.1
 GPS-Map-Camera-Editor-heval99: 1.0.35
 Truecaller-heval99: 26.49.9  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Patches: hxreborn/patches-1.113.0.mpp  
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+ProtonVPN-hxreborn: 5.22.38.0
+Protonmail-hxreborn: 7.12.14
+Symfonium-hxreborn: 16.0.0
+TeraBox-hxreborn: 4.31.0
+TradingView-hxreborn: 1.20.87.2.1002610
+Walpy-Wallpapers-hxreborn: 3.1.7
+X-plore-File-Manager-hxreborn: 4.54.00
+ZArchiver-hxreborn: 1.0.10
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -282,31 +281,16 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                  
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.3.mpp                        
+Patches: toidicakhia/patches-1.16.3.mpp                          
 
 ### Built versions  
-Advanced-Download-Manager-hoomans: 14.0.39
-Arrow-Puzzle-durgesh0505: 1.7.0
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-Dainik-Bhaskar-darkbyteprojects: 17.4.0
-Does-Not-Commute-durgesh0505: 1.5.5
-FolderSync-hoomans: 4.12.0
-KWGT-hxreborn: 3.82b621115
-Microsoft-SwiftKey-hoomans: 9.13.13.5
-MovieBox-hxreborn: 4.0.03.1020.03
+GitHub-amfakh: 1.289.1
 NYT-Games-hyzor: 6.53.0
 Nova-Launcher-hyzor: 90900
-Poweramp-hoomans: build-1025-bundle-play
-ProtonVPN-hxreborn: 5.22.38.0
-Protonmail-hxreborn: 7.12.14
+Outlook-hxreborn: 5.2647.1
+Reddit-Morphe-Dev: 2026.52.0
 Solid-Explorer-hyzor: 3.7.3b
-Symfonium-hxreborn: 16.0.0
-TeraBox-hxreborn: 4.31.0
-TradingView-hxreborn: 1.20.87.2.1002610
 Trakt-hyzor: 3.34.2
-Walpy-Wallpapers-hxreborn: 3.1.7
-X-plore-File-Manager-hxreborn: 4.54.00
-ZArchiver-hxreborn: 1.0.10
+YouTube-Morphe-Dev: 21.50.524
+YouTube-Music-Morphe-Dev: 9.51.51
 nzb360-hyzor: 25.5.1  
