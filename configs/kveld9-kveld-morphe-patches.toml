@@ -1,0 +1,18 @@
+# kveld9/kveld-morphe-patches
+#
+# Patches bundle: https://codeberg.org/kveld9/kveld-morphe-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[Brave-Browser-kveld9]
+patches-source  = "Codeberg:kveld9/kveld-morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "kveld9"
+morphe-dlurl    = "com.brave.browser"
+aptoide-dlurl   = "com.brave.browser"
+apkeep-dlurl    = "com.brave.browser"
+apkpure-dlurl   = "https://apkpure.net/brave-browser/com.brave.browser"
+gplaydl-dlurl   = "com.brave.browser"

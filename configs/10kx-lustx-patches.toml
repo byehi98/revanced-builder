@@ -1,0 +1,19 @@
+# 10kx/lustx-patches
+#
+# Patches bundle: https://codeberg.org/10kx/lustx-patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[MacroDroid-10kx]
+patches-source  = "Codeberg:10kx/lustx-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "10kx"
+morphe-dlurl    = "com.arlosoft.macrodroid"
+aptoide-dlurl   = "com.arlosoft.macrodroid"
+apkeep-dlurl    = "com.arlosoft.macrodroid"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/arlosoft/macrodroid-device-automation-2/"
+apkpure-dlurl   = "https://apkpure.net/macrodroid/com.arlosoft.macrodroid"
+gplaydl-dlurl   = "com.arlosoft.macrodroid"

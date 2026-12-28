@@ -27,3 +27,23 @@ apkeep-dlurl    = "org.wikipedia"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/wikimedia-foundation/wikipedia-fdroid-version/"
 apkpure-dlurl   = "https://apkpure.net/wikipedia/org.wikipedia"
 gplaydl-dlurl   = "org.wikipedia"
+
+[TradingView-JoFSlash]
+patches-source  = "JoFSlash/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "JoFSlash"
+morphe-dlurl    = "com.tradingview.tradingviewapp"
+apkeep-dlurl    = "com.tradingview.tradingviewapp"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/tradingview-inc/tradingview-track-all-markets/"
+apkpure-dlurl   = "https://apkpure.net/tradingview/com.tradingview.tradingviewapp"
+gplaydl-dlurl   = "com.tradingview.tradingviewapp"
+
+[Truecaller-JoFSlash]
+patches-source  = "JoFSlash/morphe-patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "JoFSlash"
+morphe-dlurl    = "com.truecaller"
+apkeep-dlurl    = "com.truecaller"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/"
+apkpure-dlurl   = "https://apkpure.net/truecaller/com.truecaller"
+gplaydl-dlurl   = "com.truecaller"

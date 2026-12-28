@@ -1,0 +1,19 @@
+# Kevz-ozz/Bettercord-Patches
+#
+# Patches bundle: https://github.com/Kevz-ozz/Bettercord-Patches
+# CLI:            https://github.com/MorpheApp/morphe-cli
+
+# every <source>-dlurl below is tried in DL_SRCS order
+# (morphe, aptoide, apkeep, apkcombo, apkmirror, apkpure, archive, direct, gplaydl, uptodown) and the next one
+# is used when the current one cannot serve the required version.
+
+[Discord-Kevz-ozz]
+patches-source  = "Kevz-ozz/Bettercord-Patches"
+cli-source      = "MorpheApp/morphe-cli"
+rv-brand        = "Kevz-ozz"
+morphe-dlurl    = "com.discord"
+aptoide-dlurl   = "com.discord"
+apkeep-dlurl    = "com.discord"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/discord/discord-chat-for-gamers/"
+apkpure-dlurl   = "https://apkpure.net/discord/com.discord"
+gplaydl-dlurl   = "com.discord"
