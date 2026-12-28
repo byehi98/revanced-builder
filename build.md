@@ -1,37 +1,24 @@
 
-**10 apps built.**
+**4 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: bearinmindcat/patches-2.10.9.mpp  
-[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.10.9)
+Patches: bearinmindcat/patches-2.11.0.mpp  
+[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.11.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: hxreborn/patches-1.115.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.115.0)
+Patches: jasonwu1994/patches-5.3.0.mpp  
+[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: kveld9/patches-2.14.1.mpp  
 [Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.14.1)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: legendsciber/patches-1.64.0.mpp  
-[Changelog](https://github.com/legendsciber/morphe-patches/releases/tag/v1.65.0)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: lokesh-sparrow/patches-3.12.1.mpp  
-[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: NotknownnA/patches-1.18.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.18.0)  
+[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -89,6 +76,8 @@ YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
 YouTube-Music-Morphe-Dev: 9.51.51
+Fing-NotknownnA: 12.13.7
+Patches: NotknownnA/patches-1.18.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-2.0.0.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -202,6 +191,7 @@ Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
 KWGT-hxreborn: 3.82b621115
 MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2647.1
 ProtonVPN-hxreborn: 5.22.38.0
 Protonmail-hxreborn: 7.12.14
 Symfonium-hxreborn: 16.0.0
@@ -218,8 +208,6 @@ Trakt-hyzor: 3.34.2
 nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
-Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
-Patches: jasonwu1994/patches-5.2.0.mpp  
 IMDb-adobo: 9.3.7
 Patches: jkennethcarino/patches-2.0.1.mpp  
 Reddit-Adobo: 2026.52.0
@@ -236,6 +224,14 @@ Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
 Patches: kveld9/patches-2.14.1.mpp  
+Subway-Surfers-legendsciber: 3.73.1
+Patches: legendsciber/patches-1.64.0.mpp  
+Temple-Run-2-legendsciber: 1.136.0
+Advanced-Download-Manager-lokesh-sparrow: 14.0.45
+Patches: lokesh-sparrow/patches-3.12.1.mpp  
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+Truecaller-lokesh-sparrow: 26.49.9  
 TradingView-mirbyte: 1.20.86.0.1002565  
 Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
@@ -295,16 +291,10 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                    
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.4.mpp            
+Patches: toidicakhia/patches-1.16.4.mpp              
 
 ### Built versions  
-Advanced-Download-Manager-lokesh-sparrow: 14.0.45
-Fing-NotknownnA: 12.13.7
+Document-Scanner-lokesh-sparrow: 6.9.16
+Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
 Google-Maps-bearinmindcat: 26.44.06.1006895251
-Google-Photos-lokesh-sparrow: 8.4.0.1038368332
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Outlook-hxreborn: 5.2647.1
-Samsung-Keyboard-bearinmindcat: 5.9.40.75
-Subway-Surfers-legendsciber: 3.73.1
-Temple-Run-2-legendsciber: 1.136.0
-Truecaller-lokesh-sparrow: 26.49.9  
+Samsung-Keyboard-bearinmindcat: 5.9.40.75  
