@@ -273,7 +273,7 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `Gboard-jasonwu1994` ([APK](https://github.com/byehi98/revanced-builder/releases/download/628/gboard-jasonwu1994-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.google.android.inputmethod.latin%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Gboard-jasonwu1994%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22gboard-jasonwu1994-jasonwu1994%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `jkennethcarino/adobo` · `patches-2.0.1.mpp`
+#### `jkennethcarino/adobo` · `patches-2.1.0-dev.5.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
