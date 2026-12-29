@@ -1,11 +1,23 @@
 
-**19 apps built.**
+**22 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: hxreborn/patches-1.116.0.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.116.0)
+Patches: heval99/patches-4.0.0.mpp  
+[Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0)
+
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: hxreborn/patches-1.117.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.117.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
@@ -20,23 +32,18 @@ CLI: MorpheApp/morphe-desktop-2.9.0-all.jar
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: jkennethcarino/patches-2.1.0-dev.5.mpp  
+[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.1.0-dev.5)
+
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: JoFSlash/patches-1.19.1.mpp  
 [Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.19.1)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: kveld9/patches-2.14.1.mpp  
-[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.14.1)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: MorpheApp/patches-2.9.0-dev.6.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.6)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
+[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.14.1)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -70,6 +77,9 @@ Send-Files-To-TV-Entree3k: 1.4.22
 Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
+Quora-JoFSlash: 3.2.47
+Patches: JoFSlash/patches-1.19.1.mpp  
+Wikipedia-JoFSlash: 50626-r-2026-12-16
 Discord-Kevz-ozz: 359.24
 Patches: Kevz-ozz/patches-0.0.14.mpp  
 Anger-of-Stick-5-MiguelNinja19: 1.1.94
@@ -83,8 +93,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.8.0.mpp  
+Reddit-Morphe-Dev: 2026.52.0
+Patches: MorpheApp/patches-2.9.0-dev.6.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.51.51
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.18.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -187,16 +201,6 @@ Patches: durgesh0505/patches-1.28.0.mpp
 Does-Not-Commute-durgesh0505: 1.5.5
 Letterboxd-ethanm6: 3.6.12
 Patches: ethanm6/patches-1.4.4.mpp  
-AnyDesk-heval99: 9.1.0
-Patches: heval99/patches-3.6.0.mpp  
-AquaMail-heval99: 2.8.3
-Brave-Browser-heval99: 1.101.67
-CREX-heval99: 26.12.04
-CamScanner-heval99: 7.31.0.2612020000
-Eyecon-heval99: 4.2026.12.14.1611
-Firefox-heval99: 162.0.1
-GPS-Map-Camera-Editor-heval99: 1.0.35
-Truecaller-heval99: 26.49.9  
 NYT-Games-hyzor: 6.53.0
 Patches: hyzor/patches-1.28.3.mpp  
 Nova-Launcher-hyzor: 90900
@@ -209,8 +213,6 @@ Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
 Patches: jasonwu1994/patches-5.3.0.mpp  
 IMDb-adobo: 9.3.7
 Patches: jkennethcarino/patches-2.0.1.mpp  
-Reddit-Adobo: 2026.52.0
-Patches: jkennethcarino/patches-2.1.0-dev.4.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
 Google-Photos-k4z3x0r: 8.4.0.1038368332
@@ -291,25 +293,28 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                    
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.4.mpp                    
+Patches: toidicakhia/patches-1.16.4.mpp                      
 
 ### Built versions  
+AnyDesk-heval99: latest
+AquaMail-heval99: 2.8.4
+CREX-heval99: 26.12.06
+CamScanner-heval99: 7.31.5.2612090000
 Candy-Crush-Saga-hxreborn: 1.341.2.1
 Candy-Crush-Soda-Saga-hxreborn: 1.332.6
 Cx-File-Explorer-hxreborn: 2.8.3
+Eyecon-heval99: 4.2026.12.24.1446
+Firefox-heval99: 162.0.2
 KWGT-hxreborn: 3.82b621115
 MovieBox-hxreborn: 4.0.03.1020.03
-Outlook-hxreborn: 5.2647.1
 ProtonVPN-hxreborn: 5.22.38.0
 Protonmail-hxreborn: 7.12.14
-Quora-JoFSlash: 3.2.47
-Reddit-Morphe-Dev: 2026.52.0
+Reddit-Adobo: 2026.52.0
 Symfonium-hxreborn: 16.0.0
 TeraBox-hxreborn: 4.31.0
 TradingView-hxreborn: 1.20.87.2.1002610
+Truecaller-JoFSlash: 26.49.9
+Truecaller-heval99: 26.49.9
 Walpy-Wallpapers-hxreborn: 3.1.7
-Wikipedia-JoFSlash: 50626-r-2026-12-16
 X-plore-File-Manager-hxreborn: 4.54.00
-YouTube-Morphe-Dev: 21.51.370
-YouTube-Music-Morphe-Dev: 9.51.51
 ZArchiver-hxreborn: 1.0.10  
