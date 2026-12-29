@@ -1,24 +1,66 @@
 
-**4 apps built.**
+**50 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: bearinmindcat/patches-2.11.0.mpp  
-[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.11.0)
+Patches: byehi98/patches-1.59.0.mpp  
+[Changelog](https://github.com/byehi98/okish-morphe-patches/releases/tag/v1.59.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: jasonwu1994/patches-5.3.0.mpp  
-[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.3.0)
-
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: kveld9/patches-2.14.1.mpp  
-[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.14.1)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: lokesh-sparrow/patches-3.12.1.mpp  
-[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.12.1)  
+[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.14.1)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -99,66 +141,15 @@ Patches: arandomhooman/patches-1.56.2.mpp
 FolderSync-hoomans: 4.12.0
 Microsoft-SwiftKey-hoomans: 9.13.13.5
 Poweramp-hoomans: build-1025-bundle-play
+Google-Maps-bearinmindcat: 26.44.06.1006895251
+Patches: bearinmindcat/patches-2.11.0.mpp  
+Samsung-Keyboard-bearinmindcat: 5.9.40.75  
 Reddit-bin0culars: 2026.47.0
 Patches: bin0culars/patches-1.26.0.mpp  
 Brave-Bufferk: 1.92.140
 Patches: bufferk/patches-1.8.1.mpp  
 Medium-bufferk: 4.5.1784910928
 Truecaller-bufferk: 26.10.6
-20-Minutes-Till-Dawn-okish: 8.7
-Patches: byehi98/patches-1.58.0.mpp  
-Adda247-okish: 12.8.7
-Aliens-Drive-Me-Crazy-okish: 3.2.11
-Alto-Adventure-okish: 1.8.34
-Alto-Odyssey-okish: 1.0.45
-Big-Hunter-okish: 3.1.2
-Burrito-Bison-okish: 3.75
-Crash-of-Cars-okish: 1.9.37
-Crossy-Road-okish: 7.16.0
-Dan-The-Man-okish: 1.14.16
-Dead-Target-okish: 4.189.1
-Patches: byehi98/patches-1.59.0-dev.4.mpp  
-Dead-Trigger-okish: 2.3.5
-Document-Scanner-okish: 6.9.16
-Doodle-Jump-okish: 3.11.40
-Dr-Driving-okish: 1.73
-Earn-to-Die-2-okish: 1.5.6
-Fancy-Pants-okish: 1.0.53
-Freejobalert-okish: 1.0.0
-Fruit-Ninja-okish: 3.98.6
-Grimvalor-okish: 1.2.13
-HAAK-okish: 1.4.3
-Head-Basketball-okish: 4.6.4
-Head-Soccer-okish: 8.0.4
-Hill-Climb-Racing-okish: 1.75.1
-Injustice-okish: 3.5.1
-Into-The-Dead-2-okish: 1.89.2
-Into-The-Dead-okish: 2.9.6
-Jetpack-Joyride-okish: 1.104.2
-Lemmings-Puzzle-Survival-okish: 9.6.2
-Lumina-Walls-okish: 1.0.2.6
-Magic-Sort-okish: 0.0.3702
-Magic-Survival-okish: 0.9941
-Missiles-okish: 1.45
-Ninja-Arashi-2-okish: 2.0
-Ninja-Arashi-okish: 1.9.5
-Onlyone-okish: 1.3054
-Plagueinc-okish: 1.28.2
-Plants-vs-Zombies-Free-okish: 3.19.0
-Progressbar95-okish: 1.1200
-Rodeo-Stampede-okish: 4.27.0
-Shooty-Skies-okish: 3.441.100105
-Smashit-okish: 1.5.15
-Swamp-Attack-2-okish: 1.5.4
-Swamp-Attack-okish: 4.9.2.0
-Swift-Backup-okish: 5.1.1
-Swordigo-okish: 1.4.13
-Tentaclewars-okish: 2.1.27
-Traffic-Racer-okish: 4.0
-Traffic-Rider-okish: 2.21
-Truecloud-okish: 4.6.5.13
-Vector-okish: 3.2.2
-Vita-Mahjong-okish: 3.52.0
 Minesweeper-cesbar: 1.21.3
 Patches: cesbar/patches-1.14.1.mpp  
 Solitaire-cesbar: 1.20.4
@@ -208,6 +199,8 @@ Trakt-hyzor: 3.34.2
 nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
+Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
+Patches: jasonwu1994/patches-5.3.0.mpp  
 IMDb-adobo: 9.3.7
 Patches: jkennethcarino/patches-2.0.1.mpp  
 Reddit-Adobo: 2026.52.0
@@ -229,6 +222,7 @@ Patches: legendsciber/patches-1.64.0.mpp
 Temple-Run-2-legendsciber: 1.136.0
 Advanced-Download-Manager-lokesh-sparrow: 14.0.45
 Patches: lokesh-sparrow/patches-3.12.1.mpp  
+Document-Scanner-lokesh-sparrow: 6.9.16
 Google-Photos-lokesh-sparrow: 8.4.0.1038368332
 MX-Player-Pro-lokesh-sparrow: 1.93.4
 Truecaller-lokesh-sparrow: 26.49.9  
@@ -291,10 +285,56 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                    
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.4.mpp              
+Patches: toidicakhia/patches-1.16.4.mpp                
 
 ### Built versions  
-Document-Scanner-lokesh-sparrow: 6.9.16
-Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
-Google-Maps-bearinmindcat: 26.44.06.1006895251
-Samsung-Keyboard-bearinmindcat: 5.9.40.75  
+20-Minutes-Till-Dawn-okish: 8.7
+Adda247-okish: 12.8.7
+Aliens-Drive-Me-Crazy-okish: 3.2.11
+Alto-Adventure-okish: 1.8.34
+Alto-Odyssey-okish: 1.0.45
+Big-Hunter-okish: 3.1.2
+Burrito-Bison-okish: 3.75
+Crash-of-Cars-okish: 1.9.37
+Crossy-Road-okish: 7.16.0
+Dan-The-Man-okish: 1.14.16
+Dead-Target-okish: 4.189.1
+Dead-Trigger-okish: 2.3.5
+Doodle-Jump-okish: 3.11.40
+Dr-Driving-okish: 1.73
+Earn-to-Die-2-okish: 1.5.6
+Fancy-Pants-okish: 1.0.53
+Freejobalert-okish: 1.0.0
+Fruit-Ninja-okish: 3.98.6
+Grimvalor-okish: 1.2.13
+HAAK-okish: 1.4.3
+Head-Basketball-okish: 4.6.4
+Head-Soccer-okish: 8.0.4
+Hill-Climb-Racing-okish: 1.75.1
+Injustice-okish: 3.5.1
+Into-The-Dead-2-okish: 1.89.2
+Into-The-Dead-okish: 2.9.6
+Jetpack-Joyride-okish: 1.104.2
+Lemmings-Puzzle-Survival-okish: 9.6.2
+Lumina-Walls-okish: 1.0.2.6
+Magic-Sort-okish: 0.0.3741
+Magic-Survival-okish: 0.9941
+Missiles-okish: 1.45
+Ninja-Arashi-okish: 1.9.5
+Onlyone-okish: 1.3054
+Plagueinc-okish: 1.28.2
+Plants-vs-Zombies-Free-okish: 3.19.0
+Progressbar95-okish: 1.1200
+Rodeo-Stampede-okish: 4.27.0
+Shooty-Skies-okish: 3.441.100105
+Smashit-okish: 1.5.15
+Swamp-Attack-2-okish: 1.5.4
+Swamp-Attack-okish: 5.0.2.0
+Swift-Backup-okish: 5.1.1
+Swordigo-okish: 1.4.13
+Tentaclewars-okish: 2.1.27
+Traffic-Racer-okish: 4.0
+Traffic-Rider-okish: 2.21
+Truecloud-okish: 4.6.5.13
+Vector-okish: 3.2.2
+Vita-Mahjong-okish: 3.52.0  
