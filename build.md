@@ -4,25 +4,25 @@
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: AJcubes/patches-2.1.1.mpp  
-[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v2.1.1)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: heval99/patches-4.0.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: JoFSlash/patches-1.19.1.mpp  
-[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.19.1)
+Patches: kveld9/patches-2.15.0.mpp  
+[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: kveld9/patches-2.14.1.mpp  
-[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.14.1)  
+Patches: MorpheApp/patches-2.9.0-dev.7.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7)
+
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
 Patches: 10kx/patches-1.44.0.mpp  
+MacroDroid-AJcubes: 6.4.3
+Patches: AJcubes/patches-2.1.1.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -52,6 +52,7 @@ Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
 Quora-JoFSlash: 3.2.47
 Patches: JoFSlash/patches-1.19.1.mpp  
+TradingView-JoFSlash: 1.20.88.2.1002635  
 Truecaller-JoFSlash: 26.49.9
 Wikipedia-JoFSlash: 50626-r-2026-12-16
 Discord-Kevz-ozz: 359.24
@@ -67,12 +68,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.8.0.mpp  
-Reddit-Morphe-Dev: 2026.52.0
-Patches: MorpheApp/patches-2.9.0-dev.6.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.51.51
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.18.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -182,6 +179,7 @@ CREX-heval99: 26.12.06
 CamScanner-heval99: 7.31.5.2612090000
 Eyecon-heval99: 4.2026.12.24.1446
 Firefox-heval99: 162.0.2
+GPS-Map-Camera-Editor-heval99: 1.0.35
 Truecaller-heval99: 26.49.9
 Candy-Crush-Saga-hxreborn: 1.341.2.1
 Patches: hxreborn/patches-1.117.0.mpp  
@@ -223,7 +221,6 @@ Patches: kiraio-moe/patches-1.3.0.mpp
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
-Patches: kveld9/patches-2.14.1.mpp  
 Subway-Surfers-legendsciber: 3.73.1
 Patches: legendsciber/patches-1.64.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
@@ -292,9 +289,9 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                    
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.4.mpp                            
+Patches: toidicakhia/patches-1.16.4.mpp                              
 
 ### Built versions  
-GPS-Map-Camera-Editor-heval99: 1.0.35
-MacroDroid-AJcubes: 6.4.3
-TradingView-JoFSlash: 1.20.88.2.1002635  
+Reddit-Morphe-Dev: 2026.52.0
+YouTube-Morphe-Dev: 21.51.370
+YouTube-Music-Morphe-Dev: 9.51.51  
