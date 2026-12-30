@@ -1,5 +1,5 @@
 
-**3 apps built.**
+**12 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -8,15 +8,32 @@ Patches: heval99/patches-4.0.0.mpp
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: hyzor/patches-1.28.4.mpp  
+[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.28.4)
+
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: k4z3x0r/patches-1.167.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.0)
+
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: kveld9/patches-2.15.0.mpp  
 [Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: MorpheApp/patches-2.9.0-dev.7.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.7)
+Patches: lokesh-sparrow/patches-3.13.0.mpp  
+[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.13.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: toidicakhia/patches-1.16.5.mpp  
+[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.16.5)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -68,8 +85,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.8.0.mpp  
+Reddit-Morphe-Dev: 2026.52.0
+Patches: MorpheApp/patches-2.9.0-dev.7.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.18.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -196,12 +217,6 @@ TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 X-plore-File-Manager-hxreborn: 4.54.00
 ZArchiver-hxreborn: 1.0.10  
-NYT-Games-hyzor: 6.53.0
-Patches: hyzor/patches-1.28.3.mpp  
-Nova-Launcher-hyzor: 90900
-Solid-Explorer-hyzor: 3.7.3b
-Trakt-hyzor: 3.34.2
-nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -212,8 +227,6 @@ Reddit-Adobo: 2026.52.0
 Patches: jkennethcarino/patches-2.1.0-dev.5.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Patches: k4z3x0r/patches-1.166.2.mpp  
 Google-Photos-kasimeka: 8.4.0.1038368332
 Patches: kasimeka/patches-1.3.4.mpp  
 AudioRelay-lain: 0.26.1
@@ -221,15 +234,10 @@ Patches: kiraio-moe/patches-1.3.0.mpp
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
+Patches: kveld9/patches-2.15.0.mpp  
 Subway-Surfers-legendsciber: 3.73.1
 Patches: legendsciber/patches-1.64.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
-Advanced-Download-Manager-lokesh-sparrow: 14.0.45
-Patches: lokesh-sparrow/patches-3.12.2.mpp  
-Document-Scanner-lokesh-sparrow: 6.9.16
-Google-Photos-lokesh-sparrow: 8.4.0.1038368332
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Truecaller-lokesh-sparrow: 26.49.9  
 TradingView-mirbyte: 1.20.86.0.1002565  
 Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
@@ -287,11 +295,18 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                                                    
-1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.4.mpp                              
+Patches: sushruth/patches-1.0.0.mpp                                                                                                                                      
 
 ### Built versions  
-Reddit-Morphe-Dev: 2026.52.0
-YouTube-Morphe-Dev: 21.51.370
-YouTube-Music-Morphe-Dev: 9.51.51  
+1111-toidicakhia: 6.38.12
+Advanced-Download-Manager-lokesh-sparrow: 14.0.46
+Document-Scanner-lokesh-sparrow: 6.9.16
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+NYT-Games-hyzor: 6.53.0
+Nova-Launcher-hyzor: 90900
+Solid-Explorer-hyzor: 3.7.3b
+Trakt-hyzor: 3.34.3
+Truecaller-lokesh-sparrow: 26.49.9
+nzb360-hyzor: 25.5.1  
