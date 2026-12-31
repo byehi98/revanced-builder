@@ -273,12 +273,12 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `Gboard-jasonwu1994` ([APK](https://github.com/byehi98/revanced-builder/releases/download/628/gboard-jasonwu1994-jasonwu1994-v18.8.3.1022711984-release-arm64-v8a-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.google.android.inputmethod.latin%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Gboard-jasonwu1994%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22gboard-jasonwu1994-jasonwu1994%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `jkennethcarino/adobo` · `patches-2.0.1.mpp`
+#### `jkennethcarino/adobo` · `patches-2.1.0.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
-| `IMDb-adobo` ([APK](https://github.com/byehi98/revanced-builder/releases/download/625/imdb-adobo-adobo-v9.3.7-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.imdb.mobile%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22IMDb-adobo%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22imdb-adobo-adobo%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
-| `Reddit-Adobo` ([APK](https://github.com/byehi98/revanced-builder/releases/download/642/reddit-adobo-adobo-v2026.52.0-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.reddit.frontpage%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Reddit-Adobo%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22reddit-adobo-adobo%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `IMDb-adobo` ([APK](https://github.com/byehi98/revanced-builder/releases/download/643/imdb-adobo-adobo-v9.3.7-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.imdb.mobile%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22IMDb-adobo%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22imdb-adobo-adobo%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
+| `Reddit-Adobo` ([APK](https://github.com/byehi98/revanced-builder/releases/download/643/reddit-adobo-adobo-v2026.52.0-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.reddit.frontpage%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22Reddit-Adobo%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22reddit-adobo-adobo%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
 #### `JoFSlash/morphe-patches` · `patches-1.19.1.mpp`
 
@@ -358,7 +358,7 @@ Get the [latest CI release](https://github.com/byehi98/revanced-builder/releases
 | :--- | :---: | :---: |
 | `TradingView-mirbyte` ([APK](https://github.com/byehi98/revanced-builder/releases/download/600/tradingview-mirbyte-mirbyte-v1.20.86.0.1002565-all.apk)) | ✅ | [![Obtainium](https://img.shields.io/badge/Obtainium-4500FF?style=flat-square&logo=obtainium&logoColor=%23FFFFFF)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.tradingview.tradingviewapp%22%2C%22url%22%3A%22https%3A//github.com/byehi98/revanced-builder%22%2C%22author%22%3A%22byehi98%22%2C%22name%22%3A%22TradingView-mirbyte%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22tradingview-mirbyte-mirbyte%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%7D%22%7D) |
 
-#### `MorpheApp/morphe-patches` · `patches-2.8.0.mpp`
+#### `MorpheApp/morphe-patches` · `patches-2.9.0-dev.8.mpp`
 
 | App | Status | Obtainium |
 | :--- | :---: | :---: |
