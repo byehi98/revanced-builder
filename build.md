@@ -1,5 +1,5 @@
 
-**2 apps built.**
+**10 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -12,12 +12,21 @@ Patches: hxreborn/patches-1.118.1.mpp
 [Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: k4z3x0r/patches-1.167.1.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.1)
+Patches: jasonwu1994/patches-5.4.0.mpp  
+[Changelog](https://github.com/jasonwu1994/Gboard-patches/releases/tag/v5.4.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: NotknownnA/patches-1.20.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.20.0)  
+Patches: RookieEnough/patches-2.0.1.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1)
+
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -73,16 +82,8 @@ YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
 YouTube-Music-Morphe-Dev: 9.51.51  
-Adobe-Photoshop-Mix-RookieEnough: 2.6.3
-Patches: RookieEnough/patches-2.0.0.mpp  
-Cricbuzz-RookieEnough: 6.24.01
-Google-News-RookieEnough: 172.0.1046319940
-Google-Photos-RookieEnough: 8.2.1.1030128190
-Icon-Pack-Studio-RookieEnough: 2.2
-Irplus-RookieEnough: 1.9.13
-Letterboxd-RookieEnough: 3.6.12
-Photomath-RookieEnough: 8.48.0
-SoundCloud-RookieEnough: 2026.12.03.release
+Fing-NotknownnA: 12.13.7
+Patches: NotknownnA/patches-1.20.0.mpp  
 Pinterest-SysAdminDoc: 14.47.0
 Patches: SysAdminDoc/patches-0.0.17.mpp  
 Telegram-Hush: 13.4.6  
@@ -204,14 +205,14 @@ Trakt-hyzor: 3.34.3
 nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
-Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
-Patches: jasonwu1994/patches-5.3.0.mpp  
 IMDb-adobo: 9.3.7
 Patches: jkennethcarino/patches-2.1.0.mpp  
 Reddit-Adobo: 2026.52.0  
 Patches: jkennethcarino/patches-2.1.0.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332  
+Patches: k4z3x0r/patches-1.167.1.mpp  
 Google-Photos-kasimeka: 8.4.0.1038368332
 Patches: kasimeka/patches-1.3.4.mpp  
 AudioRelay-lain: 0.26.1
@@ -287,8 +288,16 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                      
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.5.mpp                
+Patches: toidicakhia/patches-1.16.5.mpp                  
 
 ### Built versions  
-Fing-NotknownnA: 12.13.7
-Google-Photos-k4z3x0r: 8.4.0.1038368332  
+Adobe-Photoshop-Mix-RookieEnough: 2.6.3
+Cricbuzz-RookieEnough: 6.24.01
+Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
+Google-News-RookieEnough: 172.0.1046319940
+Google-Photos-RookieEnough: 8.2.1.1030128190
+Icon-Pack-Studio-RookieEnough: 2.2
+Irplus-RookieEnough: 1.9.13
+Letterboxd-RookieEnough: 3.6.12
+Photomath-RookieEnough: 8.48.0
+SoundCloud-RookieEnough: latest  
