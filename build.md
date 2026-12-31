@@ -12,10 +12,12 @@ Patches: hxreborn/patches-1.118.1.mpp
 [Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: jkennethcarino/patches-2.1.0.mpp  
-[Changelog](https://github.com/jkennethcarino/adobo/releases/tag/v2.1.0)
+Patches: k4z3x0r/patches-1.167.1.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.167.1)
 
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: NotknownnA/patches-1.20.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.20.0)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -71,8 +73,6 @@ YouTube-Morphe: 21.35.448
 YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
 YouTube-Music-Morphe-Dev: 9.51.51  
-Fing-NotknownnA: 12.13.7
-Patches: NotknownnA/patches-1.18.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-2.0.0.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -206,10 +206,12 @@ Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
 Patches: jasonwu1994/patches-5.3.0.mpp  
+IMDb-adobo: 9.3.7
+Patches: jkennethcarino/patches-2.1.0.mpp  
+Reddit-Adobo: 2026.52.0  
+Patches: jkennethcarino/patches-2.1.0.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Patches: k4z3x0r/patches-1.167.0.mpp  
 Google-Photos-kasimeka: 8.4.0.1038368332
 Patches: kasimeka/patches-1.3.4.mpp  
 AudioRelay-lain: 0.26.1
@@ -285,8 +287,8 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                      
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.5.mpp              
+Patches: toidicakhia/patches-1.16.5.mpp                
 
 ### Built versions  
-IMDb-adobo: 9.3.7
-Reddit-Adobo: 2026.52.0  
+Fing-NotknownnA: 12.13.7
+Google-Photos-k4z3x0r: 8.4.0.1038368332  
