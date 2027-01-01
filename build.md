@@ -1,5 +1,5 @@
 
-**6 apps built.**
+**13 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -8,25 +8,25 @@ Patches: heval99/patches-4.0.0.mpp
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: hxreborn/patches-1.118.1.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1)
+Patches: hxreborn/patches-1.119.0.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.119.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: k4z3x0r/patches-1.169.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0)
-
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: kveld9/patches-2.15.0.mpp  
-[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: lokesh-sparrow/patches-3.14.0.mpp  
-[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.14.0)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
+[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -195,20 +195,6 @@ Eyecon-heval99: 4.2026.12.24.1446
 Firefox-heval99: 162.0.2
 GPS-Map-Camera-Editor-heval99: 1.0.35
 Truecaller-heval99: 26.49.9
-Candy-Crush-Saga-hxreborn: 1.341.2.1
-Patches: hxreborn/patches-1.118.1.mpp  
-Candy-Crush-Soda-Saga-hxreborn: 1.332.6
-Cx-File-Explorer-hxreborn: 2.8.3
-KWGT-hxreborn: 3.82b621115
-MovieBox-hxreborn: 4.0.03.1020.03
-Outlook-hxreborn: 5.2649.2  
-ProtonVPN-hxreborn: 5.22.38.0
-Protonmail-hxreborn: 7.12.16
-Symfonium-hxreborn: 16.0.0
-TeraBox-hxreborn: 4.31.0
-TradingView-hxreborn: 1.20.87.2.1002610
-Walpy-Wallpapers-hxreborn: 3.1.7
-ZArchiver-hxreborn: 1.0.10  
 NYT-Games-hyzor: 6.53.0
 Patches: hyzor/patches-1.29.1.mpp  
 Nova-Launcher-hyzor: 90900
@@ -225,6 +211,8 @@ Reddit-Adobo: 2026.52.0
 Patches: jkennethcarino/patches-2.1.0.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Patches: k4z3x0r/patches-1.169.0.mpp  
 Google-Photos-kasimeka: 8.4.0.1038368332
 Patches: kasimeka/patches-1.3.5.mpp  
 AudioRelay-lain: 0.26.1
@@ -236,6 +224,12 @@ Patches: kveld9/patches-2.15.0.mpp
 Subway-Surfers-legendsciber: 3.73.1
 Patches: legendsciber/patches-1.64.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
+Advanced-Download-Manager-lokesh-sparrow: 14.0.47
+Patches: lokesh-sparrow/patches-3.14.0.mpp  
+Document-Scanner-lokesh-sparrow: 6.9.16
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+Truecaller-lokesh-sparrow: 26.49.9  
 TradingView-mirbyte: 1.20.86.0.1002565  
 Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
@@ -295,12 +289,19 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                        
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.6.mpp        
+Patches: toidicakhia/patches-1.16.6.mpp          
 
 ### Built versions  
-Advanced-Download-Manager-lokesh-sparrow: 14.0.47
-Document-Scanner-lokesh-sparrow: 6.9.16
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Google-Photos-lokesh-sparrow: 8.4.0.1038368332
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Truecaller-lokesh-sparrow: 26.49.9  
+Candy-Crush-Saga-hxreborn: 1.341.2.1
+Candy-Crush-Soda-Saga-hxreborn: 1.332.6
+Cx-File-Explorer-hxreborn: 2.8.3
+KWGT-hxreborn: 3.82b621115
+MovieBox-hxreborn: 4.0.03.1020.03
+Outlook-hxreborn: 5.2649.3
+ProtonVPN-hxreborn: 5.22.38.0
+Protonmail-hxreborn: 7.12.16
+Symfonium-hxreborn: 16.0.0
+TeraBox-hxreborn: 4.32.5
+TradingView-hxreborn: 1.20.89.0.1002655
+Walpy-Wallpapers-hxreborn: 3.1.7
+ZArchiver-hxreborn: 1.0.10  
