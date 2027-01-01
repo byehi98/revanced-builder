@@ -1,19 +1,8 @@
 
-**9 apps built.**
+**6 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: 10kx/patches-1.44.0.mpp  
-[Changelog](https://codeberg.org/10kx/lustx-patches/releases/tag/v1.44.0)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
-[Changelog](https://codeberg.org/BlazeFTL/FTL-Patches/releases/tag/v1.43.7.6)
-
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: heval99/patches-4.0.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0)
@@ -23,21 +12,25 @@ Patches: hxreborn/patches-1.118.1.mpp
 [Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: kasimeka/patches-1.3.5.mpp  
-[Changelog](https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.5)
+Patches: k4z3x0r/patches-1.169.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.169.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: kveld9/patches-2.15.0.mpp  
 [Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: MorpheApp/patches-2.9.0-dev.9.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9)
+Patches: lokesh-sparrow/patches-3.14.0.mpp  
+[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.14.0)
 
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
 
 Skipped:  
+MacroDroid-10kx: 6.2.9
+Patches: 10kx/patches-1.44.0.mpp  
 MacroDroid-AJcubes: 6.4.4
 Patches: AJcubes/patches-2.4.0.mpp  
 Opera-GX-Kaneki: 3.3.18
@@ -50,6 +43,11 @@ Backdrops-xtra: 6.6.2
 Patches: BholeyKaBhakt/patches-2.18.1.mpp  
 Solid-Explorer-xtra: 3.6.7
 Speedtest-xtra: 7.1.6
+All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
+Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
+File-Manager-XFolder-FTL: 1.5.5.7
+RS-File-Manager-BlazeFTL: 2.3.3
+WIFI-WPS-WPA-TESTER-FTL: rc-5.164
 Arm-Workout-Entree3k: 2.4.3
 Patches: Entree3k/patches-1.25.0.mpp  
 Does-Not-Commute-Entree3k: 1.5.5
@@ -80,8 +78,12 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.8.0.mpp  
+Reddit-Morphe-Dev: 2026.52.0
+Patches: MorpheApp/patches-2.9.0-dev.9.mpp  
 YouTube-Morphe: 21.35.448
+YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
+YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.20.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -223,22 +225,17 @@ Reddit-Adobo: 2026.52.0
 Patches: jkennethcarino/patches-2.1.0.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Patches: k4z3x0r/patches-1.168.0.mpp  
+Google-Photos-kasimeka: 8.4.0.1038368332
+Patches: kasimeka/patches-1.3.5.mpp  
 AudioRelay-lain: 0.26.1
 Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
 Hidden-Settings-lain: 7.34
 iLovePDF-lain: 4.0.1
+Patches: kveld9/patches-2.15.0.mpp  
 Subway-Surfers-legendsciber: 3.73.1
 Patches: legendsciber/patches-1.64.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
-Advanced-Download-Manager-lokesh-sparrow: 14.0.46
-Patches: lokesh-sparrow/patches-3.13.0.mpp  
-Document-Scanner-lokesh-sparrow: 6.9.16
-Google-Photos-lokesh-sparrow: 8.4.0.1038368332
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Truecaller-lokesh-sparrow: 26.49.9
 TradingView-mirbyte: 1.20.86.0.1002565  
 Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
@@ -298,15 +295,12 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                        
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.6.mpp      
+Patches: toidicakhia/patches-1.16.6.mpp        
 
 ### Built versions  
-All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
-File-Manager-XFolder-FTL: 1.5.5.7
-Google-Photos-kasimeka: 8.4.0.1038368332
-MacroDroid-10kx: 6.2.9
-RS-File-Manager-BlazeFTL: 2.3.3
-Reddit-Morphe-Dev: 2026.52.0
-WIFI-WPS-WPA-TESTER-FTL: rc-5.164
-YouTube-Morphe-Dev: 21.51.370
-YouTube-Music-Morphe-Dev: 9.51.51  
+Advanced-Download-Manager-lokesh-sparrow: 14.0.47
+Document-Scanner-lokesh-sparrow: 6.9.16
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+Truecaller-lokesh-sparrow: 26.49.9  
