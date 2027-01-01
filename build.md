@@ -1,11 +1,11 @@
 
-**1 apps built.**
+**2 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: AJcubes/patches-2.3.0.mpp  
-[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v2.3.0)
+Patches: AJcubes/patches-2.3.1.mpp  
+[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v2.3.1)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: heval99/patches-4.0.0.mpp  
@@ -13,7 +13,11 @@ Patches: heval99/patches-4.0.0.mpp
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: hxreborn/patches-1.118.1.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1)  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1)
+
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: toidicakhia/patches-1.16.6.mpp  
+[Changelog](https://github.com/toidicakhia/morphe-app-patches/releases/tag/v1.16.6)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -283,9 +287,8 @@ Patches: sabopura/sabopura-morphe-patches-1.20.0.mpp
 Spotify-spicetify: 9.2.4.2644
 Patches: spicetify/patches-1.4.0.mpp  
 Imgur-sushruth: 7.34.0.0
-Patches: sushruth/patches-1.0.0.mpp                                                                                                                                      
-1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.5.mpp                    
+Patches: sushruth/patches-1.0.0.mpp                                                                                                                                        
 
 ### Built versions  
+1111-toidicakhia: 6.38.12
 MacroDroid-AJcubes: 6.4.4  
