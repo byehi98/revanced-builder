@@ -1,12 +1,19 @@
 
-**7 apps built.**
+**9 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: AJcubes/patches-2.4.0.mpp  
-[Changelog](https://github.com/AJcubes/morphe-patches/releases/tag/v2.4.0)
+Patches: 10kx/patches-1.44.0.mpp  
+[Changelog](https://codeberg.org/10kx/lustx-patches/releases/tag/v1.44.0)
 
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: BlazeFTL/FTL patches-1.43.7.6.mpp  
+[Changelog](https://codeberg.org/BlazeFTL/FTL-Patches/releases/tag/v1.43.7.6)
+
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
 Patches: heval99/patches-4.0.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0)
@@ -16,19 +23,23 @@ Patches: hxreborn/patches-1.118.1.mpp
 [Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.118.1)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: hyzor/patches-1.29.1.mpp  
-[Changelog](https://github.com/hyzor/hyzor-morphe-patches/releases/tag/v1.29.1)
+Patches: kasimeka/patches-1.3.5.mpp  
+[Changelog](https://github.com/kasimeka/morphe-patches/releases/tag/v1.3.5)
 
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: kveld9/patches-2.15.0.mpp  
+[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)
+
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
+Patches: MorpheApp/patches-2.9.0-dev.9.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.9)
+
 CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.9.0-all.jar  
-Patches: k4z3x0r/patches-1.168.0.mpp  
-[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.168.0)  
+CLI: MorpheApp/morphe-desktop-2.9.0-all.jar    
 
 Skipped:  
-MacroDroid-10kx: 6.2.9
+MacroDroid-AJcubes: 6.4.4
+Patches: AJcubes/patches-2.4.0.mpp  
 Opera-GX-Kaneki: 3.3.18
 Patches: Alastor-Kaneki/patches-1.15.3.mpp  
 Telegram-Aunali321: 13.4.2
@@ -39,10 +50,6 @@ Backdrops-xtra: 6.6.2
 Patches: BholeyKaBhakt/patches-2.18.1.mpp  
 Solid-Explorer-xtra: 3.6.7
 Speedtest-xtra: 7.1.6
-All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
-File-Manager-XFolder-FTL: 1.5.5.7
-RS-File-Manager-BlazeFTL: 2.3.2
-WIFI-WPS-WPA-TESTER-FTL: rc-5.164  
 Arm-Workout-Entree3k: 2.4.3
 Patches: Entree3k/patches-1.25.0.mpp  
 Does-Not-Commute-Entree3k: 1.5.5
@@ -73,12 +80,8 @@ The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
 Reddit-Morphe: 2026.40.0
 Patches: MorpheApp/patches-2.8.0.mpp  
-Reddit-Morphe-Dev: 2026.52.0
-Patches: MorpheApp/patches-2.9.0-dev.8.mpp  
 YouTube-Morphe: 21.35.448
-YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.35.54  
-YouTube-Music-Morphe-Dev: 9.51.51  
 Fing-NotknownnA: 12.13.7
 Patches: NotknownnA/patches-1.20.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
@@ -204,6 +207,12 @@ TeraBox-hxreborn: 4.31.0
 TradingView-hxreborn: 1.20.87.2.1002610
 Walpy-Wallpapers-hxreborn: 3.1.7
 ZArchiver-hxreborn: 1.0.10  
+NYT-Games-hyzor: 6.53.0
+Patches: hyzor/patches-1.29.1.mpp  
+Nova-Launcher-hyzor: 90900
+Solid-Explorer-hyzor: 3.7.3b
+Trakt-hyzor: 3.34.3
+nzb360-hyzor: 25.5.1  
 Flow-Free-ihatenodejs: latest
 Patches: ihatenodejs/patches-1.10.0.mpp  
 Gboard-jasonwu1994: 18.8.3.1022711984-release-arm64-v8a
@@ -214,8 +223,8 @@ Reddit-Adobo: 2026.52.0
 Patches: jkennethcarino/patches-2.1.0.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Photos-kasimeka: 8.4.0.1038368332
-Patches: kasimeka/patches-1.3.4.mpp  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Patches: k4z3x0r/patches-1.168.0.mpp  
 AudioRelay-lain: 0.26.1
 Patches: kiraio-moe/patches-1.3.0.mpp  
 Camera-lain: 5.4.0
@@ -289,13 +298,15 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                        
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.6.mpp    
+Patches: toidicakhia/patches-1.16.6.mpp      
 
 ### Built versions  
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-MacroDroid-AJcubes: 6.4.4
-NYT-Games-hyzor: 6.53.0
-Nova-Launcher-hyzor: 90900
-Solid-Explorer-hyzor: 3.7.3b
-Trakt-hyzor: 3.34.3
-nzb360-hyzor: 25.5.1  
+All-Video-Downloader-and-Ace-Player-FTL: 1.9.8
+File-Manager-XFolder-FTL: 1.5.5.7
+Google-Photos-kasimeka: 8.4.0.1038368332
+MacroDroid-10kx: 6.2.9
+RS-File-Manager-BlazeFTL: 2.3.3
+Reddit-Morphe-Dev: 2026.52.0
+WIFI-WPS-WPA-TESTER-FTL: rc-5.164
+YouTube-Morphe-Dev: 21.51.370
+YouTube-Music-Morphe-Dev: 9.51.51  
