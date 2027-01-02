@@ -1,5 +1,5 @@
 
-**1 apps built.**
+**5 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -12,12 +12,19 @@ Patches: hxreborn/patches-1.119.0.mpp
 [Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.119.0)
 
 CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-Patches: kveld9/patches-2.15.0.mpp  
-[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)
+Patches: JoFSlash/patches-1.21.0.mpp  
+[Changelog](https://github.com/JoFSlash/morphe-patches/releases/tag/v1.21.0)
 
 CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-Patches: NotknownnA/patches-1.21.0.mpp  
-[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.21.0)  
+CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
+CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
+Patches: k4z3x0r/patches-1.171.0.mpp  
+[Changelog](https://github.com/k4z3x0r/kazexor-patches/releases/tag/v1.171.0)
+
+CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
+Patches: kveld9/patches-2.15.0.mpp  
+[Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -51,11 +58,6 @@ Send-Files-To-TV-Entree3k: 1.4.22
 Six-Pack-in-30-Days-Entree3k: 1.4.8
 Trakt-IMXEren: 3.13.0
 Patches: IMXEren/patches-1.4.1.mpp  
-Quora-JoFSlash: 3.2.47
-Patches: JoFSlash/patches-1.19.1.mpp  
-TradingView-JoFSlash: 1.20.88.2.1002635  
-Truecaller-JoFSlash: 26.49.9
-Wikipedia-JoFSlash: 50626-r-2026-12-16
 Discord-Kevz-ozz: 359.24
 Patches: Kevz-ozz/patches-0.0.14.mpp  
 Anger-of-Stick-5-MiguelNinja19: 1.1.94
@@ -75,6 +77,8 @@ YouTube-Morphe: 21.40.166
 YouTube-Morphe-Dev: 21.51.370
 YouTube-Music-Morphe: 9.40.51  
 YouTube-Music-Morphe-Dev: 9.51.51
+Fing-NotknownnA: 12.13.7  
+Patches: NotknownnA/patches-1.21.0.mpp  
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-2.0.1.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -214,8 +218,6 @@ Reddit-Adobo: 2026.52.0
 Patches: jkennethcarino/patches-2.1.0.mpp  
 analiti-jzl1: 2026.10.99133  
 Patches: jzl1/patches-1.6.0.mpp  
-Google-Photos-k4z3x0r: 8.4.0.1038368332
-Patches: k4z3x0r/patches-1.170.0.mpp  
 Google-Photos-kasimeka: 8.4.0.1038368332
 Patches: kasimeka/patches-1.3.5.mpp  
 AudioRelay-lain: 0.26.1
@@ -292,7 +294,11 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                          
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.7.mpp      
+Patches: toidicakhia/patches-1.16.7.mpp        
 
 ### Built versions  
-Fing-NotknownnA: 12.13.7  
+Google-Photos-k4z3x0r: 8.4.0.1038368332
+Quora-JoFSlash: 3.2.47
+TradingView-JoFSlash: 1.20.88.2.1002635
+Truecaller-JoFSlash: 26.49.9
+Wikipedia-JoFSlash: 50626-r-2026-12-16  
