@@ -1,17 +1,8 @@
 
-**14 apps built.**
+**1 apps built.**
   
 Install [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE/releases) for non-root patched APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-Patches: bearinmindcat/patches-2.12.1.mpp  
-[Changelog](https://github.com/bearinmindcat/morphe-patches/releases/tag/v2.12.1)
-
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-Patches: bin0culars/patches-1.27.0.mpp  
-[Changelog](https://github.com/bin0culars/bin0culars-patches/releases/tag/v1.27.0)
-
 CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
 Patches: heval99/patches-4.0.0.mpp  
 [Changelog](https://github.com/heval99/Heval-Morphe-Patches/releases/tag/v4.0.0)
@@ -25,22 +16,8 @@ Patches: kveld9/patches-2.15.0.mpp
 [Changelog](https://codeberg.org/kveld9/kveld-morphe-patches/releases/tag/v2.15.0)
 
 CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-Patches: lokesh-sparrow/patches-3.14.1.mpp  
-[Changelog](https://github.com/lokesh-sparrow/loki-patches/releases/tag/v3.14.1)
-
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-Patches: MorpheApp/patches-2.9.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0)
-
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar  
-CLI: MorpheApp/morphe-desktop-2.10.0-all.jar    
+Patches: NotknownnA/patches-1.21.0.mpp  
+[Changelog](https://github.com/NotknownnA/KnownnPatches/releases/tag/v1.21.0)  
 
 Skipped:  
 MacroDroid-10kx: 6.2.9
@@ -90,8 +67,14 @@ Oddmar-MiguelNinja19: 0.111
 Plants-vs-Zombies-MiguelNinja19: 3.18.0
 The-Battle-of-Polytopia-MiguelNinja19: 18.0.16748
 Zombie-Catchers-MiguelNinja19: latest
-Fing-NotknownnA: 12.13.7
-Patches: NotknownnA/patches-1.20.0.mpp  
+Reddit-Morphe: 2026.40.0
+Patches: MorpheApp/patches-2.9.0.mpp  
+Reddit-Morphe-Dev: 2026.52.0
+Patches: MorpheApp/patches-2.9.0.mpp  
+YouTube-Morphe: 21.40.166
+YouTube-Morphe-Dev: 21.51.370
+YouTube-Music-Morphe: 9.40.51  
+YouTube-Music-Morphe-Dev: 9.51.51
 Adobe-Photoshop-Mix-RookieEnough: 2.6.3
 Patches: RookieEnough/patches-2.0.1.mpp  
 Cricbuzz-RookieEnough: 6.24.01
@@ -113,6 +96,11 @@ Patches: arandomhooman/patches-1.56.2.mpp
 FolderSync-hoomans: 4.12.0
 Microsoft-SwiftKey-hoomans: 9.13.13.5
 Poweramp-hoomans: build-1025-bundle-play
+Google-Maps-bearinmindcat: 26.44.06.1006895251
+Patches: bearinmindcat/patches-2.12.1.mpp  
+Samsung-Keyboard-bearinmindcat: 5.9.40.75
+Reddit-bin0culars: 2026.47.0
+Patches: bin0culars/patches-1.27.0.mpp  
 Brave-Bufferk: 1.92.140
 Patches: bufferk/patches-1.8.1.mpp  
 Medium-bufferk: 4.5.1784910928
@@ -239,6 +227,12 @@ Patches: kveld9/patches-2.15.0.mpp
 Subway-Surfers-legendsciber: 3.73.1
 Patches: legendsciber/patches-1.64.0.mpp  
 Temple-Run-2-legendsciber: 1.136.0
+Advanced-Download-Manager-lokesh-sparrow: 14.0.47
+Patches: lokesh-sparrow/patches-3.14.1.mpp  
+Document-Scanner-lokesh-sparrow: 6.9.16
+Google-Photos-lokesh-sparrow: 8.4.0.1038368332
+MX-Player-Pro-lokesh-sparrow: 1.93.4
+Truecaller-lokesh-sparrow: 26.49.9
 TradingView-mirbyte: 1.20.86.0.1002565  
 Patches: mirbyte/patches-1.8.0.mpp  
 Letterboxd-mvaishak: 3.6.15
@@ -298,20 +292,7 @@ Patches: spicetify/patches-1.4.0.mpp
 Imgur-sushruth: 7.34.0.0
 Patches: sushruth/patches-1.0.0.mpp                                                                                                                                          
 1111-toidicakhia: 6.38.12
-Patches: toidicakhia/patches-1.16.7.mpp    
+Patches: toidicakhia/patches-1.16.7.mpp      
 
 ### Built versions  
-Advanced-Download-Manager-lokesh-sparrow: 14.0.47
-Document-Scanner-lokesh-sparrow: 6.9.16
-Google-Maps-bearinmindcat: 26.44.06.1006895251
-Google-Photos-lokesh-sparrow: 8.4.0.1038368332
-MX-Player-Pro-lokesh-sparrow: 1.93.4
-Reddit-Morphe-Dev: 2026.52.0
-Reddit-Morphe: 2026.40.0
-Reddit-bin0culars: 2026.47.0
-Samsung-Keyboard-bearinmindcat: 5.9.40.75
-Truecaller-lokesh-sparrow: 26.49.9
-YouTube-Morphe-Dev: 21.51.370
-YouTube-Morphe: 21.40.166
-YouTube-Music-Morphe-Dev: 9.51.51
-YouTube-Music-Morphe: 9.40.51  
+Fing-NotknownnA: 12.13.7  
